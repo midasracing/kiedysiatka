@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2213,7 +2213,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2474,7 +2474,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2771,7 +2771,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3032,7 +3032,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3293,7 +3293,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3572,7 +3572,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3833,10 +3833,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-11-27T16:50:14.195127+00:00"
+      "roster_checked_at": "2026-11-28T19:43:55.129931+00:00"
     }
   ],
-  "updated_at": "2026-11-28T15:41:45.250088+00:00",
+  "updated_at": "2026-11-28T19:44:10.665311+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -7132,14 +7132,17 @@
       "round": 9,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "NEONET Norwid Częstochowa",
       "away": "ZAKSA Kędzierzyn-Koźle",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 2,
       "set_scores": [
         "16:25",
-        "21:25"
+        "21:25",
+        "25:19",
+        "30:28",
+        "16:14"
       ],
       "set_points": [
         {
@@ -7149,10 +7152,22 @@
         {
           "home": 21,
           "away": 25
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 30,
+          "away": 28
+        },
+        {
+          "home": 16,
+          "away": 14
         }
       ],
-      "home_points": 37,
-      "away_points": 50,
+      "home_points": 108,
+      "away_points": 111,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104869/nocookies/1.html",
       "home_team_id": "71",
@@ -7181,15 +7196,37 @@
       "round": 9,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Stilon Gorzów",
       "away": "Energa Indykpol AZS Olsztyn",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "25:16",
+        "31:33",
+        "22:25",
+        "20:25"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 31,
+          "away": 33
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 20,
+          "away": 25
+        }
+      ],
+      "home_points": 98,
+      "away_points": 99,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104865/nocookies/1.html",
       "home_team_id": "28",
@@ -11532,6 +11569,18 @@
     },
     {
       "rank": 4,
+      "team": "ZAKSA Kędzierzyn-Koźle",
+      "points": 14,
+      "played": 8,
+      "wins": 5,
+      "losses": 3,
+      "sets_for": 18,
+      "sets_against": 14,
+      "points_for": 738,
+      "points_against": 724
+    },
+    {
+      "rank": 5,
       "team": "GKS Katowice",
       "points": 14,
       "played": 8,
@@ -11541,18 +11590,6 @@
       "sets_against": 14,
       "points_for": 679,
       "points_against": 690
-    },
-    {
-      "rank": 5,
-      "team": "ZAKSA Kędzierzyn-Koźle",
-      "points": 13,
-      "played": 7,
-      "wins": 5,
-      "losses": 2,
-      "sets_for": 16,
-      "sets_against": 11,
-      "points_for": 627,
-      "points_against": 616
     },
     {
       "rank": 6,
@@ -11604,6 +11641,18 @@
     },
     {
       "rank": 10,
+      "team": "NEONET Norwid Częstochowa",
+      "points": 8,
+      "played": 9,
+      "wins": 3,
+      "losses": 6,
+      "sets_for": 13,
+      "sets_against": 23,
+      "points_for": 761,
+      "points_against": 806
+    },
+    {
+      "rank": 11,
       "team": "Podziemia Kredowe ChKS Chełm",
       "points": 7,
       "played": 7,
@@ -11615,7 +11664,19 @@
       "points_against": 677
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "team": "Energa Indykpol AZS Olsztyn",
+      "points": 7,
+      "played": 9,
+      "wins": 2,
+      "losses": 7,
+      "sets_for": 13,
+      "sets_against": 22,
+      "points_for": 749,
+      "points_against": 836
+    },
+    {
+      "rank": 13,
       "team": "Jastrzębie Barkom",
       "points": 6,
       "played": 8,
@@ -11627,40 +11688,16 @@
       "points_against": 709
     },
     {
-      "rank": 12,
-      "team": "NEONET Norwid Częstochowa",
-      "points": 6,
+      "rank": 14,
+      "team": "Stilon Gorzów",
+      "points": 5,
       "played": 8,
       "wins": 2,
       "losses": 6,
-      "sets_for": 10,
-      "sets_against": 21,
-      "points_for": 653,
-      "points_against": 695
-    },
-    {
-      "rank": 13,
-      "team": "Stilon Gorzów",
-      "points": 5,
-      "played": 7,
-      "wins": 2,
-      "losses": 5,
-      "sets_for": 8,
-      "sets_against": 19,
-      "points_for": 569,
-      "points_against": 616
-    },
-    {
-      "rank": 14,
-      "team": "Energa Indykpol AZS Olsztyn",
-      "points": 4,
-      "played": 8,
-      "wins": 1,
-      "losses": 7,
-      "sets_for": 10,
-      "sets_against": 21,
-      "points_for": 650,
-      "points_against": 738
+      "sets_for": 9,
+      "sets_against": 22,
+      "points_for": 667,
+      "points_against": 715
     }
   ],
   "source": "https://www.tauronliga.pl",
