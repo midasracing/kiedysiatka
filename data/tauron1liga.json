@@ -4520,7 +4520,7 @@
       "roster_checked_at": "2026-11-29T20:11:58.954594+00:00"
     }
   ],
-  "updated_at": "2026-11-30T01:56:50.292932+00:00",
+  "updated_at": "2026-11-30T19:31:34.006008+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -9688,16 +9688,38 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "AVIA Sędziszów Małopolski",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "home_sets": 2,
+      "away_sets": 2,
+      "set_scores": [
+        "19:25",
+        "25:13",
+        "28:30",
+        "25:16"
+      ],
+      "set_points": [
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 28,
+          "away": 30
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 97,
+      "away_points": 84,
+      "current_points": "12:12",
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105216/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "95",
@@ -9722,15 +9744,32 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "MCKiS Jaworzno",
       "away": "SMS PZPS Spała",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:19",
+        "25:17",
+        "25:20"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 20
+        }
+      ],
+      "home_points": 75,
+      "away_points": 56,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105210/nocookies/1.html",
       "home_team_id": "51",
@@ -9785,7 +9824,7 @@
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "05.12.2026",
-      "time": "12:00",
+      "time": "14:00",
       "date_iso": "2026-12-05",
       "round": 13,
       "round_source_label": "Kolejka",
@@ -14775,6 +14814,18 @@
     },
     {
       "rank": 11,
+      "team": "MCKiS Jaworzno",
+      "points": 14,
+      "played": 12,
+      "wins": 5,
+      "losses": 7,
+      "sets_for": 20,
+      "sets_against": 27,
+      "points_for": 1038,
+      "points_against": 1065
+    },
+    {
+      "rank": 12,
       "team": "KPS Siedlce",
       "points": 13,
       "played": 11,
@@ -14786,7 +14837,7 @@
       "points_against": 914
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "BKS Bydgoszcz",
       "points": 13,
       "played": 11,
@@ -14796,18 +14847,6 @@
       "sets_against": 25,
       "points_for": 942,
       "points_against": 981
-    },
-    {
-      "rank": 13,
-      "team": "MCKiS Jaworzno",
-      "points": 11,
-      "played": 11,
-      "wins": 4,
-      "losses": 7,
-      "sets_for": 17,
-      "sets_against": 27,
-      "points_for": 963,
-      "points_against": 1009
     },
     {
       "rank": 14,
@@ -14837,13 +14876,13 @@
       "rank": 16,
       "team": "SMS PZPS Spała",
       "points": 4,
-      "played": 10,
+      "played": 11,
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "sets_for": 10,
-      "sets_against": 28,
-      "points_for": 804,
-      "points_against": 910
+      "sets_against": 31,
+      "points_for": 860,
+      "points_against": 985
     }
   ],
   "source": "https://www.tauron1liga.pl",
