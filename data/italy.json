@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-03T18:08:27.663430+00:00",
+  "updated_at": "2026-12-04T13:52:28.755905+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -104,14 +104,14 @@
     },
     {
       "team": "Gas Sales Bluenergy Piacenza",
-      "played": 7,
-      "wins": 4,
+      "played": 8,
+      "wins": 5,
       "losses": 3,
-      "points": 14,
-      "sets_for": 16,
+      "points": 17,
+      "sets_for": 19,
       "sets_against": 10,
-      "points_for": 578,
-      "points_against": 570,
+      "points_for": 653,
+      "points_against": 623,
       "rank": 4
     },
     {
@@ -140,14 +140,14 @@
     },
     {
       "team": "Vero Volley Monza",
-      "played": 7,
+      "played": 8,
       "wins": 3,
-      "losses": 4,
+      "losses": 5,
       "points": 8,
       "sets_for": 11,
-      "sets_against": 15,
-      "points_for": 572,
-      "points_against": 606,
+      "sets_against": 18,
+      "points_for": 625,
+      "points_against": 681,
       "rank": 7
     },
     {
@@ -2917,7 +2917,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-andata-46",
+      "id": "it-40330",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 8",
       "date": "03.12.2026",
@@ -2926,30 +2926,47 @@
       "away": "Vero Volley Monza",
       "home_team_id": "6861",
       "away_team_id": "6868",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40330",
       "venue": {
         "name": "PalabancaSport",
-        "city": "Piacenza (PC)"
+        "city": "Piacenza"
       },
       "match_number": "46",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "25:16",
+        "25:14",
+        "25:23"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-04T13:52:28.501471+00:00",
       "league": "italy",
       "date_iso": "2026-12-03",
       "phase": "Zasadnicza",
       "round": 8,
       "term_number": 8,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 25,
+          "away": 14
+        },
+        {
+          "home": 25,
+          "away": 23
+        }
+      ],
+      "home_points": 75,
+      "away_points": 53,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-andata-50",
