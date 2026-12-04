@@ -3836,7 +3836,7 @@
       "roster_checked_at": "2026-12-04T08:41:50.189988+00:00"
     }
   ],
-  "updated_at": "2026-12-04T15:05:34.965698+00:00",
+  "updated_at": "2026-12-04T20:30:39.291498+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -7594,15 +7594,32 @@
       "round": 10,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "BOGDANKA LUK Lublin",
       "away": "Podziemia Kredowe ChKS Chełm",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:17",
+        "25:19",
+        "25:21"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 21
+        }
+      ],
+      "home_points": 75,
+      "away_points": 57,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104874/nocookies/1.html",
       "home_team_id": "45",
@@ -7631,15 +7648,22 @@
       "round": 10,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "Aluron CMC Warta Zawiercie",
       "away": "NEONET Norwid Częstochowa",
-      "home_sets": 0,
+      "home_sets": 1,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:16"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 25,
+      "away_points": 16,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104873/nocookies/1.html",
       "home_team_id": "2",
@@ -11687,6 +11711,18 @@
   "table": [
     {
       "rank": 1,
+      "team": "BOGDANKA LUK Lublin",
+      "points": 30,
+      "played": 10,
+      "wins": 10,
+      "losses": 0,
+      "sets_for": 30,
+      "sets_against": 2,
+      "points_for": 801,
+      "points_against": 663
+    },
+    {
+      "rank": 2,
       "team": "Aluron CMC Warta Zawiercie",
       "points": 30,
       "played": 11,
@@ -11696,18 +11732,6 @@
       "sets_against": 6,
       "points_for": 897,
       "points_against": 755
-    },
-    {
-      "rank": 2,
-      "team": "BOGDANKA LUK Lublin",
-      "points": 27,
-      "played": 9,
-      "wins": 9,
-      "losses": 0,
-      "sets_for": 27,
-      "sets_against": 2,
-      "points_for": 726,
-      "points_against": 606
     },
     {
       "rank": 3,
@@ -11821,13 +11845,13 @@
       "rank": 12,
       "team": "Podziemia Kredowe ChKS Chełm",
       "points": 7,
-      "played": 9,
+      "played": 10,
       "wins": 3,
-      "losses": 6,
+      "losses": 7,
       "sets_for": 14,
-      "sets_against": 24,
-      "points_for": 787,
-      "points_against": 849
+      "sets_against": 27,
+      "points_for": 844,
+      "points_against": 924
     },
     {
       "rank": 13,
