@@ -2,7 +2,7 @@
   "league": "japan",
   "competition": "SV.League Men",
   "source": "https://www.svleague.jp/match/sv/men/",
-  "updated_at": "2026-11-29T13:19:53.079120+00:00",
+  "updated_at": "2026-12-05T13:16:46.837714+00:00",
   "teams": [
     {
       "name": "Fragolad Kagoshima",
@@ -69,146 +69,146 @@
     {
       "rank": 1,
       "team": "Wolfdogs Nagoya",
-      "played": 12,
-      "wins": 10,
+      "played": 13,
+      "wins": 11,
       "losses": 2,
-      "points": 28,
-      "sets_for": 31,
-      "sets_against": 14,
-      "points_for": 1058,
-      "points_against": 968
+      "points": 30,
+      "sets_for": 34,
+      "sets_against": 16,
+      "points_for": 1167,
+      "points_against": 1079
     },
     {
       "rank": 2,
       "team": "Osaka Bluteon",
-      "played": 12,
-      "wins": 9,
+      "played": 13,
+      "wins": 10,
       "losses": 3,
-      "points": 28,
-      "sets_for": 30,
+      "points": 31,
+      "sets_for": 33,
       "sets_against": 12,
-      "points_for": 1024,
-      "points_against": 896
+      "points_for": 1099,
+      "points_against": 951
     },
     {
       "rank": 3,
       "team": "Suntory Sunbirds Osaka",
-      "played": 12,
-      "wins": 8,
+      "played": 13,
+      "wins": 9,
       "losses": 4,
-      "points": 24,
-      "sets_for": 29,
-      "sets_against": 17,
-      "points_for": 1071,
-      "points_against": 1036
+      "points": 27,
+      "sets_for": 32,
+      "sets_against": 18,
+      "points_for": 1173,
+      "points_against": 1130
     },
     {
       "rank": 4,
       "team": "JTEKT Stings Aichi",
-      "played": 12,
+      "played": 13,
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "points": 23,
       "sets_for": 26,
-      "sets_against": 18,
-      "points_for": 1030,
-      "points_against": 980
+      "sets_against": 21,
+      "points_for": 1085,
+      "points_against": 1055
     },
     {
       "rank": 5,
       "team": "Voreas Hokkaido",
-      "played": 12,
-      "wins": 7,
+      "played": 13,
+      "wins": 8,
       "losses": 5,
-      "points": 20,
-      "sets_for": 25,
-      "sets_against": 20,
-      "points_for": 1084,
-      "points_against": 1070
+      "points": 22,
+      "sets_for": 28,
+      "sets_against": 22,
+      "points_for": 1192,
+      "points_against": 1166
     },
     {
       "rank": 6,
-      "team": "Tokyo Great Bears",
-      "played": 12,
+      "team": "Nippon Steel Sakai Blazers",
+      "played": 13,
       "wins": 6,
-      "losses": 6,
-      "points": 19,
-      "sets_for": 24,
-      "sets_against": 25,
-      "points_for": 1053,
-      "points_against": 1074
+      "losses": 7,
+      "points": 20,
+      "sets_for": 28,
+      "sets_against": 26,
+      "points_for": 1219,
+      "points_against": 1207
     },
     {
       "rank": 7,
-      "team": "Nippon Steel Sakai Blazers",
-      "played": 12,
-      "wins": 5,
+      "team": "Tokyo Great Bears",
+      "played": 13,
+      "wins": 6,
       "losses": 7,
-      "points": 17,
-      "sets_for": 25,
-      "sets_against": 25,
-      "points_for": 1119,
-      "points_against": 1120
+      "points": 20,
+      "sets_for": 26,
+      "sets_against": 28,
+      "points_for": 1149,
+      "points_against": 1182
     },
     {
       "rank": 8,
       "team": "Hiroshima Thunders",
-      "played": 12,
+      "played": 13,
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "points": 16,
-      "sets_for": 21,
-      "sets_against": 25,
-      "points_for": 1062,
-      "points_against": 1047
+      "sets_for": 22,
+      "sets_against": 28,
+      "points_for": 1156,
+      "points_against": 1149
     },
     {
       "rank": 9,
       "team": "Toray Arrows Shizuoka",
-      "played": 12,
+      "played": 13,
       "wins": 5,
-      "losses": 7,
-      "points": 15,
-      "sets_for": 19,
-      "sets_against": 25,
-      "points_for": 971,
-      "points_against": 1019
+      "losses": 8,
+      "points": 16,
+      "sets_for": 21,
+      "sets_against": 28,
+      "points_for": 1082,
+      "points_against": 1128
     },
     {
       "rank": 10,
-      "team": "Shinshu Matsumoto Tridents",
-      "played": 12,
+      "team": "Hokkaido Yellow Stars",
+      "played": 13,
       "wins": 4,
-      "losses": 8,
-      "points": 11,
-      "sets_for": 20,
-      "sets_against": 30,
-      "points_for": 1059,
-      "points_against": 1122
+      "losses": 9,
+      "points": 13,
+      "sets_for": 16,
+      "sets_against": 29,
+      "points_for": 1006,
+      "points_against": 1060
     },
     {
       "rank": 11,
-      "team": "Hokkaido Yellow Stars",
-      "played": 12,
-      "wins": 3,
+      "team": "Shinshu Matsumoto Tridents",
+      "played": 13,
+      "wins": 4,
       "losses": 9,
-      "points": 10,
-      "sets_for": 13,
-      "sets_against": 28,
-      "points_for": 904,
-      "points_against": 967
+      "points": 11,
+      "sets_for": 21,
+      "sets_against": 33,
+      "points_for": 1152,
+      "points_against": 1224
     },
     {
       "rank": 12,
       "team": "Fragolad Kagoshima",
-      "played": 12,
+      "played": 13,
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "points": 5,
-      "sets_for": 9,
-      "sets_against": 33,
-      "points_for": 906,
-      "points_against": 1042
+      "sets_for": 10,
+      "sets_against": 36,
+      "points_for": 993,
+      "points_against": 1142
     }
   ],
   "table_source": "https://www.svleague.jp/match/sv/men/standings/",
@@ -4326,10 +4326,15 @@
         "address": ""
       },
       "match_number": "1",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "20:25",
+        "25:21",
+        "25:17",
+        "32:30"
+      ],
+      "status": "finished",
       "current_points": null,
       "league": "japan",
       "date_iso": "2026-12-05",
@@ -4337,9 +4342,26 @@
       "round": 7,
       "term_number": 7,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 32,
+          "away": 30
+        }
+      ],
+      "home_points": 102,
+      "away_points": 93,
       "home_logo": "https://www.svleague.jp/files/2026-27/team/hokkaidoys/emblem.png",
       "away_logo": "https://www.svleague.jp/files/2026-27/team/matsumototd/emblem.png",
       "broadcast": [],
@@ -4362,10 +4384,16 @@
         "address": ""
       },
       "match_number": "1",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
+      "home_sets": 2,
+      "away_sets": 3,
+      "set_scores": [
+        "21:25",
+        "13:25",
+        "25:22",
+        "25:21",
+        "12:15"
+      ],
+      "status": "finished",
       "current_points": null,
       "league": "japan",
       "date_iso": "2026-12-05",
@@ -4373,83 +4401,32 @@
       "round": 7,
       "term_number": 7,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 13,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 12,
+          "away": 15
+        }
+      ],
+      "home_points": 96,
+      "away_points": 108,
       "home_logo": "https://www.svleague.jp/files/2026-27/team/tokyogb/emblem.png",
       "away_logo": "https://www.svleague.jp/files/2026-27/team/voreas/emblem.png",
-      "broadcast": [],
-      "details_checked_at": null
-    },
-    {
-      "id": "jp-38048",
-      "competition": "SV.League Men",
-      "group": "Kolejka 7 · mecz 1",
-      "date": "05.12.2026",
-      "time": "06:05",
-      "home": "Hiroshima Thunders",
-      "away": "Suntory Sunbirds Osaka",
-      "home_team_id": "hiroshima",
-      "away_team_id": "suntory",
-      "source_url": "https://www.svleague.jp/match/detail/38048/",
-      "venue": {
-        "name": "エフピコアリーナふくやま",
-        "city": "",
-        "address": ""
-      },
-      "match_number": "1",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
-      "current_points": null,
-      "league": "japan",
-      "date_iso": "2026-12-05",
-      "phase": "Zasadnicza",
-      "round": 7,
-      "term_number": 7,
-      "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "home_logo": "https://www.svleague.jp/files/2026-27/team/hiroshima/emblem.png",
-      "away_logo": "https://www.svleague.jp/files/2026-27/team/suntory/emblem.png",
-      "broadcast": [],
-      "details_checked_at": null
-    },
-    {
-      "id": "jp-38050",
-      "competition": "SV.League Men",
-      "group": "Kolejka 7 · mecz 1",
-      "date": "05.12.2026",
-      "time": "06:05",
-      "home": "Fragolad Kagoshima",
-      "away": "Nippon Steel Sakai Blazers",
-      "home_team_id": "fkagoshima",
-      "away_team_id": "sakai",
-      "source_url": "https://www.svleague.jp/match/detail/38050/",
-      "venue": {
-        "name": "Fアリーナいちき串木野",
-        "city": "",
-        "address": ""
-      },
-      "match_number": "1",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
-      "current_points": null,
-      "league": "japan",
-      "date_iso": "2026-12-05",
-      "phase": "Zasadnicza",
-      "round": 7,
-      "term_number": 7,
-      "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "home_logo": "https://www.svleague.jp/files/2026-27/team/fkagoshima/emblem.png",
-      "away_logo": "https://www.svleague.jp/files/2026-27/team/sakai/emblem.png",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4470,10 +4447,16 @@
         "address": ""
       },
       "match_number": "1",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "18:25",
+        "25:22",
+        "29:27",
+        "22:25",
+        "15:12"
+      ],
+      "status": "finished",
       "current_points": null,
       "league": "japan",
       "date_iso": "2026-12-05",
@@ -4481,9 +4464,30 @@
       "round": 7,
       "term_number": 7,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 18,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 29,
+          "away": 27
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 12
+        }
+      ],
+      "home_points": 109,
+      "away_points": 111,
       "home_logo": "https://www.svleague.jp/files/2026-27/team/wdnagoya/emblem.png",
       "away_logo": "https://www.svleague.jp/files/2026-27/team/trshizuoka/emblem.png",
       "broadcast": [],
@@ -4506,10 +4510,14 @@
         "address": ""
       },
       "match_number": "1",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "status": "scheduled",
+      "set_scores": [
+        "25:17",
+        "25:16",
+        "25:22"
+      ],
+      "status": "finished",
       "current_points": null,
       "league": "japan",
       "date_iso": "2026-12-05",
@@ -4517,11 +4525,140 @@
       "round": 7,
       "term_number": 7,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 25,
+          "away": 22
+        }
+      ],
+      "home_points": 75,
+      "away_points": 55,
       "home_logo": "https://www.svleague.jp/files/2026-27/team/osakab/emblem.png",
       "away_logo": "https://www.svleague.jp/files/2026-27/team/stingsaichi/emblem.png",
+      "broadcast": [],
+      "details_checked_at": null
+    },
+    {
+      "id": "jp-38048",
+      "competition": "SV.League Men",
+      "group": "Kolejka 7 · mecz 1",
+      "date": "05.12.2026",
+      "time": "06:05",
+      "home": "Hiroshima Thunders",
+      "away": "Suntory Sunbirds Osaka",
+      "home_team_id": "hiroshima",
+      "away_team_id": "suntory",
+      "source_url": "https://www.svleague.jp/match/detail/38048/",
+      "venue": {
+        "name": "エフピコアリーナふくやま",
+        "city": "",
+        "address": ""
+      },
+      "match_number": "1",
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "23:25",
+        "19:25",
+        "25:23",
+        "27:29"
+      ],
+      "status": "finished",
+      "current_points": null,
+      "league": "japan",
+      "date_iso": "2026-12-05",
+      "phase": "Zasadnicza",
+      "round": 7,
+      "term_number": 7,
+      "round_source_label": "Kolejka",
+      "set_points": [
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 27,
+          "away": 29
+        }
+      ],
+      "home_points": 94,
+      "away_points": 102,
+      "home_logo": "https://www.svleague.jp/files/2026-27/team/hiroshima/emblem.png",
+      "away_logo": "https://www.svleague.jp/files/2026-27/team/suntory/emblem.png",
+      "broadcast": [],
+      "details_checked_at": null
+    },
+    {
+      "id": "jp-38050",
+      "competition": "SV.League Men",
+      "group": "Kolejka 7 · mecz 1",
+      "date": "05.12.2026",
+      "time": "06:05",
+      "home": "Fragolad Kagoshima",
+      "away": "Nippon Steel Sakai Blazers",
+      "home_team_id": "fkagoshima",
+      "away_team_id": "sakai",
+      "source_url": "https://www.svleague.jp/match/detail/38050/",
+      "venue": {
+        "name": "Fアリーナいちき串木野",
+        "city": "",
+        "address": ""
+      },
+      "match_number": "1",
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "24:26",
+        "19:25",
+        "26:24",
+        "18:25"
+      ],
+      "status": "finished",
+      "current_points": null,
+      "league": "japan",
+      "date_iso": "2026-12-05",
+      "phase": "Zasadnicza",
+      "round": 7,
+      "term_number": 7,
+      "round_source_label": "Kolejka",
+      "set_points": [
+        {
+          "home": 24,
+          "away": 26
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 18,
+          "away": 25
+        }
+      ],
+      "home_points": 87,
+      "away_points": 100,
+      "home_logo": "https://www.svleague.jp/files/2026-27/team/fkagoshima/emblem.png",
+      "away_logo": "https://www.svleague.jp/files/2026-27/team/sakai/emblem.png",
       "broadcast": [],
       "details_checked_at": null
     },
