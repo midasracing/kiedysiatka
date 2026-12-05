@@ -3836,7 +3836,7 @@
       "roster_checked_at": "2026-12-04T08:41:50.189988+00:00"
     }
   ],
-  "updated_at": "2026-12-04T20:30:39.291498+00:00",
+  "updated_at": "2026-12-05T02:38:03.884892+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -7648,22 +7648,32 @@
       "round": 10,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "Aluron CMC Warta Zawiercie",
       "away": "NEONET Norwid Częstochowa",
-      "home_sets": 1,
+      "home_sets": 3,
       "away_sets": 0,
       "set_scores": [
-        "25:16"
+        "25:16",
+        "25:18",
+        "25:23"
       ],
       "set_points": [
         {
           "home": 25,
           "away": 16
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 25,
+          "away": 23
         }
       ],
-      "home_points": 25,
-      "away_points": 16,
+      "home_points": 75,
+      "away_points": 57,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104873/nocookies/1.html",
       "home_team_id": "2",
@@ -8240,45 +8250,11 @@
       "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
     },
     {
-      "id": "1104885",
-      "league": "men",
-      "competition": "TAURON Liga",
-      "date": "19.12.2026",
-      "time": null,
-      "date_iso": "2026-12-19",
-      "round": 12,
-      "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
-      "home": "GKS Katowice",
-      "away": "ZAKSA Kędzierzyn-Koźle",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
-      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104885/nocookies/1.html",
-      "home_team_id": "18",
-      "away_team_id": "21",
-      "home_logo": "https://www.tauronliga.pl/dl/724988/inline/scalecrop=100x100/035f7d/gks_katowice.png",
-      "away_logo": "https://www.tauronliga.pl/dl/724993/inline/scalecrop=100x100/416fbd/zaksa.png",
-      "venue": {
-        "name": "Arena Katowice",
-        "address": "ul. Nowa Bukowa 1",
-        "city": "Katowice"
-      },
-      "match_number": "078",
-      "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
-    },
-    {
       "id": "1104887",
       "league": "men",
       "competition": "TAURON Liga",
       "date": "19.12.2026",
-      "time": null,
+      "time": "15:00",
       "date_iso": "2026-12-19",
       "round": 12,
       "round_source_label": "Kolejka",
@@ -8298,6 +8274,9 @@
       "away_team_id": "62",
       "home_logo": "https://www.tauronliga.pl/dl/724983/inline/scalecrop=100x100/4ede7c/bogdanka_luk.png",
       "away_logo": "https://www.tauronliga.pl/dl/728192/inline/scalecrop=100x100/e8bac3/pge_projekt_warszawa-1.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HSW Globus",
         "address": "Kazimierza Wielkiego 8",
@@ -8312,7 +8291,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "19.12.2026",
-      "time": null,
+      "time": "18:00",
       "date_iso": "2026-12-19",
       "round": 12,
       "round_source_label": "Kolejka",
@@ -8332,6 +8311,9 @@
       "away_team_id": "71",
       "home_logo": "https://www.tauronliga.pl/dl/724989/inline/scalecrop=100x100/53e6ce/pge_giek_skra.png",
       "away_logo": "https://www.tauronliga.pl/dl/724991/inline/scalecrop=100x100/5c2059/steam_hemarpol.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Hala Energia",
         "address": "Dąbrowskiego 11A",
@@ -8342,11 +8324,48 @@
       "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
     },
     {
+      "id": "1104885",
+      "league": "men",
+      "competition": "TAURON Liga",
+      "date": "19.12.2026",
+      "time": "20:30",
+      "date_iso": "2026-12-19",
+      "round": 12,
+      "round_source_label": "Kolejka",
+      "phase": "Faza Zasadnicza",
+      "status": "scheduled",
+      "home": "GKS Katowice",
+      "away": "ZAKSA Kędzierzyn-Koźle",
+      "home_sets": 0,
+      "away_sets": 0,
+      "set_scores": [],
+      "set_points": [],
+      "home_points": 0,
+      "away_points": 0,
+      "current_points": null,
+      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104885/nocookies/1.html",
+      "home_team_id": "18",
+      "away_team_id": "21",
+      "home_logo": "https://www.tauronliga.pl/dl/724988/inline/scalecrop=100x100/035f7d/gks_katowice.png",
+      "away_logo": "https://www.tauronliga.pl/dl/724993/inline/scalecrop=100x100/416fbd/zaksa.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
+      "venue": {
+        "name": "Arena Katowice",
+        "address": "ul. Nowa Bukowa 1",
+        "city": "Katowice"
+      },
+      "match_number": "078",
+      "term_number": 12,
+      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+    },
+    {
       "id": "1104890",
       "league": "men",
       "competition": "TAURON Liga",
       "date": "20.12.2026",
-      "time": null,
+      "time": "18:00",
       "date_iso": "2026-12-20",
       "round": 12,
       "round_source_label": "Kolejka",
@@ -8366,6 +8385,9 @@
       "away_team_id": "8",
       "home_logo": "https://www.tauronliga.pl/dl/724981/inline/scalecrop=100x100/2806ab/asseco_resovia.png",
       "away_logo": "https://www.tauronliga.pl/dl/727772/inline/scalecrop=100x100/71cb1c/jastrzebie_barkom.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Hala Podpromie",
         "address": "ul. Podpromie 10",
@@ -8380,7 +8402,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "22.12.2026",
-      "time": null,
+      "time": "17:30",
       "date_iso": "2026-12-22",
       "round": 13,
       "round_source_label": "Kolejka",
@@ -8400,6 +8422,9 @@
       "away_team_id": "61",
       "home_logo": "https://www.tauronliga.pl/dl/724993/inline/scalecrop=100x100/416fbd/zaksa.png",
       "away_logo": "https://www.tauronliga.pl/dl/724989/inline/scalecrop=100x100/53e6ce/pge_giek_skra.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HWS Azoty im. K. Pietrzyka",
         "address": "ul Mostowa 1a",
@@ -8414,7 +8439,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "22.12.2026",
-      "time": null,
+      "time": "20:30",
       "date_iso": "2026-12-22",
       "round": 13,
       "round_source_label": "Kolejka",
@@ -8434,6 +8459,9 @@
       "away_team_id": "56",
       "home_logo": "https://www.tauronliga.pl/dl/724984/inline/scalecrop=100x100/922a55/chks_chelm.png",
       "away_logo": "https://www.tauronliga.pl/dl/724992/inline/scalecrop=100x100/a2d2c3/slepsk_malow.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HS MOSiR Chełm",
         "address": "Graniczna 2A",
@@ -8792,7 +8820,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Asseco Resovia Rzeszów",
       "away": "NEONET Norwid Częstochowa",
@@ -8815,7 +8843,7 @@
       },
       "match_number": "096",
       "term_number": 14,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-05T02:38:02.298413+00:00"
     },
     {
       "id": "1104904",
@@ -8826,7 +8854,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Podziemia Kredowe ChKS Chełm",
@@ -8849,7 +8877,7 @@
       },
       "match_number": "097",
       "term_number": 14,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-05T02:38:02.298413+00:00"
     },
     {
       "id": "1104909",
@@ -11711,6 +11739,18 @@
   "table": [
     {
       "rank": 1,
+      "team": "Aluron CMC Warta Zawiercie",
+      "points": 33,
+      "played": 12,
+      "wins": 11,
+      "losses": 1,
+      "sets_for": 33,
+      "sets_against": 6,
+      "points_for": 972,
+      "points_against": 812
+    },
+    {
+      "rank": 2,
       "team": "BOGDANKA LUK Lublin",
       "points": 30,
       "played": 10,
@@ -11720,18 +11760,6 @@
       "sets_against": 2,
       "points_for": 801,
       "points_against": 663
-    },
-    {
-      "rank": 2,
-      "team": "Aluron CMC Warta Zawiercie",
-      "points": 30,
-      "played": 11,
-      "wins": 10,
-      "losses": 1,
-      "sets_for": 30,
-      "sets_against": 6,
-      "points_for": 897,
-      "points_against": 755
     },
     {
       "rank": 3,
@@ -11821,13 +11849,13 @@
       "rank": 10,
       "team": "NEONET Norwid Częstochowa",
       "points": 8,
-      "played": 9,
+      "played": 10,
       "wins": 3,
-      "losses": 6,
+      "losses": 7,
       "sets_for": 13,
-      "sets_against": 23,
-      "points_for": 761,
-      "points_against": 806
+      "sets_against": 26,
+      "points_for": 818,
+      "points_against": 881
     },
     {
       "rank": 11,
