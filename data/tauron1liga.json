@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-05T15:48:40.307138+00:00"
     }
   ],
-  "updated_at": "2026-12-05T15:48:56.714727+00:00",
+  "updated_at": "2026-12-05T20:05:25.113742+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -9820,7 +9820,7 @@
       "date_iso": "2026-12-04",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "finished",
       "home": "BKS Bydgoszcz",
       "away": "KPS Płock",
@@ -9871,7 +9871,7 @@
       "date_iso": "2026-12-05",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "finished",
       "home": "SMS PZPS Spała",
       "away": "BBTS Bielsko-Biała",
@@ -9922,16 +9922,43 @@
       "date_iso": "2026-12-05",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
-      "status": "scheduled",
+      "phase": "Faza Zasadnicza",
+      "status": "finished",
       "home": "CUK Anioły Toruń",
       "away": "KS Sparta Grodzisk Mazowiecki",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "22:25",
+        "21:25",
+        "25:20",
+        "25:21",
+        "15:11"
+      ],
+      "set_points": [
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 20
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 15,
+          "away": 11
+        }
+      ],
+      "home_points": 108,
+      "away_points": 102,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105224/nocookies/1.html",
       "home_team_id": "86",
@@ -9956,16 +9983,43 @@
       "date_iso": "2026-12-05",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
-      "status": "scheduled",
+      "phase": "Faza Zasadnicza",
+      "status": "finished",
       "home": "KPS Siedlce",
       "away": "MCKiS Jaworzno",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 2,
+      "away_sets": 3,
+      "set_scores": [
+        "25:17",
+        "20:25",
+        "18:25",
+        "25:19",
+        "12:15"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 18,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 12,
+          "away": 15
+        }
+      ],
+      "home_points": 100,
+      "away_points": 101,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105218/nocookies/1.html",
       "home_team_id": "39",
@@ -9990,16 +10044,38 @@
       "date_iso": "2026-12-05",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
-      "status": "scheduled",
+      "phase": "Faza Zasadnicza",
+      "status": "finished",
       "home": "KKS MICKIEWICZ Kluczbork",
       "away": "FORT Poznań",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "18:25",
+        "25:19",
+        "25:23",
+        "25:22"
+      ],
+      "set_points": [
+        {
+          "home": 18,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 22
+        }
+      ],
+      "home_points": 93,
+      "away_points": 89,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105222/nocookies/1.html",
       "home_team_id": "37",
@@ -10024,7 +10100,7 @@
       "date_iso": "2026-12-06",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "Stal Nysa",
@@ -10058,7 +10134,7 @@
       "date_iso": "2026-12-06",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -10092,7 +10168,7 @@
       "date_iso": "2026-12-06",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "Nowak-Mosty MKS Będzin",
@@ -10126,7 +10202,7 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "FORT Poznań",
@@ -10160,7 +10236,7 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "Lechia Tomaszów Mazowiecki",
@@ -10194,7 +10270,7 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "MCKiS Jaworzno",
       "away": "BBTS Bielsko-Biała",
@@ -10228,7 +10304,7 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KKS MICKIEWICZ Kluczbork",
       "away": "BKS Bydgoszcz",
@@ -10265,7 +10341,7 @@
       "date_iso": "2026-12-12",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KPS Płock",
       "away": "KS Sparta Grodzisk Mazowiecki",
@@ -14757,6 +14833,18 @@
   "table": [
     {
       "rank": 1,
+      "team": "CUK Anioły Toruń",
+      "points": 28,
+      "played": 12,
+      "wins": 9,
+      "losses": 3,
+      "sets_for": 33,
+      "sets_against": 16,
+      "points_for": 1105,
+      "points_against": 1034
+    },
+    {
+      "rank": 2,
       "team": "PZL LEONARDO Avia Świdnik",
       "points": 27,
       "played": 12,
@@ -14768,19 +14856,19 @@
       "points_against": 1086
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "FORT Poznań",
       "points": 27,
-      "played": 12,
+      "played": 13,
       "wins": 9,
-      "losses": 3,
-      "sets_for": 33,
-      "sets_against": 19,
-      "points_for": 1169,
-      "points_against": 1104
+      "losses": 4,
+      "sets_for": 34,
+      "sets_against": 22,
+      "points_for": 1258,
+      "points_against": 1197
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Stal Nysa",
       "points": 26,
       "played": 10,
@@ -14790,18 +14878,6 @@
       "sets_against": 7,
       "points_for": 868,
       "points_against": 751
-    },
-    {
-      "rank": 4,
-      "team": "CUK Anioły Toruń",
-      "points": 26,
-      "played": 11,
-      "wins": 8,
-      "losses": 3,
-      "sets_for": 30,
-      "sets_against": 14,
-      "points_for": 997,
-      "points_against": 932
     },
     {
       "rank": 5,
@@ -14817,6 +14893,18 @@
     },
     {
       "rank": 6,
+      "team": "KKS MICKIEWICZ Kluczbork",
+      "points": 21,
+      "played": 13,
+      "wins": 7,
+      "losses": 6,
+      "sets_for": 27,
+      "sets_against": 24,
+      "points_for": 1151,
+      "points_against": 1103
+    },
+    {
+      "rank": 7,
       "team": "BBTS Bielsko-Biała",
       "points": 20,
       "played": 12,
@@ -14828,7 +14916,7 @@
       "points_against": 966
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "Lechia Tomaszów Mazowiecki",
       "points": 19,
       "played": 12,
@@ -14838,18 +14926,6 @@
       "sets_against": 25,
       "points_for": 1157,
       "points_against": 1127
-    },
-    {
-      "rank": 8,
-      "team": "KKS MICKIEWICZ Kluczbork",
-      "points": 18,
-      "played": 12,
-      "wins": 6,
-      "losses": 6,
-      "sets_for": 24,
-      "sets_against": 23,
-      "points_for": 1058,
-      "points_against": 1014
     },
     {
       "rank": 9,
@@ -14865,6 +14941,18 @@
     },
     {
       "rank": 10,
+      "team": "MCKiS Jaworzno",
+      "points": 16,
+      "played": 13,
+      "wins": 6,
+      "losses": 7,
+      "sets_for": 23,
+      "sets_against": 29,
+      "points_for": 1139,
+      "points_against": 1165
+    },
+    {
+      "rank": 11,
       "team": "AVIA Sędziszów Małopolski",
       "points": 15,
       "played": 12,
@@ -14876,28 +14964,16 @@
       "points_against": 1126
     },
     {
-      "rank": 11,
-      "team": "MCKiS Jaworzno",
+      "rank": 12,
+      "team": "KPS Siedlce",
       "points": 14,
       "played": 12,
       "wins": 5,
       "losses": 7,
-      "sets_for": 20,
-      "sets_against": 27,
-      "points_for": 1038,
-      "points_against": 1065
-    },
-    {
-      "rank": 12,
-      "team": "KPS Siedlce",
-      "points": 13,
-      "played": 11,
-      "wins": 5,
-      "losses": 6,
-      "sets_for": 17,
-      "sets_against": 22,
-      "points_for": 893,
-      "points_against": 914
+      "sets_for": 19,
+      "sets_against": 25,
+      "points_for": 993,
+      "points_against": 1015
     },
     {
       "rank": 13,
@@ -14914,14 +14990,14 @@
     {
       "rank": 14,
       "team": "KS Sparta Grodzisk Mazowiecki",
-      "points": 10,
-      "played": 11,
+      "points": 11,
+      "played": 12,
       "wins": 4,
-      "losses": 7,
-      "sets_for": 16,
-      "sets_against": 26,
-      "points_for": 903,
-      "points_against": 1009
+      "losses": 8,
+      "sets_for": 18,
+      "sets_against": 29,
+      "points_for": 1005,
+      "points_against": 1117
     },
     {
       "rank": 15,
