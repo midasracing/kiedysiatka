@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1115,7 +1115,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/24.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Energa Trefl Gdańsk",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2213,7 +2213,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2474,7 +2474,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2771,7 +2771,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3032,7 +3032,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3293,7 +3293,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3572,7 +3572,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3833,10 +3833,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-12-05T15:48:11.005216+00:00"
+      "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     }
   ],
-  "updated_at": "2026-12-06T01:39:55.073073+00:00",
+  "updated_at": "2026-12-06T15:50:11.240636+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -7825,16 +7825,23 @@
       "round": 10,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "PGE Projekt Warszawa",
-      "home_sets": 0,
+      "home_sets": 1,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "set_scores": [
+        "25:22"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 22
+        }
+      ],
+      "home_points": 25,
+      "away_points": 22,
+      "current_points": "16:15",
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104872/nocookies/1.html",
       "home_team_id": "21",
       "away_team_id": "62",
@@ -8068,7 +8075,7 @@
       "date_iso": "2026-12-13",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "ZAKSA Kędzierzyn-Koźle",
@@ -8094,7 +8101,7 @@
       },
       "match_number": "077",
       "term_number": 11,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104882",
@@ -8105,7 +8112,7 @@
       "date_iso": "2026-12-13",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "BOGDANKA LUK Lublin",
@@ -8131,7 +8138,7 @@
       },
       "match_number": "075",
       "term_number": 11,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104878",
@@ -8142,7 +8149,7 @@
       "date_iso": "2026-12-14",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "GKS Katowice",
@@ -8168,7 +8175,7 @@
       },
       "match_number": "071",
       "term_number": 11,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104886",
@@ -8233,7 +8240,7 @@
       "date_iso": "2026-12-17",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Energa Indykpol AZS Olsztyn",
       "away": "Podziemia Kredowe ChKS Chełm",
@@ -8259,7 +8266,7 @@
       },
       "match_number": "082",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104891",
@@ -8270,7 +8277,7 @@
       "date_iso": "2026-12-18",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Ślepsk Malow Suwałki",
@@ -8296,7 +8303,7 @@
       },
       "match_number": "084",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104887",
@@ -8307,7 +8314,7 @@
       "date_iso": "2026-12-19",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "BOGDANKA LUK Lublin",
       "away": "PGE Projekt Warszawa",
@@ -8333,7 +8340,7 @@
       },
       "match_number": "080",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104888",
@@ -8344,7 +8351,7 @@
       "date_iso": "2026-12-19",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "PGE GiEK SKRA Bełchatów",
       "away": "NEONET Norwid Częstochowa",
@@ -8370,7 +8377,7 @@
       },
       "match_number": "081",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104885",
@@ -8381,7 +8388,7 @@
       "date_iso": "2026-12-19",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "GKS Katowice",
       "away": "ZAKSA Kędzierzyn-Koźle",
@@ -8407,7 +8414,7 @@
       },
       "match_number": "078",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104890",
@@ -8418,7 +8425,7 @@
       "date_iso": "2026-12-20",
       "round": 12,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Asseco Resovia Rzeszów",
       "away": "Jastrzębie Barkom",
@@ -8444,7 +8451,7 @@
       },
       "match_number": "083",
       "term_number": 12,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104897",
@@ -8455,7 +8462,7 @@
       "date_iso": "2026-12-22",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "PGE GiEK SKRA Bełchatów",
@@ -8481,7 +8488,7 @@
       },
       "match_number": "090",
       "term_number": 13,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104893",
@@ -8492,7 +8499,7 @@
       "date_iso": "2026-12-22",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "Ślepsk Malow Suwałki",
@@ -8518,7 +8525,7 @@
       },
       "match_number": "086",
       "term_number": 13,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104896",
@@ -8529,7 +8536,7 @@
       "date_iso": "2026-12-26",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "Energa Indykpol AZS Olsztyn",
@@ -8552,7 +8559,7 @@
       },
       "match_number": "089",
       "term_number": 13,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104898",
@@ -8563,7 +8570,7 @@
       "date_iso": "2026-12-26",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "BOGDANKA LUK Lublin",
       "away": "Aluron CMC Warta Zawiercie",
@@ -8586,7 +8593,7 @@
       },
       "match_number": "091",
       "term_number": 13,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104895",
@@ -8597,7 +8604,7 @@
       "date_iso": "2026-12-26",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "PGE Projekt Warszawa",
       "away": "Asseco Resovia Rzeszów",
@@ -8620,7 +8627,7 @@
       },
       "match_number": "088",
       "term_number": 13,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104892",
@@ -8699,7 +8706,7 @@
       "date_iso": "2027-01-02",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "BOGDANKA LUK Lublin",
       "away": "ZAKSA Kędzierzyn-Koźle",
@@ -8722,7 +8729,7 @@
       },
       "match_number": "093",
       "term_number": 14,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104901",
@@ -8733,7 +8740,7 @@
       "date_iso": "2027-01-02",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "PGE GiEK SKRA Bełchatów",
@@ -8756,7 +8763,7 @@
       },
       "match_number": "094",
       "term_number": 14,
-      "details_checked_at": "2026-12-03T07:52:00.730820+00:00"
+      "details_checked_at": "2026-12-06T15:49:45.483662+00:00"
     },
     {
       "id": "1104899",
