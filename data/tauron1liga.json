@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-06T15:50:24.518056+00:00"
     }
   ],
-  "updated_at": "2026-12-06T15:50:44.606007+00:00",
+  "updated_at": "2026-12-06T20:04:15.226632+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -10101,15 +10101,42 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "Stal Nysa",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "25:20",
+        "20:25",
+        "15:25",
+        "25:17",
+        "15:11"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 20
+        },
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 15,
+          "away": 11
+        }
+      ],
+      "home_points": 100,
+      "away_points": 98,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105221/nocookies/1.html",
       "home_team_id": "41",
@@ -10135,15 +10162,32 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "AVIA Sędziszów Małopolski",
       "away": "PZL LEONARDO Avia Świdnik",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "away_sets": 3,
+      "set_scores": [
+        "18:25",
+        "16:25",
+        "23:25"
+      ],
+      "set_points": [
+        {
+          "home": 18,
+          "away": 25
+        },
+        {
+          "home": 16,
+          "away": 25
+        },
+        {
+          "home": 23,
+          "away": 25
+        }
+      ],
+      "home_points": 57,
+      "away_points": 75,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105219/nocookies/1.html",
       "home_team_id": "95",
@@ -10169,15 +10213,32 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "ICT PIERROT Czarni Radom",
       "away": "Nowak-Mosty MKS Będzin",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:13",
+        "25:18",
+        "25:23"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 13
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 25,
+          "away": 23
+        }
+      ],
+      "home_points": 75,
+      "away_points": 54,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105220/nocookies/1.html",
       "home_team_id": "85",
@@ -10375,7 +10436,7 @@
       "date_iso": "2026-12-12",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KPS Siedlce",
       "away": "AVIA Sędziszów Małopolski",
@@ -10409,7 +10470,7 @@
       "date_iso": "2026-12-12",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "PZL LEONARDO Avia Świdnik",
       "away": "ICT PIERROT Czarni Radom",
@@ -10446,7 +10507,7 @@
       "date_iso": "2026-12-13",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "CUK Anioły Toruń",
       "away": "SMS PZPS Spała",
@@ -10480,7 +10541,7 @@
       "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "MCKiS Jaworzno",
@@ -10514,7 +10575,7 @@
       "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "SMS PZPS Spała",
       "away": "KPS Płock",
@@ -10548,7 +10609,7 @@
       "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "CUK Anioły Toruń",
       "away": "BBTS Bielsko-Biała",
@@ -10582,7 +10643,7 @@
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "KPS Siedlce",
@@ -10616,7 +10677,7 @@
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -10650,7 +10711,7 @@
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "FORT Poznań",
@@ -10684,7 +10745,7 @@
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BKS Bydgoszcz",
       "away": "Stal Nysa",
@@ -10718,7 +10779,7 @@
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KS Sparta Grodzisk Mazowiecki",
       "away": "KKS MICKIEWICZ Kluczbork",
@@ -10752,7 +10813,7 @@
       "date_iso": "2026-12-22",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "MCKiS Jaworzno",
       "away": "CUK Anioły Toruń",
@@ -10786,7 +10847,7 @@
       "date_iso": "2026-12-22",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "SMS PZPS Spała",
       "away": "KKS MICKIEWICZ Kluczbork",
@@ -10820,7 +10881,7 @@
       "date_iso": "2026-12-22",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "FORT Poznań",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -10854,7 +10915,7 @@
       "date_iso": "2026-12-22",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "AVIA Sędziszów Małopolski",
@@ -10888,7 +10949,7 @@
       "date_iso": "2026-12-23",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "KS Sparta Grodzisk Mazowiecki",
@@ -10922,7 +10983,7 @@
       "date_iso": "2026-12-23",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BKS Bydgoszcz",
       "away": "Nowak-Mosty MKS Będzin",
@@ -10956,7 +11017,7 @@
       "date_iso": "2026-12-23",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BBTS Bielsko-Biała",
       "away": "KPS Płock",
@@ -10993,7 +11054,7 @@
       "date_iso": "2026-12-23",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "KPS Siedlce",
@@ -14833,6 +14894,18 @@
   "table": [
     {
       "rank": 1,
+      "team": "PZL LEONARDO Avia Świdnik",
+      "points": 30,
+      "played": 13,
+      "wins": 11,
+      "losses": 2,
+      "sets_for": 36,
+      "sets_against": 18,
+      "points_for": 1241,
+      "points_against": 1143
+    },
+    {
+      "rank": 2,
       "team": "CUK Anioły Toruń",
       "points": 28,
       "played": 12,
@@ -14844,19 +14917,19 @@
       "points_against": 1034
     },
     {
-      "rank": 2,
-      "team": "PZL LEONARDO Avia Świdnik",
+      "rank": 3,
+      "team": "Stal Nysa",
       "points": 27,
-      "played": 12,
-      "wins": 10,
+      "played": 11,
+      "wins": 9,
       "losses": 2,
-      "sets_for": 33,
-      "sets_against": 18,
-      "points_for": 1166,
-      "points_against": 1086
+      "sets_for": 30,
+      "sets_against": 10,
+      "points_for": 966,
+      "points_against": 851
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "FORT Poznań",
       "points": 27,
       "played": 13,
@@ -14868,31 +14941,31 @@
       "points_against": 1197
     },
     {
-      "rank": 4,
-      "team": "Stal Nysa",
-      "points": 26,
-      "played": 10,
-      "wins": 9,
-      "losses": 1,
-      "sets_for": 28,
-      "sets_against": 7,
-      "points_for": 868,
-      "points_against": 751
-    },
-    {
       "rank": 5,
       "team": "Nowak-Mosty MKS Będzin",
       "points": 24,
-      "played": 12,
+      "played": 13,
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "sets_for": 28,
-      "sets_against": 18,
-      "points_for": 1072,
-      "points_against": 976
+      "sets_against": 21,
+      "points_for": 1126,
+      "points_against": 1051
     },
     {
       "rank": 6,
+      "team": "Lechia Tomaszów Mazowiecki",
+      "points": 21,
+      "played": 13,
+      "wins": 8,
+      "losses": 5,
+      "sets_for": 30,
+      "sets_against": 27,
+      "points_for": 1257,
+      "points_against": 1225
+    },
+    {
+      "rank": 7,
       "team": "KKS MICKIEWICZ Kluczbork",
       "points": 21,
       "played": 13,
@@ -14904,7 +14977,19 @@
       "points_against": 1103
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "team": "ICT PIERROT Czarni Radom",
+      "points": 21,
+      "played": 13,
+      "wins": 6,
+      "losses": 7,
+      "sets_for": 27,
+      "sets_against": 25,
+      "points_for": 1144,
+      "points_against": 1113
+    },
+    {
+      "rank": 9,
       "team": "BBTS Bielsko-Biała",
       "points": 20,
       "played": 12,
@@ -14914,30 +14999,6 @@
       "sets_against": 20,
       "points_for": 998,
       "points_against": 966
-    },
-    {
-      "rank": 8,
-      "team": "Lechia Tomaszów Mazowiecki",
-      "points": 19,
-      "played": 12,
-      "wins": 7,
-      "losses": 5,
-      "sets_for": 27,
-      "sets_against": 25,
-      "points_for": 1157,
-      "points_against": 1127
-    },
-    {
-      "rank": 9,
-      "team": "ICT PIERROT Czarni Radom",
-      "points": 18,
-      "played": 12,
-      "wins": 5,
-      "losses": 7,
-      "sets_for": 24,
-      "sets_against": 25,
-      "points_for": 1069,
-      "points_against": 1059
     },
     {
       "rank": 10,
@@ -14955,13 +15016,13 @@
       "rank": 11,
       "team": "AVIA Sędziszów Małopolski",
       "points": 15,
-      "played": 12,
+      "played": 13,
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "sets_for": 22,
-      "sets_against": 26,
-      "points_for": 1037,
-      "points_against": 1126
+      "sets_against": 29,
+      "points_for": 1094,
+      "points_against": 1201
     },
     {
       "rank": 12,
