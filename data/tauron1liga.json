@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-05T15:48:40.307138+00:00"
     }
   ],
-  "updated_at": "2026-12-05T20:05:25.113742+00:00",
+  "updated_at": "2026-12-06T01:40:04.567889+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11030,7 +11030,7 @@
       "date_iso": "2027-01-05",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "MCKiS Jaworzno",
@@ -11053,7 +11053,7 @@
       },
       "match_number": "129",
       "term_number": 17,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-06T01:40:01.970899+00:00"
     },
     {
       "id": "1105253",
@@ -11064,7 +11064,7 @@
       "date_iso": "2027-01-05",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "PZL LEONARDO Avia Świdnik",
       "away": "BKS Bydgoszcz",
@@ -11087,7 +11087,7 @@
       },
       "match_number": "132",
       "term_number": 17,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-06T01:40:01.970899+00:00"
     },
     {
       "id": "1105254",
@@ -11098,7 +11098,7 @@
       "date_iso": "2027-01-05",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KS Sparta Grodzisk Mazowiecki",
       "away": "Nowak-Mosty MKS Będzin",
@@ -11121,7 +11121,7 @@
       },
       "match_number": "133",
       "term_number": 17,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-06T01:40:01.970899+00:00"
     },
     {
       "id": "1105251",
