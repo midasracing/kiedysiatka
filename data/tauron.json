@@ -3836,7 +3836,7 @@
       "roster_checked_at": "2026-12-06T15:49:52.803634+00:00"
     }
   ],
-  "updated_at": "2026-12-06T20:04:09.533625+00:00",
+  "updated_at": "2026-12-07T01:51:02.567504+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -7884,15 +7884,37 @@
       "round": 10,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "GKS Katowice",
       "away": "Energa Trefl Gdańsk",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:15",
+        "14:25",
+        "25:19",
+        "25:22"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 15
+        },
+        {
+          "home": 14,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 22
+        }
+      ],
+      "home_points": 89,
+      "away_points": 81,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104871/nocookies/1.html",
       "home_team_id": "18",
@@ -11846,6 +11868,18 @@
     },
     {
       "rank": 4,
+      "team": "GKS Katowice",
+      "points": 19,
+      "played": 10,
+      "wins": 7,
+      "losses": 3,
+      "sets_for": 23,
+      "sets_against": 17,
+      "points_for": 878,
+      "points_against": 884
+    },
+    {
+      "rank": 5,
       "team": "ZAKSA Kędzierzyn-Koźle",
       "points": 17,
       "played": 10,
@@ -11857,7 +11891,7 @@
       "points_against": 905
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Asseco Resovia Rzeszów",
       "points": 17,
       "played": 10,
@@ -11867,18 +11901,6 @@
       "sets_against": 20,
       "points_for": 928,
       "points_against": 857
-    },
-    {
-      "rank": 6,
-      "team": "GKS Katowice",
-      "points": 16,
-      "played": 9,
-      "wins": 6,
-      "losses": 3,
-      "sets_for": 20,
-      "sets_against": 16,
-      "points_for": 789,
-      "points_against": 803
     },
     {
       "rank": 7,
@@ -11896,13 +11918,13 @@
       "rank": 8,
       "team": "Energa Trefl Gdańsk",
       "points": 12,
-      "played": 10,
+      "played": 11,
       "wins": 4,
-      "losses": 6,
-      "sets_for": 16,
-      "sets_against": 21,
-      "points_for": 818,
-      "points_against": 852
+      "losses": 7,
+      "sets_for": 17,
+      "sets_against": 24,
+      "points_for": 899,
+      "points_against": 941
     },
     {
       "rank": 9,
