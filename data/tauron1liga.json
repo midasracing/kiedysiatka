@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-07T19:59:36.871116+00:00"
     }
   ],
-  "updated_at": "2026-12-07T20:02:23.832689+00:00",
+  "updated_at": "2026-12-08T01:35:48.607136+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11329,7 +11329,7 @@
       "date_iso": "2027-01-07",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "SMS PZPS Spała",
@@ -11352,7 +11352,7 @@
       },
       "match_number": "134",
       "term_number": 17,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-08T01:35:47.105326+00:00"
     },
     {
       "id": "1105258",

@@ -3836,7 +3836,7 @@
       "roster_checked_at": "2026-12-07T19:56:54.524494+00:00"
     }
   ],
-  "updated_at": "2026-12-07T19:59:32.536628+00:00",
+  "updated_at": "2026-12-08T01:35:42.357589+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8675,7 +8675,7 @@
       "date_iso": "2026-12-27",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "GKS Katowice",
       "away": "Jastrzębie Barkom",
@@ -8709,7 +8709,7 @@
       "date_iso": "2026-12-27",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Stilon Gorzów",
@@ -8811,7 +8811,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Aluron CMC Warta Zawiercie",
       "away": "GKS Katowice",
@@ -8845,7 +8845,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Energa Indykpol AZS Olsztyn",
       "away": "PGE Projekt Warszawa",
@@ -8879,7 +8879,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Jastrzębie Barkom",
       "away": "Ślepsk Malow Suwałki",
