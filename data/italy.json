@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-06T22:45:55.110594+00:00",
+  "updated_at": "2026-12-09T01:50:12.916953+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -139,16 +139,40 @@
       "rank": 6
     },
     {
-      "team": "Vero Volley Monza",
-      "played": 8,
+      "team": "Allianz Milano",
+      "played": 9,
       "wins": 3,
-      "losses": 5,
-      "points": 8,
-      "sets_for": 11,
-      "sets_against": 18,
-      "points_for": 625,
-      "points_against": 681,
+      "losses": 6,
+      "points": 9,
+      "sets_for": 13,
+      "sets_against": 21,
+      "points_for": 734,
+      "points_against": 777,
       "rank": 7
+    },
+    {
+      "team": "Cisterna Volley",
+      "played": 9,
+      "wins": 3,
+      "losses": 6,
+      "points": 9,
+      "sets_for": 11,
+      "sets_against": 20,
+      "points_for": 675,
+      "points_against": 730,
+      "rank": 8
+    },
+    {
+      "team": "Vero Volley Monza",
+      "played": 9,
+      "wins": 3,
+      "losses": 6,
+      "points": 8,
+      "sets_for": 12,
+      "sets_against": 21,
+      "points_for": 718,
+      "points_against": 777,
+      "rank": 9
     },
     {
       "team": "Rana Verona",
@@ -160,42 +184,18 @@
       "sets_against": 22,
       "points_for": 738,
       "points_against": 792,
-      "rank": 8
-    },
-    {
-      "team": "Allianz Milano",
-      "played": 8,
-      "wins": 2,
-      "losses": 6,
-      "points": 6,
-      "sets_for": 10,
-      "sets_against": 20,
-      "points_for": 637,
-      "points_against": 692,
-      "rank": 9
-    },
-    {
-      "team": "Tinet Prata di Pordenone",
-      "played": 8,
-      "wins": 2,
-      "losses": 6,
-      "points": 6,
-      "sets_for": 8,
-      "sets_against": 19,
-      "points_for": 592,
-      "points_against": 651,
       "rank": 10
     },
     {
-      "team": "Cisterna Volley",
-      "played": 8,
+      "team": "Tinet Prata di Pordenone",
+      "played": 9,
       "wins": 2,
-      "losses": 6,
+      "losses": 7,
       "points": 6,
-      "sets_for": 8,
-      "sets_against": 19,
-      "points_for": 579,
-      "points_against": 637,
+      "sets_for": 9,
+      "sets_against": 22,
+      "points_for": 677,
+      "points_against": 748,
       "rank": 11
     },
     {
@@ -3182,7 +3182,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-andata-51",
+      "id": "it-40335",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 9",
       "date": "08.12.2026",
@@ -3191,33 +3191,55 @@
       "away": "Cisterna Volley",
       "home_team_id": "6868",
       "away_team_id": "6859",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40335",
       "venue": {
         "name": "OpiquadArena",
-        "city": "Monza (MB)"
+        "city": "Monza"
       },
       "match_number": "51",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "25:21",
+        "23:25",
+        "22:25",
+        "23:25"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-09T01:50:12.061620+00:00",
       "league": "italy",
       "date_iso": "2026-12-08",
       "phase": "Zasadnicza",
       "round": 9,
       "term_number": 9,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 23,
+          "away": 25
+        }
+      ],
+      "home_points": 93,
+      "away_points": 96,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-andata-54",
+      "id": "it-40338",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 9",
       "date": "08.12.2026",
@@ -3226,30 +3248,52 @@
       "away": "Allianz Milano",
       "home_team_id": "6897",
       "away_team_id": "6858",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40338",
       "venue": {
         "name": "Palasport \"Crisafulli\"",
-        "city": "Pordenone (PN)"
+        "city": "Pordenone"
       },
       "match_number": "54",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "23:25",
+        "25:22",
+        "18:25",
+        "19:25"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-09T01:50:12.663630+00:00",
       "league": "italy",
       "date_iso": "2026-12-08",
       "phase": "Zasadnicza",
       "round": 9,
       "term_number": 9,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 18,
+          "away": 25
+        },
+        {
+          "home": 19,
+          "away": 25
+        }
+      ],
+      "home_points": 85,
+      "away_points": 97,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-andata-56",
