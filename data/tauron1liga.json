@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     }
   ],
-  "updated_at": "2026-12-11T05:33:35.670827+00:00",
+  "updated_at": "2026-12-11T23:45:29.329431+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -10263,16 +10263,38 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "phase": "Zasadnicza",
+      "status": "finished",
       "home": "Stal Nysa",
       "away": "FORT Poznań",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:14",
+        "25:21",
+        "21:25",
+        "25:16"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 14
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 96,
+      "away_points": 76,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105230/nocookies/1.html",
       "home_team_id": "90",
@@ -10286,7 +10308,7 @@
       },
       "match_number": "109",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:49:00.624825+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105231",
@@ -10297,16 +10319,33 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "phase": "Zasadnicza",
+      "status": "finished",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "Lechia Tomaszów Mazowiecki",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "away_sets": 3,
+      "set_scores": [
+        "20:25",
+        "23:25",
+        "23:25"
+      ],
+      "set_points": [
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 23,
+          "away": 25
+        }
+      ],
+      "home_points": 66,
+      "away_points": 75,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105231/nocookies/1.html",
       "home_team_id": "53",
@@ -10320,7 +10359,7 @@
       },
       "match_number": "110",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:49:00.624825+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105226",
@@ -10331,16 +10370,38 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "phase": "Zasadnicza",
+      "status": "finished",
       "home": "MCKiS Jaworzno",
       "away": "BBTS Bielsko-Biała",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:18",
+        "25:16",
+        "19:25",
+        "29:27"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 29,
+          "away": 27
+        }
+      ],
+      "home_points": 98,
+      "away_points": 86,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105226/nocookies/1.html",
       "home_team_id": "51",
@@ -10354,7 +10415,7 @@
       },
       "match_number": "105",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:49:00.624825+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105229",
@@ -10365,16 +10426,38 @@
       "date_iso": "2026-12-11",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "phase": "Zasadnicza",
+      "status": "finished",
       "home": "KKS MICKIEWICZ Kluczbork",
       "away": "BKS Bydgoszcz",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:19",
+        "21:25",
+        "25:22",
+        "25:16"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 96,
+      "away_points": 82,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105229/nocookies/1.html",
       "home_team_id": "37",
@@ -10391,7 +10474,7 @@
       },
       "match_number": "108",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:49:00.624825+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105228",
@@ -10402,7 +10485,7 @@
       "date_iso": "2026-12-12",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KPS Płock",
       "away": "KS Sparta Grodzisk Mazowiecki",
@@ -10425,7 +10508,7 @@
       },
       "match_number": "107",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:49:00.624825+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105233",
@@ -10533,45 +10616,11 @@
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
     {
-      "id": "1105234",
-      "league": "first",
-      "competition": "TAURON 1. Liga",
-      "date": "18.12.2026",
-      "time": null,
-      "date_iso": "2026-12-18",
-      "round": 15,
-      "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
-      "home": "AVIA Sędziszów Małopolski",
-      "away": "MCKiS Jaworzno",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
-      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105234/nocookies/1.html",
-      "home_team_id": "95",
-      "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "venue": {
-        "name": "Hala sportowa przy SP2",
-        "address": "Ul. Ks. Stanisława Maciąga 3",
-        "city": "Sędziszów Małopolski"
-      },
-      "match_number": "113",
-      "term_number": 15,
-      "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
-    },
-    {
       "id": "1105240",
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "18.12.2026",
-      "time": null,
+      "time": "17:00",
       "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -10605,7 +10654,7 @@
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "18.12.2026",
-      "time": null,
+      "time": "17:00",
       "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -10635,18 +10684,18 @@
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
     {
-      "id": "1105235",
+      "id": "1105234",
       "league": "first",
       "competition": "TAURON 1. Liga",
-      "date": "19.12.2026",
-      "time": null,
-      "date_iso": "2026-12-19",
+      "date": "18.12.2026",
+      "time": "18:00",
+      "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
       "status": "scheduled",
-      "home": "ICT PIERROT Czarni Radom",
-      "away": "KPS Siedlce",
+      "home": "AVIA Sędziszów Małopolski",
+      "away": "MCKiS Jaworzno",
       "home_sets": 0,
       "away_sets": 0,
       "set_scores": [],
@@ -10654,17 +10703,17 @@
       "home_points": 0,
       "away_points": 0,
       "current_points": null,
-      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105235/nocookies/1.html",
-      "home_team_id": "85",
-      "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105234/nocookies/1.html",
+      "home_team_id": "95",
+      "away_team_id": "51",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
       "venue": {
-        "name": "ENEA RCS",
-        "address": "Struga 63",
-        "city": "Radom"
+        "name": "Hala sportowa przy SP2",
+        "address": "Ul. Ks. Stanisława Maciąga 3",
+        "city": "Sędziszów Małopolski"
       },
-      "match_number": "114",
+      "match_number": "113",
       "term_number": 15,
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
@@ -10672,9 +10721,9 @@
       "id": "1105236",
       "league": "first",
       "competition": "TAURON 1. Liga",
-      "date": "19.12.2026",
-      "time": null,
-      "date_iso": "2026-12-19",
+      "date": "18.12.2026",
+      "time": "18:00",
+      "date_iso": "2026-12-18",
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
@@ -10703,18 +10752,18 @@
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
     {
-      "id": "1105237",
+      "id": "1105239",
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "19.12.2026",
-      "time": null,
+      "time": "16:00",
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
       "status": "scheduled",
-      "home": "Nowak-Mosty MKS Będzin",
-      "away": "FORT Poznań",
+      "home": "KS Sparta Grodzisk Mazowiecki",
+      "away": "KKS MICKIEWICZ Kluczbork",
       "home_sets": 0,
       "away_sets": 0,
       "set_scores": [],
@@ -10722,17 +10771,20 @@
       "home_points": 0,
       "away_points": 0,
       "current_points": null,
-      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105237/nocookies/1.html",
-      "home_team_id": "53",
-      "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105239/nocookies/1.html",
+      "home_team_id": "89",
+      "away_team_id": "37",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "broadcast": [
+        "Polsat Box"
+      ],
       "venue": {
-        "name": "Będzin Arena",
-        "address": "ul. Sportowa 20",
-        "city": "Będzin"
+        "name": "HWS CAiIS",
+        "address": "Sportwa 29",
+        "city": "Grodzisk Mazowiecki"
       },
-      "match_number": "116",
+      "match_number": "118",
       "term_number": 15,
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
@@ -10741,7 +10793,7 @@
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "19.12.2026",
-      "time": null,
+      "time": "17:00",
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -10771,18 +10823,18 @@
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
     {
-      "id": "1105239",
+      "id": "1105235",
       "league": "first",
       "competition": "TAURON 1. Liga",
       "date": "19.12.2026",
-      "time": "16:00",
+      "time": "18:00",
       "date_iso": "2026-12-19",
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
       "status": "scheduled",
-      "home": "KS Sparta Grodzisk Mazowiecki",
-      "away": "KKS MICKIEWICZ Kluczbork",
+      "home": "ICT PIERROT Czarni Radom",
+      "away": "KPS Siedlce",
       "home_sets": 0,
       "away_sets": 0,
       "set_scores": [],
@@ -10790,17 +10842,51 @@
       "home_points": 0,
       "away_points": 0,
       "current_points": null,
-      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105239/nocookies/1.html",
-      "home_team_id": "89",
-      "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105235/nocookies/1.html",
+      "home_team_id": "85",
+      "away_team_id": "39",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
       "venue": {
-        "name": "HWS CAiIS",
-        "address": "Sportwa 29",
-        "city": "Grodzisk Mazowiecki"
+        "name": "ENEA RCS",
+        "address": "Struga 63",
+        "city": "Radom"
       },
-      "match_number": "118",
+      "match_number": "114",
+      "term_number": 15,
+      "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
+    },
+    {
+      "id": "1105237",
+      "league": "first",
+      "competition": "TAURON 1. Liga",
+      "date": "19.12.2026",
+      "time": "18:00",
+      "date_iso": "2026-12-19",
+      "round": 15,
+      "round_source_label": "Kolejka",
+      "phase": "Faza Zasadnicza",
+      "status": "scheduled",
+      "home": "Nowak-Mosty MKS Będzin",
+      "away": "FORT Poznań",
+      "home_sets": 0,
+      "away_sets": 0,
+      "set_scores": [],
+      "set_points": [],
+      "home_points": 0,
+      "away_points": 0,
+      "current_points": null,
+      "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105237/nocookies/1.html",
+      "home_team_id": "53",
+      "away_team_id": "57",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "venue": {
+        "name": "Będzin Arena",
+        "address": "ul. Sportowa 20",
+        "city": "Będzin"
+      },
+      "match_number": "116",
       "term_number": 15,
       "details_checked_at": "2026-12-09T21:24:39.714873+00:00"
     },
@@ -11329,7 +11415,7 @@
       "date_iso": "2027-01-07",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "SMS PZPS Spała",
@@ -11567,7 +11653,7 @@
       "date_iso": "2027-01-11",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KS Sparta Grodzisk Mazowiecki",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -11590,7 +11676,7 @@
       },
       "match_number": "141",
       "term_number": 18,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
     },
     {
       "id": "1105260",
@@ -14906,6 +14992,18 @@
     },
     {
       "rank": 2,
+      "team": "Stal Nysa",
+      "points": 30,
+      "played": 12,
+      "wins": 10,
+      "losses": 2,
+      "sets_for": 33,
+      "sets_against": 11,
+      "points_for": 1062,
+      "points_against": 927
+    },
+    {
+      "rank": 3,
       "team": "CUK Anioły Toruń",
       "points": 28,
       "played": 12,
@@ -14917,64 +15015,52 @@
       "points_against": 1034
     },
     {
-      "rank": 3,
-      "team": "Stal Nysa",
-      "points": 27,
-      "played": 11,
-      "wins": 9,
-      "losses": 2,
-      "sets_for": 30,
-      "sets_against": 10,
-      "points_for": 966,
-      "points_against": 851
-    },
-    {
       "rank": 4,
       "team": "FORT Poznań",
       "points": 27,
-      "played": 13,
+      "played": 14,
       "wins": 9,
-      "losses": 4,
-      "sets_for": 34,
-      "sets_against": 22,
-      "points_for": 1258,
-      "points_against": 1197
+      "losses": 5,
+      "sets_for": 35,
+      "sets_against": 25,
+      "points_for": 1334,
+      "points_against": 1293
     },
     {
       "rank": 5,
-      "team": "Nowak-Mosty MKS Będzin",
+      "team": "Lechia Tomaszów Mazowiecki",
       "points": 24,
-      "played": 13,
-      "wins": 8,
+      "played": 14,
+      "wins": 9,
       "losses": 5,
-      "sets_for": 28,
-      "sets_against": 21,
-      "points_for": 1126,
-      "points_against": 1051
+      "sets_for": 33,
+      "sets_against": 27,
+      "points_for": 1332,
+      "points_against": 1291
     },
     {
       "rank": 6,
-      "team": "Lechia Tomaszów Mazowiecki",
-      "points": 21,
-      "played": 13,
+      "team": "KKS MICKIEWICZ Kluczbork",
+      "points": 24,
+      "played": 14,
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "sets_for": 30,
-      "sets_against": 27,
-      "points_for": 1257,
-      "points_against": 1225
+      "sets_against": 25,
+      "points_for": 1247,
+      "points_against": 1185
     },
     {
       "rank": 7,
-      "team": "KKS MICKIEWICZ Kluczbork",
-      "points": 21,
-      "played": 13,
-      "wins": 7,
+      "team": "Nowak-Mosty MKS Będzin",
+      "points": 24,
+      "played": 14,
+      "wins": 8,
       "losses": 6,
-      "sets_for": 27,
+      "sets_for": 28,
       "sets_against": 24,
-      "points_for": 1151,
-      "points_against": 1103
+      "points_for": 1192,
+      "points_against": 1126
     },
     {
       "rank": 8,
@@ -14992,25 +15078,25 @@
       "rank": 9,
       "team": "BBTS Bielsko-Biała",
       "points": 20,
-      "played": 12,
+      "played": 13,
       "wins": 6,
-      "losses": 6,
-      "sets_for": 24,
-      "sets_against": 20,
-      "points_for": 998,
-      "points_against": 966
+      "losses": 7,
+      "sets_for": 25,
+      "sets_against": 23,
+      "points_for": 1084,
+      "points_against": 1064
     },
     {
       "rank": 10,
       "team": "MCKiS Jaworzno",
-      "points": 16,
-      "played": 13,
-      "wins": 6,
+      "points": 19,
+      "played": 14,
+      "wins": 7,
       "losses": 7,
-      "sets_for": 23,
-      "sets_against": 29,
-      "points_for": 1139,
-      "points_against": 1165
+      "sets_for": 26,
+      "sets_against": 30,
+      "points_for": 1237,
+      "points_against": 1251
     },
     {
       "rank": 11,
@@ -15040,13 +15126,13 @@
       "rank": 13,
       "team": "BKS Bydgoszcz",
       "points": 13,
-      "played": 12,
+      "played": 13,
       "wins": 4,
-      "losses": 8,
-      "sets_for": 19,
-      "sets_against": 28,
-      "points_for": 999,
-      "points_against": 1056
+      "losses": 9,
+      "sets_for": 20,
+      "sets_against": 31,
+      "points_for": 1081,
+      "points_against": 1152
     },
     {
       "rank": 14,

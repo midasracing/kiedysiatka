@@ -3836,7 +3836,7 @@
       "roster_checked_at": "2026-12-11T05:32:52.595913+00:00"
     }
   ],
-  "updated_at": "2026-12-11T05:33:11.211436+00:00",
+  "updated_at": "2026-12-11T23:45:19.169608+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8001,7 +8001,7 @@
       "date_iso": "2026-12-12",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Jastrzębie Barkom",
       "away": "Energa Indykpol AZS Olsztyn",
@@ -8027,7 +8027,7 @@
       },
       "match_number": "073",
       "term_number": 11,
-      "details_checked_at": "2026-12-08T18:48:49.082488+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104881",
@@ -8038,7 +8038,7 @@
       "date_iso": "2026-12-12",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "PGE GiEK SKRA Bełchatów",
@@ -8064,7 +8064,7 @@
       },
       "match_number": "074",
       "term_number": 11,
-      "details_checked_at": "2026-12-08T18:48:49.082488+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104879",
@@ -8075,7 +8075,7 @@
       "date_iso": "2026-12-13",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Ślepsk Malow Suwałki",
       "away": "Asseco Resovia Rzeszów",
@@ -8101,7 +8101,7 @@
       },
       "match_number": "072",
       "term_number": 11,
-      "details_checked_at": "2026-12-08T18:48:49.082488+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104884",
@@ -8913,7 +8913,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Asseco Resovia Rzeszów",
       "away": "NEONET Norwid Częstochowa",
@@ -8936,7 +8936,7 @@
       },
       "match_number": "096",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:48:49.082488+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104904",
@@ -8947,7 +8947,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Podziemia Kredowe ChKS Chełm",
@@ -8970,7 +8970,7 @@
       },
       "match_number": "097",
       "term_number": 14,
-      "details_checked_at": "2026-12-08T18:48:49.082488+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104909",
@@ -8981,7 +8981,7 @@
       "date_iso": "2027-01-08",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Energa Indykpol AZS Olsztyn",
@@ -9004,7 +9004,7 @@
       },
       "match_number": "102",
       "term_number": 15,
-      "details_checked_at": "2026-12-08T23:18:28.187068+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104907",
@@ -9185,7 +9185,7 @@
       "date_iso": "2027-01-11",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "Aluron CMC Warta Zawiercie",
@@ -9208,7 +9208,7 @@
       },
       "match_number": "105",
       "term_number": 15,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
     },
     {
       "id": "1104919",
