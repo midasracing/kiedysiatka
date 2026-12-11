@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/95.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "BBTS Bielsko-Biała",
@@ -521,7 +521,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/12.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "BKS Bydgoszcz",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/16.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "CUK Anioły Toruń",
@@ -1079,7 +1079,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/86.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "FORT Poznań",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/57.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "ICT PIERROT Czarni Radom",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/85.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "KKS MICKIEWICZ Kluczbork",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/37.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "KPS Płock",
@@ -2086,24 +2086,6 @@
           "profile_checked_at": "2026-12-07T20:00:41.752400+00:00"
         },
         {
-          "id": "3139",
-          "season_id": "55",
-          "team_id": "94",
-          "first_name": "Kevin",
-          "last_name": "Janzen",
-          "full_name": "Kevin Janzen",
-          "name_split_method": "first_space",
-          "photo": "https://www.tauron1liga.pl/dl/729045/inline/crop=838x87x2274x2953,scalecrop=315x630/357926/kevin_janzen_11.png",
-          "number": 11,
-          "position": "Atakujący",
-          "height_cm": 198.0,
-          "weight_kg": 90.0,
-          "spike_reach_cm": 358.0,
-          "source_url": "https://www.tauron1liga.pl/players/id/3139/tour/55.html",
-          "roster_source_url": "https://www.tauron1liga.pl/teams/id/94.html",
-          "profile_checked_at": "2026-12-07T20:00:44.043759+00:00"
-        },
-        {
           "id": "2915",
           "season_id": "55",
           "team_id": "94",
@@ -2192,10 +2174,28 @@
           "source_url": "https://www.tauron1liga.pl/players/id/3137/tour/55.html",
           "roster_source_url": "https://www.tauron1liga.pl/teams/id/94.html",
           "profile_checked_at": "2026-12-07T20:00:56.019485+00:00"
+        },
+        {
+          "id": "3295",
+          "season_id": "55",
+          "team_id": "94",
+          "first_name": "Clay",
+          "last_name": "Wieter",
+          "full_name": "Clay Wieter",
+          "name_split_method": "first_space",
+          "photo": null,
+          "number": 26,
+          "position": "Przyjmujący",
+          "height_cm": 198.0,
+          "weight_kg": 90.0,
+          "spike_reach_cm": 335.0,
+          "source_url": "https://www.tauron1liga.pl/players/id/3295/tour/55.html",
+          "roster_source_url": "https://www.tauron1liga.pl/teams/id/94.html",
+          "profile_checked_at": "2026-12-11T05:33:28.553401+00:00"
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/94.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "KPS Siedlce",
@@ -2456,7 +2456,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/39.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "KS Sparta Grodzisk Mazowiecki",
@@ -2753,7 +2753,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/89.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "Lechia Tomaszów Mazowiecki",
@@ -3014,7 +3014,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/41.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "MCKiS Jaworzno",
@@ -3275,7 +3275,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/51.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "Nowak-Mosty MKS Będzin",
@@ -3590,7 +3590,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/53.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "PZL LEONARDO Avia Świdnik",
@@ -3887,7 +3887,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/5.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "SMS PZPS Spała",
@@ -4220,7 +4220,7 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/66.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     },
     {
       "name": "Stal Nysa",
@@ -4499,10 +4499,10 @@
         }
       ],
       "roster_source_url": "https://www.tauron1liga.pl/teams/id/90.html",
-      "roster_checked_at": "2026-12-10T02:39:47.538766+00:00"
+      "roster_checked_at": "2026-12-11T05:33:17.107791+00:00"
     }
   ],
-  "updated_at": "2026-12-10T23:09:43.878399+00:00",
+  "updated_at": "2026-12-11T05:33:35.670827+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11329,7 +11329,7 @@
       "date_iso": "2027-01-07",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "SMS PZPS Spała",
@@ -11352,7 +11352,7 @@
       },
       "match_number": "134",
       "term_number": 17,
-      "details_checked_at": "2026-12-08T01:35:47.105326+00:00"
+      "details_checked_at": "2026-12-11T05:33:15.800324+00:00"
     },
     {
       "id": "1105258",
@@ -11499,7 +11499,7 @@
       "date_iso": "2027-01-10",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "FORT Poznań",
       "away": "AVIA Sędziszów Małopolski",
@@ -11533,7 +11533,7 @@
       "date_iso": "2027-01-10",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "ICT PIERROT Czarni Radom",
