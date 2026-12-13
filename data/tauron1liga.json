@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-12T22:30:38.727292+00:00"
     }
   ],
-  "updated_at": "2026-12-13T04:04:57.453662+00:00",
+  "updated_at": "2026-12-13T21:57:43.201403+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -10662,15 +10662,32 @@
       "round": 14,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "CUK Anioły Toruń",
       "away": "SMS PZPS Spała",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:21",
+        "25:16",
+        "25:15"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 25,
+          "away": 16
+        },
+        {
+          "home": 25,
+          "away": 15
+        }
+      ],
+      "home_points": 75,
+      "away_points": 52,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105227/nocookies/1.html",
       "home_team_id": "86",
@@ -11350,7 +11367,7 @@
       "date_iso": "2027-01-06",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "Lechia Tomaszów Mazowiecki",
@@ -11384,7 +11401,7 @@
       "date_iso": "2027-01-06",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KPS Siedlce",
       "away": "FORT Poznań",
@@ -11418,7 +11435,7 @@
       "date_iso": "2027-01-06",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KKS MICKIEWICZ Kluczbork",
       "away": "BBTS Bielsko-Biała",
@@ -11452,7 +11469,7 @@
       "date_iso": "2027-01-06",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KPS Płock",
       "away": "CUK Anioły Toruń",
@@ -11520,7 +11537,7 @@
       "date_iso": "2027-01-09",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "MCKiS Jaworzno",
       "away": "KPS Płock",
@@ -11554,7 +11571,7 @@
       "date_iso": "2027-01-09",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "CUK Anioły Toruń",
       "away": "KKS MICKIEWICZ Kluczbork",
@@ -11588,7 +11605,7 @@
       "date_iso": "2027-01-09",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "SMS PZPS Spała",
       "away": "Nowak-Mosty MKS Będzin",
@@ -11622,7 +11639,7 @@
       "date_iso": "2027-01-09",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BKS Bydgoszcz",
       "away": "KPS Siedlce",
@@ -11758,7 +11775,7 @@
       "date_iso": "2027-01-12",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BBTS Bielsko-Biała",
       "away": "Stal Nysa",
@@ -15063,6 +15080,18 @@
     },
     {
       "rank": 2,
+      "team": "CUK Anioły Toruń",
+      "points": 31,
+      "played": 13,
+      "wins": 10,
+      "losses": 3,
+      "sets_for": 36,
+      "sets_against": 16,
+      "points_for": 1180,
+      "points_against": 1086
+    },
+    {
+      "rank": 3,
       "team": "Stal Nysa",
       "points": 30,
       "played": 12,
@@ -15072,18 +15101,6 @@
       "sets_against": 11,
       "points_for": 1062,
       "points_against": 927
-    },
-    {
-      "rank": 3,
-      "team": "CUK Anioły Toruń",
-      "points": 28,
-      "played": 12,
-      "wins": 9,
-      "losses": 3,
-      "sets_for": 33,
-      "sets_against": 16,
-      "points_for": 1105,
-      "points_against": 1034
     },
     {
       "rank": 4,
@@ -15233,13 +15250,13 @@
       "rank": 16,
       "team": "SMS PZPS Spała",
       "points": 4,
-      "played": 13,
+      "played": 14,
       "wins": 1,
-      "losses": 12,
+      "losses": 13,
       "sets_for": 10,
-      "sets_against": 37,
-      "points_for": 963,
-      "points_against": 1135
+      "sets_against": 40,
+      "points_for": 1015,
+      "points_against": 1210
     }
   ],
   "source": "https://www.tauron1liga.pl",
