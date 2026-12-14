@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-13T19:00:38.316071+00:00",
+  "updated_at": "2026-12-14T20:46:40.354220+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -91,6 +91,18 @@
       "rank": 2
     },
     {
+      "team": "Itas Trentino",
+      "played": 10,
+      "wins": 8,
+      "losses": 2,
+      "points": 23,
+      "sets_for": 26,
+      "sets_against": 10,
+      "points_for": 811,
+      "points_against": 735,
+      "rank": 3
+    },
+    {
       "team": "Gas Sales Bluenergy Piacenza",
       "played": 10,
       "wins": 7,
@@ -100,18 +112,6 @@
       "sets_against": 10,
       "points_for": 810,
       "points_against": 757,
-      "rank": 3
-    },
-    {
-      "team": "Itas Trentino",
-      "played": 9,
-      "wins": 7,
-      "losses": 2,
-      "points": 21,
-      "sets_for": 23,
-      "sets_against": 8,
-      "points_for": 699,
-      "points_against": 636,
       "rank": 4
     },
     {
@@ -163,6 +163,18 @@
       "rank": 8
     },
     {
+      "team": "Vero Volley Monza",
+      "played": 10,
+      "wins": 3,
+      "losses": 7,
+      "points": 9,
+      "sets_for": 14,
+      "sets_against": 24,
+      "points_for": 817,
+      "points_against": 889,
+      "rank": 9
+    },
+    {
       "team": "Allianz Milano",
       "played": 10,
       "wins": 3,
@@ -172,18 +184,6 @@
       "sets_against": 24,
       "points_for": 809,
       "points_against": 859,
-      "rank": 9
-    },
-    {
-      "team": "Vero Volley Monza",
-      "played": 9,
-      "wins": 3,
-      "losses": 6,
-      "points": 8,
-      "sets_for": 12,
-      "sets_against": 21,
-      "points_for": 718,
-      "points_against": 777,
       "rank": 10
     },
     {
@@ -3509,7 +3509,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-andata-57",
+      "id": "it-40341",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 10",
       "date": "13.12.2026",
@@ -3518,30 +3518,57 @@
       "away": "Vero Volley Monza",
       "home_team_id": "6862",
       "away_team_id": "6868",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40341",
       "venue": {
         "name": "BTS Arena",
-        "city": "Trento (TN)"
+        "city": "Trento"
       },
       "match_number": "57",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "25:19",
+        "25:18",
+        "26:28",
+        "21:25",
+        "15:9"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-14T20:46:40.100735+00:00",
       "league": "italy",
       "date_iso": "2026-12-13",
       "phase": "Zasadnicza",
       "round": 10,
       "term_number": 10,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 26,
+          "away": 28
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 9
+        }
+      ],
+      "home_points": 112,
+      "away_points": 99,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-andata-63",
