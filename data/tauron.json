@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-14T03:31:22.476782+00:00"
     }
   ],
-  "updated_at": "2026-12-14T03:31:45.350616+00:00",
+  "updated_at": "2026-12-15T02:13:49.212212+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8137,7 +8137,7 @@
       "date_iso": "2026-12-13",
       "round": 11,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "finished",
       "home": "Ślepsk Malow Suwałki",
       "away": "Asseco Resovia Rzeszów",
@@ -8185,7 +8185,7 @@
       },
       "match_number": "072",
       "term_number": 11,
-      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104884",
@@ -8305,15 +8305,42 @@
       "round": 11,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Stilon Gorzów",
       "away": "GKS Katowice",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "26:28",
+        "27:29",
+        "25:19",
+        "25:22",
+        "16:14"
+      ],
+      "set_points": [
+        {
+          "home": 26,
+          "away": 28
+        },
+        {
+          "home": 27,
+          "away": 29
+        },
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 16,
+          "away": 14
+        }
+      ],
+      "home_points": 119,
+      "away_points": 112,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104878/nocookies/1.html",
       "home_team_id": "28",
@@ -8802,7 +8829,7 @@
       "date_iso": "2026-12-27",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Stilon Gorzów",
@@ -8839,7 +8866,7 @@
       "date_iso": "2026-12-27",
       "round": 13,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "GKS Katowice",
       "away": "Jastrzębie Barkom",
@@ -8944,7 +8971,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Aluron CMC Warta Zawiercie",
       "away": "GKS Katowice",
@@ -8978,7 +9005,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Energa Indykpol AZS Olsztyn",
       "away": "PGE Projekt Warszawa",
@@ -9012,7 +9039,7 @@
       "date_iso": "2027-01-03",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Jastrzębie Barkom",
       "away": "Ślepsk Malow Suwałki",
@@ -9046,7 +9073,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Asseco Resovia Rzeszów",
       "away": "NEONET Norwid Częstochowa",
@@ -9069,7 +9096,7 @@
       },
       "match_number": "096",
       "term_number": 14,
-      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104904",
@@ -9080,7 +9107,7 @@
       "date_iso": "2027-01-04",
       "round": 14,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Podziemia Kredowe ChKS Chełm",
@@ -9103,7 +9130,7 @@
       },
       "match_number": "097",
       "term_number": 14,
-      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104909",
@@ -9114,7 +9141,7 @@
       "date_iso": "2027-01-08",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Energa Indykpol AZS Olsztyn",
@@ -9137,7 +9164,7 @@
       },
       "match_number": "102",
       "term_number": 15,
-      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104907",
@@ -9216,7 +9243,7 @@
       "date_iso": "2027-01-10",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "GKS Katowice",
       "away": "Ślepsk Malow Suwałki",
@@ -9250,7 +9277,7 @@
       "date_iso": "2027-01-10",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "PGE Projekt Warszawa",
       "away": "PGE GiEK SKRA Bełchatów",
@@ -9284,7 +9311,7 @@
       "date_iso": "2027-01-10",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "BOGDANKA LUK Lublin",
@@ -9318,7 +9345,7 @@
       "date_iso": "2027-01-11",
       "round": 15,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "Aluron CMC Warta Zawiercie",
@@ -9341,7 +9368,7 @@
       },
       "match_number": "105",
       "term_number": 15,
-      "details_checked_at": "2026-12-11T23:45:14.741021+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104919",
@@ -9352,7 +9379,7 @@
       "date_iso": "2027-01-14",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "Jastrzębie Barkom",
@@ -9375,7 +9402,7 @@
       },
       "match_number": "112",
       "term_number": 16,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-15T02:13:45.882106+00:00"
     },
     {
       "id": "1104913",
@@ -9590,7 +9617,7 @@
       "date_iso": "2027-01-13",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Ślepsk Malow Suwałki",
       "away": "PGE Projekt Warszawa",
@@ -12013,6 +12040,18 @@
     },
     {
       "rank": 5,
+      "team": "GKS Katowice",
+      "points": 20,
+      "played": 11,
+      "wins": 7,
+      "losses": 4,
+      "sets_for": 25,
+      "sets_against": 20,
+      "points_for": 990,
+      "points_against": 1003
+    },
+    {
+      "rank": 6,
       "team": "Asseco Resovia Rzeszów",
       "points": 20,
       "played": 11,
@@ -12022,18 +12061,6 @@
       "sets_against": 21,
       "points_for": 1025,
       "points_against": 940
-    },
-    {
-      "rank": 6,
-      "team": "GKS Katowice",
-      "points": 19,
-      "played": 10,
-      "wins": 7,
-      "losses": 3,
-      "sets_for": 23,
-      "sets_against": 17,
-      "points_for": 878,
-      "points_against": 884
     },
     {
       "rank": 7,
@@ -12097,6 +12124,18 @@
     },
     {
       "rank": 12,
+      "team": "Stilon Gorzów",
+      "points": 8,
+      "played": 11,
+      "wins": 3,
+      "losses": 8,
+      "sets_for": 15,
+      "sets_against": 30,
+      "points_for": 972,
+      "points_against": 1033
+    },
+    {
+      "rank": 13,
       "team": "NEONET Norwid Częstochowa",
       "points": 8,
       "played": 11,
@@ -12108,7 +12147,7 @@
       "points_against": 956
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Jastrzębie Barkom",
       "points": 7,
       "played": 11,
@@ -12118,18 +12157,6 @@
       "sets_against": 29,
       "points_for": 884,
       "points_against": 969
-    },
-    {
-      "rank": 14,
-      "team": "Stilon Gorzów",
-      "points": 6,
-      "played": 10,
-      "wins": 2,
-      "losses": 8,
-      "sets_for": 12,
-      "sets_against": 28,
-      "points_for": 853,
-      "points_against": 921
     }
   ],
   "source": "https://www.tauronliga.pl",

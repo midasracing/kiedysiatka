@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-14T03:31:53.605416+00:00"
     }
   ],
-  "updated_at": "2026-12-14T03:32:17.420530+00:00",
+  "updated_at": "2026-12-15T02:13:56.134753+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11503,7 +11503,7 @@
       "date_iso": "2027-01-07",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "SMS PZPS Spała",
@@ -11526,7 +11526,7 @@
       },
       "match_number": "134",
       "term_number": 17,
-      "details_checked_at": "2026-12-11T05:33:15.800324+00:00"
+      "details_checked_at": "2026-12-15T02:13:54.577280+00:00"
     },
     {
       "id": "1105258",
@@ -11673,7 +11673,7 @@
       "date_iso": "2027-01-10",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "FORT Poznań",
       "away": "AVIA Sędziszów Małopolski",
@@ -11707,7 +11707,7 @@
       "date_iso": "2027-01-10",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Lechia Tomaszów Mazowiecki",
       "away": "ICT PIERROT Czarni Radom",
@@ -11741,7 +11741,7 @@
       "date_iso": "2027-01-11",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KS Sparta Grodzisk Mazowiecki",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -11764,7 +11764,7 @@
       },
       "match_number": "141",
       "term_number": 18,
-      "details_checked_at": "2026-12-11T23:45:25.709079+00:00"
+      "details_checked_at": "2026-12-15T02:13:54.577280+00:00"
     },
     {
       "id": "1105260",
