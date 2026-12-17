@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
     }
   ],
-  "updated_at": "2026-12-17T17:47:31.677440+00:00",
+  "updated_at": "2026-12-17T21:32:17.242638+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8423,15 +8423,32 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Energa Indykpol AZS Olsztyn",
       "away": "Podziemia Kredowe ChKS Chełm",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:21",
+        "25:23",
+        "25:18"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 18
+        }
+      ],
+      "home_points": 75,
+      "away_points": 62,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104889/nocookies/1.html",
       "home_team_id": "24",
@@ -12076,6 +12093,18 @@
     },
     {
       "rank": 8,
+      "team": "Energa Indykpol AZS Olsztyn",
+      "points": 14,
+      "played": 12,
+      "wins": 4,
+      "losses": 8,
+      "sets_for": 21,
+      "sets_against": 25,
+      "points_for": 1000,
+      "points_against": 1070
+    },
+    {
+      "rank": 9,
       "team": "Energa Trefl Gdańsk",
       "points": 12,
       "played": 12,
@@ -12087,7 +12116,7 @@
       "points_against": 1016
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Ślepsk Malow Suwałki",
       "points": 12,
       "played": 11,
@@ -12099,28 +12128,16 @@
       "points_against": 1015
     },
     {
-      "rank": 10,
-      "team": "Energa Indykpol AZS Olsztyn",
-      "points": 11,
-      "played": 11,
-      "wins": 3,
-      "losses": 8,
-      "sets_for": 18,
-      "sets_against": 25,
-      "points_for": 925,
-      "points_against": 1008
-    },
-    {
       "rank": 11,
       "team": "Podziemia Kredowe ChKS Chełm",
       "points": 9,
-      "played": 11,
+      "played": 12,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "sets_for": 17,
-      "sets_against": 29,
-      "points_for": 955,
-      "points_against": 1029
+      "sets_against": 32,
+      "points_for": 1017,
+      "points_against": 1104
     },
     {
       "rank": 12,
