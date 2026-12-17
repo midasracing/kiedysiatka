@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-16T17:25:20.529917+00:00"
     }
   ],
-  "updated_at": "2026-12-16T20:53:44.778560+00:00",
+  "updated_at": "2026-12-17T01:43:15.198859+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9481,7 +9481,7 @@
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "Asseco Resovia Rzeszów",
@@ -9504,7 +9504,7 @@
       },
       "match_number": "109",
       "term_number": 16,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-17T01:43:12.819367+00:00"
     },
     {
       "id": "1104918",
@@ -9515,7 +9515,7 @@
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Ślepsk Malow Suwałki",
@@ -9538,7 +9538,7 @@
       },
       "match_number": "111",
       "term_number": 16,
-      "details_checked_at": "2026-11-22T19:12:47.355508+00:00"
+      "details_checked_at": "2026-12-17T01:43:12.819367+00:00"
     },
     {
       "id": "1104915",
