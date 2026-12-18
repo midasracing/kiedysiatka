@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-17T17:47:36.430086+00:00"
     }
   ],
-  "updated_at": "2026-12-18T13:02:54.964683+00:00",
+  "updated_at": "2026-12-18T17:30:57.249095+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -10713,16 +10713,23 @@
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "SMS PZPS Spała",
       "away": "KPS Płock",
-      "home_sets": 0,
+      "home_sets": 1,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "set_scores": [
+        "25:23"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 23
+        }
+      ],
+      "home_points": 25,
+      "away_points": 23,
+      "current_points": "17:20",
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105240/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "94",
@@ -10747,16 +10754,23 @@
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "CUK Anioły Toruń",
       "away": "BBTS Bielsko-Biała",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "away_sets": 1,
+      "set_scores": [
+        "19:25"
+      ],
+      "set_points": [
+        {
+          "home": 19,
+          "away": 25
+        }
+      ],
+      "home_points": 19,
+      "away_points": 25,
+      "current_points": "21:15",
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105241/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "12",
@@ -11503,7 +11517,7 @@
       "date_iso": "2027-01-07",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "SMS PZPS Spała",
@@ -11741,7 +11755,7 @@
       "date_iso": "2027-01-11",
       "round": 18,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "KS Sparta Grodzisk Mazowiecki",
       "away": "PZL LEONARDO Avia Świdnik",
