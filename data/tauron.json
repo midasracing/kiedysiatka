@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1115,7 +1115,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/24.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Energa Trefl Gdańsk",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2231,7 +2231,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2492,7 +2492,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2789,7 +2789,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3050,7 +3050,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3311,7 +3311,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3590,7 +3590,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3851,10 +3851,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-12-17T17:47:09.575451+00:00"
+      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     }
   ],
-  "updated_at": "2026-12-18T17:30:41.531733+00:00",
+  "updated_at": "2026-12-18T21:17:48.196491+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8477,15 +8477,32 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "Stilon Gorzów",
       "away": "Ślepsk Malow Suwałki",
       "home_sets": 0,
-      "away_sets": 1,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "away_sets": 3,
+      "set_scores": [
+        "20:25",
+        "25:27",
+        "23:25"
+      ],
+      "set_points": [
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 27
+        },
+        {
+          "home": 23,
+          "away": 25
+        }
+      ],
+      "home_points": 68,
+      "away_points": 77,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104891/nocookies/1.html",
       "home_team_id": "28",
@@ -12093,6 +12110,18 @@
     },
     {
       "rank": 8,
+      "team": "Ślepsk Malow Suwałki",
+      "points": 15,
+      "played": 12,
+      "wins": 4,
+      "losses": 8,
+      "sets_for": 21,
+      "sets_against": 28,
+      "points_for": 1066,
+      "points_against": 1083
+    },
+    {
+      "rank": 9,
       "team": "Energa Indykpol AZS Olsztyn",
       "points": 14,
       "played": 12,
@@ -12104,7 +12133,7 @@
       "points_against": 1070
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team": "Energa Trefl Gdańsk",
       "points": 12,
       "played": 12,
@@ -12114,18 +12143,6 @@
       "sets_against": 27,
       "points_for": 963,
       "points_against": 1016
-    },
-    {
-      "rank": 10,
-      "team": "Ślepsk Malow Suwałki",
-      "points": 12,
-      "played": 11,
-      "wins": 3,
-      "losses": 8,
-      "sets_for": 18,
-      "sets_against": 28,
-      "points_for": 989,
-      "points_against": 1015
     },
     {
       "rank": 11,
@@ -12143,13 +12160,13 @@
       "rank": 12,
       "team": "Stilon Gorzów",
       "points": 8,
-      "played": 11,
+      "played": 12,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "sets_for": 15,
-      "sets_against": 30,
-      "points_for": 972,
-      "points_against": 1033
+      "sets_against": 33,
+      "points_for": 1040,
+      "points_against": 1110
     },
     {
       "rank": 13,
