@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
     }
   ],
-  "updated_at": "2026-12-19T16:44:10.534825+00:00",
+  "updated_at": "2026-12-19T19:58:28.049261+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8585,15 +8585,37 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "PGE GiEK SKRA Bełchatów",
       "away": "NEONET Norwid Częstochowa",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:19",
+        "25:18",
+        "22:25",
+        "25:16"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 97,
+      "away_points": 78,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104888/nocookies/1.html",
       "home_team_id": "61",
@@ -12127,6 +12149,18 @@
     },
     {
       "rank": 6,
+      "team": "PGE GiEK SKRA Bełchatów",
+      "points": 20,
+      "played": 12,
+      "wins": 7,
+      "losses": 5,
+      "sets_for": 27,
+      "sets_against": 24,
+      "points_for": 1129,
+      "points_against": 1137
+    },
+    {
+      "rank": 7,
       "team": "Asseco Resovia Rzeszów",
       "points": 20,
       "played": 11,
@@ -12136,18 +12170,6 @@
       "sets_against": 21,
       "points_for": 1025,
       "points_against": 940
-    },
-    {
-      "rank": 7,
-      "team": "PGE GiEK SKRA Bełchatów",
-      "points": 17,
-      "played": 11,
-      "wins": 6,
-      "losses": 5,
-      "sets_for": 24,
-      "sets_against": 23,
-      "points_for": 1032,
-      "points_against": 1059
     },
     {
       "rank": 8,
@@ -12213,13 +12235,13 @@
       "rank": 13,
       "team": "NEONET Norwid Częstochowa",
       "points": 8,
-      "played": 11,
+      "played": 12,
       "wins": 3,
-      "losses": 8,
-      "sets_for": 13,
-      "sets_against": 29,
-      "points_for": 870,
-      "points_against": 956
+      "losses": 9,
+      "sets_for": 14,
+      "sets_against": 32,
+      "points_for": 948,
+      "points_against": 1053
     },
     {
       "rank": 14,
