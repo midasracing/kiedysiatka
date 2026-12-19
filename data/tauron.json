@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1115,7 +1115,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/24.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Energa Trefl Gdańsk",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2231,7 +2231,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2492,7 +2492,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2789,7 +2789,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3050,7 +3050,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3311,7 +3311,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3590,7 +3590,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3851,10 +3851,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-12-18T21:17:29.448968+00:00"
+      "roster_checked_at": "2026-12-19T22:55:49.111404+00:00"
     }
   ],
-  "updated_at": "2026-12-19T19:58:28.049261+00:00",
+  "updated_at": "2026-12-19T22:56:09.330419+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8644,15 +8644,37 @@
       "round": 12,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "GKS Katowice",
       "away": "ZAKSA Kędzierzyn-Koźle",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "25:20",
+        "21:25",
+        "10:25",
+        "16:25"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 20
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 10,
+          "away": 25
+        },
+        {
+          "home": 16,
+          "away": 25
+        }
+      ],
+      "home_points": 72,
+      "away_points": 95,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104885/nocookies/1.html",
       "home_team_id": "18",
@@ -12126,26 +12148,26 @@
     {
       "rank": 4,
       "team": "ZAKSA Kędzierzyn-Koźle",
-      "points": 20,
-      "played": 11,
-      "wins": 7,
+      "points": 23,
+      "played": 12,
+      "wins": 8,
       "losses": 4,
-      "sets_for": 25,
-      "sets_against": 18,
-      "points_for": 996,
-      "points_against": 969
+      "sets_for": 28,
+      "sets_against": 19,
+      "points_for": 1091,
+      "points_against": 1041
     },
     {
       "rank": 5,
       "team": "GKS Katowice",
       "points": 20,
-      "played": 11,
+      "played": 12,
       "wins": 7,
-      "losses": 4,
-      "sets_for": 25,
-      "sets_against": 20,
-      "points_for": 990,
-      "points_against": 1003
+      "losses": 5,
+      "sets_for": 26,
+      "sets_against": 23,
+      "points_for": 1062,
+      "points_against": 1098
     },
     {
       "rank": 6,
