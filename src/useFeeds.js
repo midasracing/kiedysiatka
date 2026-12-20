@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { LEAGUES, fetchLeague, isLive } from './data.js';
+import { fetchFeedVersions } from './services/leagueFeeds.js';
 import { FULL_REFRESH_MS, LIVE_REFRESH_MS } from './feedUpdates.js';
 
 export default function useFeeds() {
@@ -28,8 +29,16 @@ export default function useFeeds() {
       const request = new AbortController();
       controller = request;
       try {
+        // Local watch scrapers write feed files directly; the production index
+        // is generated atomically from the snapshot files during each build.
+        let versions = {};
+        if (import.meta.env?.PROD && !forceFull) {
+          try { versions = await fetchFeedVersions(request.signal); }
+          catch { /* Older deployments and offline clients fall back to the full feed. */ }
+        }
+        if (stopped || request.signal.aborted) return;
         const results = await Promise.all(leagues.map(async league => {
-          try { return { id: league.id, data: await fetchLeague(league, request.signal) }; }
+          try { return { id: league.id, data: await fetchLeague(league, request.signal, { version: versions[league.file], force: forceFull }) }; }
           catch (error) { return { id: league.id, error }; }
         }));
         if (stopped || request.signal.aborted) return;

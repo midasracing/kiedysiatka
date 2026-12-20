@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import { validateFeed } from '../src/services/leagueFeeds.js';
 import { isFeedStale, shareFeedValue, STALE_FEED_MS } from '../src/feedUpdates.js';
 import { fetchLeague, matchesFromFeeds, LEAGUES } from '../src/data.js';
 
@@ -102,4 +105,35 @@ test('a malformed group or wrong league is rejected before caching', async t => 
   await assert.rejects(fetchLeague(league));
   payload = { league: 'second', groups: [{ name: 'Grupa 1', teams: [], matches: [] }] };
   assert.equal(await fetchLeague(league), previous);
+});
+
+test('all six published snapshots satisfy frontend validation', async () => {
+  for (const league of LEAGUES) {
+    const feed = JSON.parse(await readFile(new URL('../data/' + league.file, import.meta.url), 'utf8'));
+    assert.doesNotThrow(() => validateFeed(feed, league.id), league.id);
+  }
+});
+
+test('verified production versions skip unchanged payloads but not stale or forced responses', async t => {
+  const league = { id: 'version-audit', file: 'version-audit.json' };
+  const old = JSON.stringify(fixture());
+  const changed = fixture();
+  changed.matches[0].current_points = '22:19';
+  const next = JSON.stringify(changed);
+  const hash = value => createHash('sha256').update(value).digest('hex');
+  let body = old, calls = 0;
+  t.mock.method(globalThis, 'fetch', async () => { calls++; return new Response(body); });
+  await fetchLeague(league, undefined, { version: hash(old) });
+  await fetchLeague(league, undefined, { version: hash(old) });
+  assert.equal(calls, 1);
+  // A stale HTTP response cannot be marked as the newly advertised version.
+  await fetchLeague(league, undefined, { version: hash(next) });
+  body = next;
+  const current = await fetchLeague(league, undefined, { version: hash(next) });
+  assert.equal(calls, 3);
+  assert.equal(current.matches[0].current_points, '22:19');
+  await fetchLeague(league, undefined, { version: hash(next) });
+  assert.equal(calls, 3);
+  await fetchLeague(league, undefined, { version: hash(next), force: true });
+  assert.equal(calls, 4);
 });

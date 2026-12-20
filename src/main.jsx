@@ -18,6 +18,13 @@ import CompetitionsPage from './pages/CompetitionsPage.jsx';
 import FavoritesPage from './pages/FavoritesPage.jsx';
 import './styles/index.css';
 
+// Keep prepared tab DOM and local state, but avoid passing every score
+// update through hidden screens. The first active render gets current props.
+const TabPanel = React.memo(function TabPanel({ id, active, children }) {
+  return <div className="vh-tab-panel" data-route={id} hidden={!active} inert={!active}>{children}</div>;
+}, (previous, next) => previous.active === next.active &&
+  (!next.active || previous.children === next.children));
+
 function App() {
   const route = () => { const hash = window.location.hash.replace(/^#\/?/, ''); return ROUTES.includes(hash) ? hash : 'home'; };
   const [page, setPage] = useState(route);
@@ -162,9 +169,9 @@ function App() {
       {page === 'home' && <h2 className="vh-home-heading">{matches.some(match => feedDateKey(match.date) === todayKey) ? 'Dzisiaj' : 'Najbliższe mecze'}</h2>}
     </div>}
     <PageStage page={page} direction={direction} reducedMotion={reducedMotion}>
-      {visitedPages.map(id => <div key={id} className="vh-tab-panel" data-route={id} hidden={page !== id} inert={page !== id}>
+      {visitedPages.map(id => <TabPanel key={id} id={id} active={page === id}>
         {renderPage(id)}
-      </div>)}
+      </TabPanel>)}
     </PageStage>
     {startup && <StartupEntrance enabled={!reducedMotion && page === startupPage.current} onComplete={finishStartup} />}
     {createPortal(<BottomNav active={page} onNavigate={navigate} />, document.body)}

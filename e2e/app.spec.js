@@ -710,3 +710,16 @@ test('opening another league from favorites resets the previous group and view',
   await expect(panel.getByRole('tab', { name: 'Mecze' })).toHaveAttribute('aria-selected', 'true');
   await expect(panel.locator('.vh-match').first()).toBeVisible();
 });
+
+test('calendar follows local midnight while the app remains open', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const midnight = new Date('2026-10-31T23:59:55');
+  await page.clock.install({ time: new Date(midnight.getTime() - 60000) });
+  await page.clock.pauseAt(midnight);
+  await page.goto('/#matches');
+  const selected = page.locator('[data-route="matches"] .im-day[aria-selected="true"]');
+  await expect(selected).toHaveAttribute('data-day', '2026-10-31');
+  await page.clock.fastForward(6000);
+  await expect(selected).toHaveAttribute('data-day', '2026-11-01');
+  await expect(page.locator('[data-route="matches"] .vh-day-results')).toHaveAttribute('data-day', '2026-11-01');
+});

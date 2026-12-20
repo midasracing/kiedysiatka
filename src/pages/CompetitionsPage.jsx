@@ -80,6 +80,9 @@ const CompetitionsPage = React.memo(function CompetitionsPage({ todayKey, active
     transitionBusy.current = false;
     setSplit(null);
   }, [setSelectedLeague]);
+  useEffect(() => {
+    if (!active && split) finishSplit(split.phase);
+  }, [active, split, finishSplit]);
   const league = LEAGUES.find(item => item.id === selectedLeague);
   const data = league ? feeds[league.id] : null;
   const supportsTeamProfiles = league?.id === 'men' || league?.id === 'first';
