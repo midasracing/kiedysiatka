@@ -12,11 +12,15 @@ export function RiveImpact({ className = '' }) {
   useEffect(() => {
     if (done || !enabled || document.hidden || !canvas.current?.getClientRects().length ||
         canvas.current.closest('[hidden]')) return undefined;
+    const rect = canvas.current.getBoundingClientRect();
+    if (rect.bottom <= 0 || rect.top >= window.innerHeight || rect.right <= 0 || rect.left >= window.innerWidth) return undefined;
     let disposed = false, animation;
     const finish = () => { if (!disposed) { animation?.pause(); setDone(true); } };
     // Never play a delayed flash if a slow device/network misses this interaction.
     const deadline = performance.now() + 450;
     const timeout = window.setTimeout(finish, 1200);
+    const onVisibility = () => { if (document.hidden) finish(); };
+    document.addEventListener('visibilitychange', onVisibility);
     import('../motionRuntime.js').then(({ createImpact }) => {
       if (disposed || performance.now() > deadline) return finish();
       animation = createImpact(canvas.current, () => {
@@ -25,7 +29,7 @@ export function RiveImpact({ className = '' }) {
         else setReady(true);
       }, finish);
     }).catch(finish);
-    return () => { disposed = true; window.clearTimeout(timeout); animation?.cleanup(); };
+    return () => { disposed = true; window.clearTimeout(timeout); document.removeEventListener('visibilitychange', onVisibility); animation?.cleanup(); };
   }, [enabled, done]);
   if (!enabled || done) return null;
   return <canvas ref={canvas} className={'vh-rive-impact ' + className + (ready ? ' is-ready' : '')}

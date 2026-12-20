@@ -3,7 +3,7 @@ import { Trophy } from 'lucide-react';
 import { normalizeName } from '../data.js';
 import TeamLogo from './TeamLogo.jsx';
 import { EmptyState } from './UiPrimitives.jsx';
-import { STANDINGS_ROW_HEIGHT, STANDINGS_TOP_INSET, standingsScrollBounds, standingsWarpStrips } from './standingsWarpMath.js';
+import { STANDINGS_ROW_HEIGHT, STANDINGS_TOP_INSET, standingsScrollBounds, standingsWarpStrips, standingsMomentumStep } from './standingsWarpMath.js';
 import './StandingsWarp.css';
 
 const ROW_HEIGHT = STANDINGS_ROW_HEIGHT;
@@ -57,6 +57,8 @@ function drawRowSource(row, index, width) {
 function WarpTable({ rows, logos }) {
   const surfaceRef = useRef(null);
   const canvasRef = useRef(null);
+  const scrollPosition = useRef(0);
+  const rasterCache = useRef({ width: 0, entries: [] });
   const [reducedMotion, setReducedMotion] = useState(() => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true);
 
   useEffect(() => {
@@ -80,6 +82,8 @@ function WarpTable({ rows, logos }) {
     let offset = 0;
     let hasMeasuredViewport = false;
     let speed = 0;
+    let lastMomentumTime = 0;
+    let paintedOffset = null;
     let drawingFrame = 0;
     let momentumFrame = 0;
     let sourceRows = [];
@@ -95,11 +99,13 @@ function WarpTable({ rows, logos }) {
     const setOffset = next => {
       const { min, max } = bounds();
       offset = clamp(next, min, max);
+      scrollPosition.current = offset - min;
     };
 
     const render = () => {
       drawingFrame = 0;
-      if (!width || !height) return;
+      if (!width || !height || paintedOffset === offset) return;
+      paintedOffset = offset;
       context.fillStyle = '#000';
       context.fillRect(0, 0, width, height);
       context.imageSmoothingEnabled = true;
@@ -148,15 +154,22 @@ function WarpTable({ rows, logos }) {
     const stopMomentum = () => {
       if (momentumFrame) cancelAnimationFrame(momentumFrame);
       momentumFrame = 0;
+      lastMomentumTime = 0;
     };
-    const momentum = () => {
+    const momentum = time => {
       momentumFrame = 0;
-      if (Math.abs(speed) < 0.18) return;
+      if (Math.abs(speed) < 0.18 || document.hidden) return;
+      const elapsed = lastMomentumTime ? time - lastMomentumTime : 16;
+      lastMomentumTime = time;
+      const next = standingsMomentumStep(speed, elapsed);
       const oldOffset = offset;
-      setOffset(offset + speed);
-      speed *= 0.92;
-      queueRender();
-      if (offset !== oldOffset) momentumFrame = requestAnimationFrame(momentum);
+      setOffset(offset + next.distance);
+      speed = next.speed;
+      if (offset !== oldOffset) {
+        if (drawingFrame) cancelAnimationFrame(drawingFrame);
+        render();
+        momentumFrame = requestAnimationFrame(momentum);
+      }
     };
     const resize = () => {
       const rect = host.getBoundingClientRect();
@@ -165,17 +178,27 @@ function WarpTable({ rows, logos }) {
       if (nextWidth < 1 || nextHeight < 1) return;
       if (nextWidth === width && nextHeight === height) return;
       const oldHeight = height;
+      const oldWidth = width;
       width = nextWidth;
       height = nextHeight;
       const dpr = Math.min(2, window.devicePixelRatio || 1);
       canvas.width = Math.round(width * dpr);
       canvas.height = Math.round(height * dpr);
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
+      paintedOffset = null;
       strips = standingsWarpStrips(width, height);
-      sourceRows = rows.map((row, index) => drawRowSource(row, index, width));
+      if (!hasMeasuredViewport || oldWidth !== width) {
+        const cache = rasterCache.current;
+        const entries = rows.map((row, index) => {
+          const previous = cache.width === width ? cache.entries[index] : null;
+          return previous?.row === row ? previous : { row, canvas: drawRowSource(row, index, width) };
+        });
+        rasterCache.current = { width, entries };
+        sourceRows = entries.map(entry => entry.canvas);
+      }
       if (!hasMeasuredViewport) {
         // The first ranked team appears in the center from the first frame.
-        setOffset(bounds().min);
+        setOffset(bounds().min + scrollPosition.current);
         hasMeasuredViewport = true;
       } else {
         // Preserve the same center position after rotation / viewport resize.
@@ -198,7 +221,7 @@ function WarpTable({ rows, logos }) {
       if (!dragging || event.pointerId !== pointerId) return;
       const now = performance.now();
       const delta = previousY - event.clientY;
-      const elapsed = Math.max(8, now - previousTime);
+      const elapsed = Math.max(4, now - previousTime);
       const oldOffset = offset;
       setOffset(offset + delta);
       speed = offset === oldOffset ? 0 : 0.45 * speed + 0.55 * delta * 16 / elapsed;
@@ -212,6 +235,7 @@ function WarpTable({ rows, logos }) {
       pointerId = null;
       if (host.hasPointerCapture?.(event.pointerId)) host.releasePointerCapture(event.pointerId);
       if (event.type === 'pointercancel') speed = 0;
+      lastMomentumTime = performance.now();
       if (Math.abs(speed) > 0.18) momentumFrame = requestAnimationFrame(momentum);
     };
     const wheel = event => {
@@ -229,6 +253,16 @@ function WarpTable({ rows, logos }) {
       queueRender();
     };
 
+    const onVisibility = () => {
+      if (document.hidden) {
+        stopMomentum();
+        dragging = false;
+        if (pointerId !== null && host.hasPointerCapture?.(pointerId)) host.releasePointerCapture(pointerId);
+        pointerId = null;
+        speed = 0;
+      } else queueRender();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
     const observer = new ResizeObserver(resize);
     observer.observe(host);
     host.addEventListener('pointerdown', pointerDown);
@@ -241,6 +275,7 @@ function WarpTable({ rows, logos }) {
 
     return () => {
       observer.disconnect();
+      document.removeEventListener('visibilitychange', onVisibility);
       stopMomentum();
       if (drawingFrame) cancelAnimationFrame(drawingFrame);
       host.removeEventListener('pointerdown', pointerDown);

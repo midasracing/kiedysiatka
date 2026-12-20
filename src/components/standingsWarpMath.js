@@ -48,3 +48,11 @@ export function standingsWarpStrips(width, height) {
   }
   return strips;
 }
+
+// Integrate the original 60 Hz decay over elapsed time. Two 8 ms frames
+// travel the same distance as one 16 ms frame; clamp background stalls.
+export function standingsMomentumStep(speed, elapsedMs) {
+  const frames = Math.min(50, Math.max(0, elapsedMs)) / 16;
+  const decay = Math.pow(0.92, frames);
+  return { distance: speed * (1 - decay) / 0.08, speed: speed * decay };
+}

@@ -13,6 +13,7 @@ export default function LeaguePicker({ leagues, active, initialIndex = INITIAL_I
   const measuredSize = useRef('');
   const labelsRef = useRef([]);
   const fixedScalesRef = useRef([]);
+  const lastTransforms = useRef([]);
   const programmaticTarget = useRef(null);
   const selectedRef = useRef(clamp(initialIndex, 0, leagues.length - 1));
   const [selected, setSelected] = useState(() => clamp(initialIndex, 0, leagues.length - 1));
@@ -53,8 +54,11 @@ export default function LeaguePicker({ leagues, active, initialIndex = INITIAL_I
     const scales = fixedScalesRef.current;
     for (let i = 0; i < options.length; i += 1) {
       const desiredIndent = pickerIndentForDistance(i * PICKER_ROW_HEIGHT - position);
-      options[i].style.transform =
-        `translate3d(${desiredIndent.toFixed(2)}px,0,0) scaleX(${(scales[i] || 1).toFixed(5)})`;
+      const transform = `translate3d(${desiredIndent.toFixed(2)}px,0,0) scaleX(${(scales[i] || 1).toFixed(5)})`;
+      if (lastTransforms.current[i] !== transform) {
+        options[i].style.transform = transform;
+        lastTransforms.current[i] = transform;
+      }
     }
   }, [active, leagues.length, onSelectionChange]);
 
@@ -74,14 +78,23 @@ export default function LeaguePicker({ leagues, active, initialIndex = INITIAL_I
       const width = scroller.clientWidth;
       const labels = [...scroller.querySelectorAll('.vh-league-picker__label')];
       labelsRef.current = labels;
+      lastTransforms.current = [];
       fixedScalesRef.current = labels.map(label =>
         pickerFixedScale(label.offsetWidth, width));
       queueUpdate();
     };
     const resize = () => {
       const height = scroller.clientHeight;
-      const size = height + ':' + scroller.clientWidth;
-      if (!height || size === previousSize) return;
+      const first = scroller.querySelector('.vh-league-picker__option');
+      const rowHeight = first?.offsetHeight || 0;
+      const size = height + ':' + scroller.clientWidth + ':' + rowHeight;
+      if (!height || !rowHeight) {
+        measuredSize.current = '';
+        previousSize = '';
+        programmaticTarget.current = selectedRef.current;
+        return;
+      }
+      if (size === previousSize) return;
       previousSize = size;
       measuredSize.current = size;
       scroller.style.setProperty('--picker-spacer', `${Math.max(0, (height - PICKER_ROW_HEIGHT) / 2)}px`);
@@ -102,11 +115,17 @@ export default function LeaguePicker({ leagues, active, initialIndex = INITIAL_I
     // our own callback. Observe the fixed outer box to avoid a WebKit resize
     // feedback loop while still detecting viewport changes.
     observer.observe(scroller, { box: 'border-box' });
+    // WebKit can deliver a scroll clamp before the outer resize notification.
+    // Observe the actual row as well, including display:none -> visible.
+    const firstOption = scroller.querySelector('.vh-league-picker__option');
+    if (firstOption) observer.observe(firstOption, { box: 'border-box' });
     return () => {
       cancelled = true;
       observer.disconnect();
       labelsRef.current = [];
       fixedScalesRef.current = [];
+      measuredSize.current = '';
+      lastTransforms.current = [];
       // StrictMode mounts this effect again after its cleanup. A cancelled
       // frame ID must not block the next mount's scroll updates forever.
       if (animationRef.current) cancelAnimationFrame(animationRef.current);

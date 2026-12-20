@@ -18,6 +18,7 @@ export default function FullscreenStandings({
   const tableTabRef = useRef(null);
   const exitTimer = useRef(null);
   const exiting = useRef(false);
+  const pendingExit = useRef(null);
   const reducedMotion = useRef(
     window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches === true
   ).current;
@@ -61,6 +62,14 @@ export default function FullscreenStandings({
     }, SLIDE_ENTER_MS + 1000);
     return () => window.clearTimeout(timer);
   }, [phase]);
+
+  useEffect(() => {
+    if (phase === 'active' && pendingExit.current) {
+      const destination = pendingExit.current;
+      pendingExit.current = null;
+      exitTable(destination);
+    }
+  }, [phase, exitTable]);
 
   useEffect(() => () => window.clearTimeout(exitTimer.current), []);
 
@@ -157,7 +166,11 @@ export default function FullscreenStandings({
           className={((phase === 'exit' ? exitDestination : 'table') === id) ? 'is-selected' : ''}
           aria-selected={(phase === 'exit' ? exitDestination : 'table') === id}
           disabled={phase === 'exit'}
-          onClick={() => { if (phase === 'active' && id !== 'table') exitTable(id); }}>
+          onClick={() => {
+            if (id === 'table' || phase === 'exit') return;
+            if (phase === 'active') exitTable(id);
+            else pendingExit.current = id;
+          }}>
           {label}
         </button>)}
       </div>

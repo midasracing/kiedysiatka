@@ -68,3 +68,13 @@ test('first position is the opening warp center at iPhone viewport heights', () 
     assert.equal(firstCenter - initialOffset, height / 2);
   }
 });
+
+test('standings momentum is equivalent at 60 and 120 Hz', async () => {
+  const { standingsMomentumStep } = await import('../src/components/standingsWarpMath.js');
+  const full = standingsMomentumStep(24, 16);
+  const half = standingsMomentumStep(24, 8);
+  const next = standingsMomentumStep(half.speed, 8);
+  assert.ok(Math.abs(full.distance - half.distance - next.distance) < 1e-9);
+  assert.ok(Math.abs(full.speed - next.speed) < 1e-9);
+  assert.deepEqual(standingsMomentumStep(24, 10000), standingsMomentumStep(24, 50));
+});

@@ -10,8 +10,9 @@ const MatchesPage = React.memo(function MatchesPage({ todayKey, feeds, matches, 
   const displayedDate = useAnimatedDate(selectedDate, resultsRef);
   const [groupFilter, setGroupFilter] = useState('all');
   const all = useMemo(() => leagueFilter ? matches.filter(match => match.leagueId === leagueFilter) : matches, [matches, leagueFilter]);
-  const groups = [...new Set(all.filter(match => match.leagueId === 'second').map(match => match.group).filter(Boolean))];
-  const filtered = all.filter(match => feedDateKey(match.date) === dateKey(displayedDate) && (groupFilter === 'all' || match.leagueId !== 'second' || match.group === groupFilter));
+  const groups = useMemo(() => [...new Set(all.filter(match => match.leagueId === 'second').map(match => match.group).filter(Boolean))], [all]);
+  const displayedKey = dateKey(displayedDate);
+  const filtered = useMemo(() => all.filter(match => feedDateKey(match.date) === displayedKey && (groupFilter === 'all' || match.leagueId !== 'second' || match.group === groupFilter)), [all, displayedKey, groupFilter]);
   const sourceDates = LEAGUES.filter(league => ['second', 'pomorska'].includes(league.id) && filtered.some(match => match.leagueId === league.id) && feeds[league.id]?.updated_at);
   const updateLeague = id => { setLeagueFilter(id); setGroupFilter('all'); };
   return <>

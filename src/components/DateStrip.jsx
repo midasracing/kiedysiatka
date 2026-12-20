@@ -1,4 +1,4 @@
-import { useContext, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { memo, useContext, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { WEEKDAYS, dateKey, addDays } from '../data.js';
 import { DATE_FORMAT, MONTH_FORMAT, NOW } from '../dateUtils.js';
 import { MotionEnabled } from './MatchMotion.jsx';
@@ -7,9 +7,10 @@ const CALENDAR_RADIUS = 90;
 const CALENDAR_EDGE_DAYS = 20;
 const CALENDAR_SHIFT_DAYS = 42;
 
-export default function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
+function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
   const strip = useRef(null);
   const marker = useRef(null);
+  const scrollFrame = useRef(0);
   const enabled = useContext(MotionEnabled);
   const [anchor, setAnchor] = useState(selected);
   const [visibleMonth, setVisibleMonth] = useState(() => MONTH_FORMAT.format(selected));
@@ -86,7 +87,8 @@ export default function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()
     return () => observer.disconnect();
   }, [selectedKey, anchorKey, enabled]);
 
-  const onStripScroll = () => {
+  const updateScroll = () => {
+    scrollFrame.current = 0;
     const host = strip.current;
     if (!host) return;
     const first = host.querySelector('.im-day');
@@ -111,6 +113,13 @@ export default function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()
     };
     setAnchor(current => addDays(current, delta));
   };
+  const onStripScroll = () => {
+    if (!scrollFrame.current) scrollFrame.current = requestAnimationFrame(updateScroll);
+  };
+  useLayoutEffect(() => () => {
+    if (scrollFrame.current) cancelAnimationFrame(scrollFrame.current);
+    scrollFrame.current = 0;
+  }, [anchorKey, selectedKey]);
   return <div className="im-strip-wrap vh-date-wrap">
     <h1 className="vh-calendar-month">{visibleMonth}</h1>
     <div className="im-strip" role="tablist" aria-label="Wybierz dzień" ref={strip} onScroll={onStripScroll}>
@@ -125,3 +134,5 @@ export default function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()
     </div>
   </div>;
 }
+
+export default memo(DateStrip);
