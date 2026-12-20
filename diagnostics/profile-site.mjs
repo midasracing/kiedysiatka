@@ -72,15 +72,15 @@ try {
   }
 
   const picker = await sample('picker', '.vh-league-picker__scroll');
-  const option = page.getByRole('option', { name: 'TAURON Liga Mężczyzn', exact: true });
-  await option.click();
-  await page.waitForTimeout(900);
-  await option.click();
+  const pickerHost = page.getByRole('listbox', { name: /Wybierz ligę/ });
+  await pickerHost.focus();
+  await pickerHost.press('Home');
+  await pickerHost.press('Enter');
   await page.getByRole('heading', { name: 'TAURON Liga Mężczyzn', exact: true }).waitFor();
   await page.waitForTimeout(1100);
   await page.screenshot({ path: new URL(`${label}-league.png`, output).pathname });
   await page.getByRole('tab', { name: 'Tabela', exact: true }).click();
-  await page.waitForTimeout(300);
+  await page.locator('.vh-standings-fullscreen[data-liquid-phase="active"]').waitFor();
   await page.screenshot({ path: new URL(`${label}-table.png`, output).pathname });
   const table = await sample('table', '.vh-standings-warp');
   await page.keyboard.press('Escape');
@@ -91,10 +91,16 @@ try {
     bodyPosition: document.body.style.position,
     inert: document.getElementById('root').inert,
   }));
-  const report = { label, url, browser: browser.version(), cpuThrottling: 4, picker, table, settled, errors };
+  const summarize = sample => {
+    const sorted = sample.intervals.slice().sort((a, b) => a - b);
+    const p95 = sorted[Math.max(0, Math.ceil(sorted.length * .95) - 1)];
+    return { medianMs: sorted[Math.floor(sorted.length / 2)], p95Ms: p95, framesOver25ms: sorted.filter(ms => ms > 25).length, frames: sorted.length };
+  };
+  const report = { label, url, browser: browser.version(), cpuThrottling: 4, picker, table, summary: { picker: summarize(picker), table: summarize(table) }, settled, errors };
   await writeFile(new URL(`${label}.json`, output), JSON.stringify(report, null, 2) + '\n');
   console.log(`${label}: ${new URL(`${label}.json`, output).pathname}`);
-  if (errors.length) process.exitCode = 1;
+  console.log(JSON.stringify(report.summary));
+  if (errors.length || settled.animations || settled.canvas || settled.inert || settled.bodyPosition === 'fixed') process.exitCode = 1;
 } finally {
   await browser.close();
 }

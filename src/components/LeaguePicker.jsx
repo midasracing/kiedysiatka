@@ -28,6 +28,11 @@ export default function LeaguePicker({ leagues, active, initialIndex = INITIAL_I
     if (!measuredSize.current) return;
     // Ignore iOS rubber-band overscroll at the first and last rows.
     const position = clamp(scroller.scrollTop, 0, pickerScrollForIndex(leagues.length - 1));
+    // A provisional layout can clamp the native offset before ResizeObserver runs.
+    if (position === 0 && selectedRef.current > 0 && scroller.scrollHeight <= scroller.clientHeight) {
+      programmaticTarget.current = selectedRef.current;
+      return;
+    }
     const target = programmaticTarget.current;
     // Keep the selected option stable while native smooth-scroll passes over
     // intermediate rows. Real finger/wheel scrolling clears the target.

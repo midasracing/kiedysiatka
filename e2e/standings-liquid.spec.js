@@ -5,6 +5,7 @@ async function openLeague(page) {
   await page.goto('/#competitions');
   await page.getByRole('option', { name: 'TAURON Liga Mężczyzn', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'TAURON Liga Mężczyzn' })).toBeVisible();
+  await expect(page.locator('.vh-league-split')).toHaveCount(0, { timeout: 5000 });
 }
 
 test('Tabela carries the whole league selector upwards, without a separate corner button', async ({ page, browserName }) => {
@@ -22,6 +23,8 @@ test('Tabela carries the whole league selector upwards, without a separate corne
   const sourceTabs = page.locator('.vh-competition-detail .vh-league-view-tabs');
   const trigger = sourceTabs.getByRole('tab', { name: 'Tabela' });
   const otherSelected = sourceTabs.getByRole('tab', { name: 'Mecze' });
+  // The source is intentionally inaccessible once the portal opens.
+  const hiddenTrigger = sourceTabs.getByRole('tab', { name: 'Tabela', includeHidden: true });
   const sourceMenuTop = await sourceTabs.locator('.vh-segmented').evaluate(node => node.getBoundingClientRect().top);
   const selectedStyles = await otherSelected.evaluate(node => {
     const style = getComputedStyle(node);
@@ -48,11 +51,11 @@ test('Tabela carries the whole league selector upwards, without a separate corne
 
   // Clicking Tabela still selects the source capsule. Its visual duplicate
   // rides with the solid surface instead of leaving a second, stationary menu.
-  await expect(trigger).toHaveAttribute('aria-selected', 'true');
-  await expect(trigger).toHaveClass(/selected/);
-  await expect(trigger).toHaveCSS('background-color', selectedStyles.background);
-  await expect(trigger).toHaveCSS('color', selectedStyles.color);
-  await expect(trigger).toHaveCSS('border-radius', selectedStyles.radius);
+  await expect(hiddenTrigger).toHaveAttribute('aria-selected', 'true');
+  await expect(hiddenTrigger).toHaveClass(/selected/);
+  await expect(hiddenTrigger).toHaveCSS('background-color', selectedStyles.background);
+  await expect(hiddenTrigger).toHaveCSS('color', selectedStyles.color);
+  await expect(hiddenTrigger).toHaveCSS('border-radius', selectedStyles.radius);
 
   await expect(dialog).toHaveAttribute('data-liquid-phase', 'enter');
   await expect(dialog.locator('.vh-standings-warp')).toHaveCSS('animation-name', 'vh-table-content-in');
@@ -170,6 +173,7 @@ test('league title stays in one position and only changes red to white', async (
   await openLeague(page);
   await page.evaluate(() => document.fonts.ready);
   const source = page.locator('.vh-competition-heading h1');
+  await page.getByRole('tab', { name: 'Tabela' }).scrollIntoViewIfNeeded();
   const before = await source.boundingBox();
   const font = await source.evaluate(node => getComputedStyle(node).fontSize);
   await page.getByRole('tab', { name: 'Tabela' }).click();
@@ -221,7 +225,8 @@ test('reduced motion and previous Teams selection return instantly', async ({ pa
   const dialog = page.getByRole('dialog', { name: /Tabela ligowa/ });
   await expect(dialog).toHaveAttribute('data-liquid-phase', 'active');
   await expect(dialog.locator('.vh-standings-fullscreen__surface')).toHaveCSS('animation-name', 'none');
-  await expect(dialog.locator('.vh-standings-warp')).toHaveCSS('opacity', '1');
+  await expect(dialog.getByRole('table')).toBeVisible();
+  await expect(dialog.locator('canvas')).toHaveCount(0);
   await dialog.getByRole('tab', { name: 'Drużyny' }).click();
   await expect(dialog).toHaveCount(0);
   await expect(page.getByRole('tab', { name: 'Drużyny' })).toHaveAttribute('aria-selected', 'true');

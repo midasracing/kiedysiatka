@@ -182,8 +182,11 @@ function WarpTable({ rows, logos }) {
       width = nextWidth;
       height = nextHeight;
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      canvas.width = Math.round(width * dpr);
-      canvas.height = Math.round(height * dpr);
+      const pixelWidth = Math.round(width * dpr);
+      const pixelHeight = Math.round(height * dpr);
+      // Do not clear the visible canvas while a live standings update is being prepared.
+      if (canvas.width !== pixelWidth) canvas.width = pixelWidth;
+      if (canvas.height !== pixelHeight) canvas.height = pixelHeight;
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
       paintedOffset = null;
       strips = standingsWarpStrips(width, height);

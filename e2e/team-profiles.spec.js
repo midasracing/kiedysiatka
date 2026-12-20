@@ -104,6 +104,7 @@ test('other leagues do not expose unfinished team detail pages', async ({ page }
 });
 
 test('team overview and roster reflect official feed values, not mock numbers', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-11-22T12:00:00Z'));
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.route('**/data/tauron.json', async route => {
     await route.fulfill({ json: {

@@ -11,9 +11,17 @@ function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
   const strip = useRef(null);
   const marker = useRef(null);
   const scrollFrame = useRef(0);
+  const scrollGeometry = useRef(null);
   const enabled = useContext(MotionEnabled);
   const [anchor, setAnchor] = useState(selected);
   const [visibleMonth, setVisibleMonth] = useState(() => MONTH_FORMAT.format(selected));
+  const monthRef = useRef(visibleMonth);
+  const showMonth = value => {
+    if (monthRef.current !== value) {
+      monthRef.current = value;
+      setVisibleMonth(value);
+    }
+  };
   const pendingRebase = useRef(null);
   const selectedKey = dateKey(selected), anchorKey = dateKey(anchor);
   const lastExternallySelected = useRef(selectedKey);
@@ -69,7 +77,7 @@ function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
       if (!active) return;
       const left = Math.max(0, active.offsetLeft + active.offsetWidth / 2 - host.clientWidth / 2);
       host.scrollTo({ left, behavior: smooth ? 'smooth' : 'auto' });
-      setVisibleMonth(MONTH_FORMAT.format(selected));
+      showMonth(MONTH_FORMAT.format(selected));
       previous.current = { selected: selectedKey, anchor: anchorKey, width: host.clientWidth };
     };
     const selectionChanged = last.selected !== selectedKey;
@@ -80,8 +88,27 @@ function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
       updateMarker(false);
       previous.current = { selected: selectedKey, anchor: anchorKey, width: host.clientWidth };
     }
+    const measureScroll = () => {
+      const first = host.querySelector('.im-day');
+      const lastDay = host.querySelector('.im-day:last-child');
+      const reference = host.querySelector('.im-day[data-day="' + anchorKey + '"]');
+      const viewport = host.clientWidth;
+      const dayWidth = first?.offsetWidth || 0;
+      if (!viewport || !dayWidth || !lastDay || !reference) {
+        scrollGeometry.current = null;
+        return;
+      }
+      const left = first.offsetLeft;
+      const right = lastDay.offsetLeft + lastDay.offsetWidth;
+      // Use average pitch rather than integer offsetWidth: seven columns often
+      // have fractional CSS widths on mobile and the rounding error accumulates.
+      const pitch = days.length > 1 ? (lastDay.offsetLeft - left) / (days.length - 1) : dayWidth;
+      scrollGeometry.current = { viewport, dayWidth, pitch: pitch || dayWidth, left, right, referenceLeft: reference.offsetLeft };
+    };
+    measureScroll();
     const observer = new ResizeObserver(() => {
       if (host.clientWidth !== previous.current.width) center(false);
+      measureScroll();
     });
     observer.observe(host);
     return () => observer.disconnect();
@@ -91,25 +118,23 @@ function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
     scrollFrame.current = 0;
     const host = strip.current;
     if (!host) return;
-    const first = host.querySelector('.im-day');
-    const last = host.querySelector('.im-day:last-child');
-    if (!first || !last || !first.offsetWidth) return;
-    const center = host.scrollLeft + host.clientWidth / 2;
-    const dayWidth = first.offsetWidth;
+    const geometry = scrollGeometry.current;
+    if (!geometry) return;
+    const { viewport, dayWidth, pitch, left, right, referenceLeft } = geometry;
+    const position = host.scrollLeft;
+    const center = position + viewport / 2;
     const index = Math.max(0, Math.min(days.length - 1,
-      Math.round((center - first.offsetLeft - dayWidth / 2) / dayWidth)));
+      Math.round((center - left - dayWidth / 2) / pitch)));
     const month = MONTH_FORMAT.format(days[index]);
-    setVisibleMonth(previousMonth => previousMonth === month ? previousMonth : month);
+    showMonth(month);
     if (pendingRebase.current) return;
-    const distanceToLeft = center - first.offsetLeft;
-    const distanceToRight = last.offsetLeft + last.offsetWidth - center;
+    const distanceToLeft = center - left;
+    const distanceToRight = right - center;
     const delta = distanceToLeft < dayWidth * CALENDAR_EDGE_DAYS ? -CALENDAR_SHIFT_DAYS
       : distanceToRight < dayWidth * CALENDAR_EDGE_DAYS ? CALENDAR_SHIFT_DAYS : 0;
     if (!delta) return;
-    const reference = host.querySelector('.im-day[data-day="' + anchorKey + '"]');
-    if (!reference) return;
     pendingRebase.current = {
-      key: anchorKey, viewportLeft: reference.offsetLeft - host.scrollLeft
+      key: anchorKey, viewportLeft: referenceLeft - position
     };
     setAnchor(current => addDays(current, delta));
   };
