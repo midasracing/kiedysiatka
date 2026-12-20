@@ -47,8 +47,8 @@ function App() {
     return () => window.clearTimeout(task);
   }, [reducedMotion, startup]);
   useEffect(() => {
-    if (page !== startupPage.current || reducedMotion) finishStartup();
-  }, [page, reducedMotion, finishStartup]);
+    if (startup && (page !== startupPage.current || reducedMotion)) finishStartup();
+  }, [page, reducedMotion, startup, finishStartup]);
   const currentPage = useRef(page);
   const todayKey = useToday();
   const previousToday = useRef(todayKey);
@@ -129,9 +129,12 @@ function App() {
   }, [favorites]);
   useEffect(() => {
     if ('serviceWorker' in navigator && import.meta.env.PROD && location.protocol.startsWith('http')) {
+      const onController = () => refresh();
+      navigator.serviceWorker.addEventListener('controllerchange', onController);
       navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js').catch(() => {});
+      return () => navigator.serviceWorker.removeEventListener('controllerchange', onController);
     }
-  }, []);
+  }, [refresh]);
   const openLeague = useCallback(id => {
     if (!id) return;
     setSelectedLeague(id);

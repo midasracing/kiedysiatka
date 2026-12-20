@@ -29,41 +29,51 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install requests beautifulsoup4
       - run: python -m unittest tests.test_international tests.test_feed_io -v
-      - name: Fetch official fixture snapshots
+      - name: Fetch and independently audit official fixture snapshots
         id: fetch
+        shell: bash
         run: |
+          mkdir -p diagnostics/artifacts
           failed=0
-          python scripts/update_international.py --league italy || failed=1
-          python scripts/update_international.py --league japan || failed=1
+          valid=""
+          for league in italy japan; do
+            if python scripts/update_international.py --league "$league" &&
+               python scripts/audit_international.py --league "$league" --output "diagnostics/artifacts/$league-deep-audit.json"; then
+              valid="$valid $league"
+            else
+              echo "::error::$league failed import or integrity audit; retaining last published snapshot"
+              git restore -- "data/$league.json"
+              failed=1
+            fi
+          done
           echo "failed=$failed" >> "$GITHUB_OUTPUT"
-      - name: Deep audit both feeds against TAURON schema
-        run: python scripts/audit_international.py
-      - name: Upload deep audit report
+          echo "valid=$valid" >> "$GITHUB_OUTPUT"
+      - name: Upload deep audit reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: italy-japan-deep-audit
-          path: diagnostics/artifacts/international-deep-audit.json
+          path: diagnostics/artifacts/*-deep-audit.json
           if-no-files-found: warn
           retention-days: 7
-      - name: Push updates to main
+      - name: Push only validated updates to main
+        env:
+          VALID_LEAGUES: ${{ steps.fetch.outputs.valid }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          # Other workflows or users may have updated main during long fetches.
-          # Reset only the staging index to current remote without overwriting
-          # generated data files or staging unrelated old checkout content.
-          git fetch origin main
-          git reset --mixed FETCH_HEAD
-          git add data/italy.json data/japan.json
-          if git diff --cached --quiet -- data/italy.json data/japan.json; then
-            echo "No new calendar data."
+          for league in $VALID_LEAGUES; do
+            git add "data/$league.json"
+          done
+          if git diff --cached --quiet; then
+            echo "No validated calendar changes."
             exit 0
           fi
-          git commit -m 'chore: refresh Italy and Japan volleyball calendars'
+          git commit -m 'chore: refresh validated international volleyball calendars'
+          git pull --rebase
           git push origin HEAD:main
       - name: Report unavailable upstream
         if: steps.fetch.outputs.failed == '1'
         run: |
-          echo "An upstream failed; last good feed remains." >&2
+          echo "At least one upstream failed; only validated snapshots were published." >&2
           exit 1

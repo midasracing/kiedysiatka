@@ -116,6 +116,7 @@ class InternationalParserTests(unittest.TestCase):
             write_feed(path, old)
             match = parse_japan_day(JAPAN, 2026, 11, 7)[0]
             match["time"] = ""
+            match["date"] = "08.11.2026"
             match["status"] = "finished"
             match["home_sets"] = 3
             match["away_sets"] = 0
@@ -123,6 +124,7 @@ class InternationalParserTests(unittest.TestCase):
             write_feed(path, new)
             stored = json.loads(path.read_text())
             self.assertEqual(stored["matches"][0]["time"], "05:35")
+            self.assertEqual(stored["matches"][0]["date_iso"], "2026-11-07")
 
 
 class DeepInternationalTests(unittest.TestCase):

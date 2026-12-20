@@ -114,8 +114,9 @@ def audit(path):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--output", type=Path, default=Path("diagnostics/artifacts/international-deep-audit.json"))
+    p.add_argument("--league", choices=("italy", "japan"), action="append")
     args = p.parse_args()
-    records = [audit(f"data/{league}.json") for league in ("italy", "japan")]
+    records = [audit(f"data/{league}.json") for league in (args.league or ("italy", "japan"))]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for r in records:
