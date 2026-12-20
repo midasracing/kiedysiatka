@@ -1,6 +1,6 @@
 import React from 'react';
 import { feedDateKey } from '../data.js';
-import { FeedWarning, LoadingCards } from '../components/UiPrimitives.jsx';
+import { FeedWarning, FeedFreshness, LoadingCards } from '../components/UiPrimitives.jsx';
 import { MatchGroups } from '../components/MatchCards.jsx';
 
 const HomePage = React.memo(function HomePage({ todayKey, feeds, matches, loading, errors, refresh, logos }) {
@@ -13,6 +13,7 @@ const HomePage = React.memo(function HomePage({ todayKey, feeds, matches, loadin
     <FeedWarning errors={errors} refresh={refresh} />
     {loading && !Object.keys(feeds).length ? <LoadingCards /> : <MatchGroups todayKey={todayKey} compact matches={featured} logos={logos} emptyMessage="Nie mamy jeszcze zaplanowanych spotkań w pobranych danych." />}
 
+    <FeedFreshness feeds={feeds} />
   </>;
 });
 export default HomePage;

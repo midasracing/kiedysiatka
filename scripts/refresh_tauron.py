@@ -1335,7 +1335,8 @@ def main():
             updated += 1
         except Exception as exc:  # one broken league must not block the others
             print(f"WARNING [{key}]: not updated: {exc}", file=sys.stderr)
-    if updated == 0:
+    if updated != len(keys):
+        print(f"::warning::TAURON refresh incomplete: {updated}/{len(keys)} leagues updated", file=sys.stderr)
         sys.exit(1)
 
 

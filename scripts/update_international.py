@@ -5,7 +5,7 @@ These are periodic fixture/result snapshots, NOT a source of live points or odds
 Only public HTTP; 403/errors fail cleanly and preserve the last good JSON.
 """
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import json
 from pathlib import Path
 import re
@@ -643,12 +643,20 @@ def write_feed(path, feed):
         if not match["time"] and old.get("time"):
             match["time"] = old["time"]
             match["date"] = old["date"]
+            match["date_iso"] = datetime.strptime(match["date"], "%d.%m.%Y").date().isoformat()
     if isinstance(previous, dict):
         old_body = {k: v for k, v in previous.items() if k != "updated_at"}
         new_body = {k: v for k, v in feed.items() if k != "updated_at"}
         if old_body == new_body:
-            print(f"{path}: no changes")
-            return False
+            # Publish a bounded heartbeat after a successful source read.
+            # Otherwise an unchanged calendar would eventually appear stale.
+            try:
+                age = datetime.fromisoformat(feed["updated_at"]) - datetime.fromisoformat(previous["updated_at"])
+                if age < timedelta(hours=12):
+                    print(f"{path}: no changes")
+                    return False
+            except (KeyError, TypeError, ValueError):
+                pass
     atomic_json(path, feed)
     print(f"{path}: wrote {len(feed['matches'])} matches / {len(feed['teams'])} teams")
     return True

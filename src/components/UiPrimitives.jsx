@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react';
+import { LEAGUES } from '../data.js';
+import { isFeedStale } from '../feedUpdates.js';
 import { ArrowRight, CalendarDays, RotateCw, WifiOff } from 'lucide-react';
 
 export function SectionTitle({ eyebrow, title, action, onAction }) {
@@ -27,4 +30,18 @@ export function LoadingCards() {
 }
 export function PageHeader({ title, subtitle, actions }) {
   return <div className="vh-page-head im-top"><div className="vh-header-actions">{actions}</div><h1>{title}</h1>{subtitle && <p>{subtitle}</p>}</div>;
+}
+
+// A successful HTTP response is not evidence that the upstream source is fresh.
+export function FeedFreshness({ feeds, leagueId }) {
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const update = () => setNow(Date.now());
+    const timer = window.setInterval(update, 60000);
+    document.addEventListener('visibilitychange', update);
+    return () => { window.clearInterval(timer); document.removeEventListener('visibilitychange', update); };
+  }, []);
+  const stale = LEAGUES.filter(league => (!leagueId || league.id === leagueId) && isFeedStale(feeds[league.id], now));
+  if (!stale.length) return null;
+  return <p className="vh-source-note" role="status">Dane nie były odświeżane od ponad doby: {stale.map(league => league.short).join(', ')}. Część wyników może być nieaktualna.</p>;
 }

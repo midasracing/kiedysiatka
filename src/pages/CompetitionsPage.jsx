@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, Star, WifiOff } from 'lucide-react';
 import { LEAGUES } from '../data.js';
 import { leagueTimeline } from '../leagueTimeline.js';
 import { leagueRounds, recommendedRoundNumber } from '../leagueRounds.js';
-import { EmptyState, FeedWarning, LoadingCards } from '../components/UiPrimitives.jsx';
+import { EmptyState, FeedWarning, FeedFreshness, LoadingCards } from '../components/UiPrimitives.jsx';
 import { MatchGroups } from '../components/MatchCards.jsx';
 import FullscreenStandings from '../components/FullscreenStandings.jsx';
 import TeamsGrid from '../components/TeamsGrid.jsx';
@@ -343,6 +343,7 @@ const CompetitionsPage = React.memo(function CompetitionsPage({ todayKey, active
           onOpenTeam={supportsTeamProfiles ? openTeamProfile : undefined}
         />}
       </>}
+      <FeedFreshness feeds={feeds} leagueId={league.id} />
       {data?.updated_at && underlayView !== 'teams' && <p className="vh-source-note">Aktualizacja źródła: {new Date(data.updated_at).toLocaleString('pl-PL')}</p>}
       {view === 'table' && (league.id === 'second' ? groupChoices : [data]).some(item => Object.keys(item?.source_table_discrepancies || {}).length > 0) && <p className="vh-source-note" role="status">Wyniki i tabela VolleyStation są publikowane osobno. Pokazujemy tabelę dokładnie według źródła.</p>}
     </section> : <section className="vh-competitions-screen">

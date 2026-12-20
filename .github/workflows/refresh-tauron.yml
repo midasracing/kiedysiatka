@@ -49,6 +49,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_refresh_tauron_rounds.py' -v
 
       - name: Refresh data (TAURON Liga + TAURON 1. Liga, men)
+        id: refresh
+        continue-on-error: true
         run: |
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.full_details }}" = "true" ]; then
             python scripts/refresh_tauron.py --full-details
@@ -70,3 +72,9 @@ jobs:
           git commit -m "chore: refresh TAURON data"
           git pull --rebase
           git push
+
+      - name: Report incomplete TAURON refresh
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::At least one TAURON league failed; successful snapshots were retained."
+          exit 1
