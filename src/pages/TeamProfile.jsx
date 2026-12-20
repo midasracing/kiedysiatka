@@ -1,7 +1,6 @@
 import React, { useLayoutEffect, useMemo, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Star } from 'lucide-react';
-import { dateKey, feedDateKey, fromKey, isLive, normalizeName } from '../data.js';
-import { NOW } from '../dateUtils.js';
+import { feedDateKey, fromKey, isLive, normalizeName } from '../data.js';
 import { teamProfileSummary, rosterByPosition, teamStanding, teamOpponentPreview } from '../teamProfileData.js';
 import TeamLogo from '../components/TeamLogo.jsx';
 import './TeamProfile.css';
@@ -109,12 +108,12 @@ function splitTeamName(name) {
 }
 
 const TeamProfile = React.memo(function TeamProfile({
-  league, team, matches, standings, logos, favorites, toggleFavorite, onBack,
+  todayKey, league, team, matches, standings, logos, favorites, toggleFavorite, onBack,
 }) {
   const nameRef = useRef(null);
   const profile = useMemo(
-    () => teamProfileSummary(matches, league.id, team.name, dateKey(NOW())),
-    [matches, league.id, team.name]);
+    () => teamProfileSummary(matches, league.id, team.name, todayKey),
+    [matches, league.id, team.name, todayKey]);
   const rosterGroups = useMemo(() => rosterByPosition(team.players), [team.players]);
   const rosterCount = rosterGroups.reduce((count, group) => count + group.players.length, 0);
   const [nameLineOne, nameLineTwo] = useMemo(() => splitTeamName(team.name), [team.name]);

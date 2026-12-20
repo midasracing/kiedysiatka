@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { createPortal } from 'react-dom';
 import { dateKey, feedDateKey, matchesFromFeeds, teamIndex, normalizeName, readFavorites } from './data.js';
 import { NOW } from './dateUtils.js';
+import useToday from './useToday.js';
 import { sameName } from './nameUtils.js';
 import BrandSignature from './components/BrandSignature.jsx';
 import StartupEntrance from './components/StartupEntrance.jsx';
@@ -43,9 +44,18 @@ function App() {
     if (page !== startupPage.current || reducedMotion) finishStartup();
   }, [page, reducedMotion, finishStartup]);
   const currentPage = useRef(page);
+  const todayKey = useToday();
+  const previousToday = useRef(todayKey);
   const [selectedDate, setSelectedDate] = useState(NOW);
+  useEffect(() => {
+    const previous = previousToday.current;
+    if (previous === todayKey) return;
+    previousToday.current = todayKey;
+    setSelectedDate(value => dateKey(value) === previous ? NOW() : value);
+  }, [todayKey]);
   const [leagueFilter, setLeagueFilter] = useState(null);
   const [selectedLeague, setSelectedLeague] = useState(null);
+  const [competitionEntry, setCompetitionEntry] = useState(0);
   const [favorites, setFavorites] = useState(readFavorites);
   const { feeds, errors, loading, refresh } = useFeeds();
   // A single normalized/sorted feed shared by all tabs. Avoid expensive
@@ -119,6 +129,8 @@ function App() {
   const openLeague = useCallback(id => {
     if (!id) return;
     setSelectedLeague(id);
+    // External navigation starts a fresh league detail without disturbing the picker animation.
+    setCompetitionEntry(value => value + 1);
     navigate('competitions');
   }, [navigate]);
   const toggleFavorite = useCallback((type, name) => {
@@ -128,9 +140,9 @@ function App() {
     });
   }, []);
   function renderPage(id) {
-    if (id === 'home') return <HomePage feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} />;
-    if (id === 'matches') return <MatchesPage feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} selectedDate={selectedDate} setSelectedDate={setSelectedDate} leagueFilter={leagueFilter} setLeagueFilter={setLeagueFilter} />;
-    if (id === 'competitions') return <CompetitionsPage active={page === 'competitions'} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} favorites={favorites} toggleFavorite={toggleFavorite} selectedLeague={selectedLeague} setSelectedLeague={setSelectedLeague} />;
+    if (id === 'home') return <HomePage todayKey={todayKey} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} />;
+    if (id === 'matches') return <MatchesPage todayKey={todayKey} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} selectedDate={selectedDate} setSelectedDate={setSelectedDate} leagueFilter={leagueFilter} setLeagueFilter={setLeagueFilter} />;
+    if (id === 'competitions') return <CompetitionsPage key={competitionEntry} todayKey={todayKey} active={page === 'competitions'} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} favorites={favorites} toggleFavorite={toggleFavorite} selectedLeague={selectedLeague} setSelectedLeague={setSelectedLeague} />;
     if (id === 'favorites') return <FavoritesPage teams={teams} logos={logos} favorites={favorites} toggleFavorite={toggleFavorite} onOpenLeague={openLeague} />;
     return null;
   }
@@ -138,7 +150,7 @@ function App() {
     data-competition-picker={page === 'competitions' && !selectedLeague ? 'true' : undefined}>
     {page !== 'competitions' && page !== 'favorites' && <div className="vh-floating-head" aria-label="Nagłówek Kiedy Siatka?">
       <BrandSignature />
-      {page === 'home' && <h2 className="vh-home-heading">{matches.some(match => feedDateKey(match.date) === dateKey(NOW())) ? 'Dzisiaj' : 'Najbliższe mecze'}</h2>}
+      {page === 'home' && <h2 className="vh-home-heading">{matches.some(match => feedDateKey(match.date) === todayKey) ? 'Dzisiaj' : 'Najbliższe mecze'}</h2>}
     </div>}
     <PageStage page={page} direction={direction} reducedMotion={reducedMotion}>
       {visitedPages.map(id => <div key={id} className="vh-tab-panel" data-route={id} hidden={page !== id} inert={page !== id}>

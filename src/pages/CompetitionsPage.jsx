@@ -1,10 +1,9 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { ChevronLeft, ChevronRight, Star, WifiOff } from 'lucide-react';
-import { LEAGUES, dateKey } from '../data.js';
+import { LEAGUES } from '../data.js';
 import { leagueTimeline } from '../leagueTimeline.js';
 import { leagueRounds, recommendedRoundNumber } from '../leagueRounds.js';
-import { NOW } from '../dateUtils.js';
 import { EmptyState, FeedWarning, LoadingCards } from '../components/UiPrimitives.jsx';
 import { MatchGroups } from '../components/MatchCards.jsx';
 import FullscreenStandings from '../components/FullscreenStandings.jsx';
@@ -18,7 +17,7 @@ const canMorphTeam = () => typeof document !== 'undefined'
   && typeof document.startViewTransition === 'function'
   && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-const CompetitionsPage = React.memo(function CompetitionsPage({ active, feeds, matches, loading, errors, refresh, logos, favorites, toggleFavorite, selectedLeague, setSelectedLeague }) {
+const CompetitionsPage = React.memo(function CompetitionsPage({ todayKey, active, feeds, matches, loading, errors, refresh, logos, favorites, toggleFavorite, selectedLeague, setSelectedLeague }) {
   const [view, setView] = useState('matches');
   const [group, setGroup] = useState('all');
   const [roundOverride, setRoundOverride] = useState(null);
@@ -199,7 +198,7 @@ const CompetitionsPage = React.memo(function CompetitionsPage({ active, feeds, m
   const { rounds, reliable: roundsReliable } = useMemo(() => leagueRounds(timeline), [timeline]);
   const scope = (league?.id || '') + ':' + group;
   const manualNumber = roundOverride?.scope === scope ? roundOverride.number : null;
-  const recommendedNumber = recommendedRoundNumber(rounds, dateKey(NOW()));
+  const recommendedNumber = recommendedRoundNumber(rounds, todayKey);
   const selectedRoundNumber = rounds.some(item => item.number === manualNumber)
     ? manualNumber : recommendedNumber;
   const roundIndex = rounds.findIndex(item => item.number === selectedRoundNumber);
@@ -264,7 +263,7 @@ const CompetitionsPage = React.memo(function CompetitionsPage({ active, feeds, m
       origin={tableOrigin}
       returnTab={previousView.current}
     />}
-    {league && selectedTeam ? <TeamProfile
+    {league && selectedTeam ? <TeamProfile todayKey={todayKey}
       key={league.id + ':' + selectedTeam.name}
       league={league} team={selectedTeam} matches={matches} standings={data?.table}
       logos={logos} favorites={favorites} toggleFavorite={toggleFavorite}
@@ -330,7 +329,7 @@ const CompetitionsPage = React.memo(function CompetitionsPage({ active, feeds, m
       <FeedWarning errors={league && errors[league.id] ? { [league.id]: errors[league.id] } : {}} refresh={refresh} />
       {!data && loading ? <LoadingCards /> : !data ? <EmptyState icon={WifiOff} title="Nie udało się pobrać ligi" message="Sprawdź połączenie i spróbuj ponownie." action="Odśwież dane" onAction={refresh} /> : <>
         {underlayView === 'matches' && <>
-          <MatchGroups matches={pageMatches} logos={logos} showDates showLeagueHeading={false} emptyMessage="Brak spotkań w pobranych danych tej ligi." />
+          <MatchGroups todayKey={todayKey} matches={pageMatches} logos={logos} showDates showLeagueHeading={false} emptyMessage="Brak spotkań w pobranych danych tej ligi." />
           {!roundsReliable && timeline.length > visibleCount && <button type="button" className="vh-match-more"
             onClick={() => setVisibleCount(count => count + 30)}>
             Pokaż starsze mecze <span>{Math.min(30, timeline.length - visibleCount)} z {timeline.length - visibleCount}</span>

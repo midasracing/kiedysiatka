@@ -687,3 +687,26 @@ test('iOS standalone chrome uses a solid black status bar matching the app backg
   });
 });
 
+
+test('opening another league from favorites resets the previous group and view', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/#competitions');
+  await page.evaluate(() => localStorage.setItem('vh-favs', JSON.stringify({ teams: [], leagues: ['SuperLega Credem Banca'] })));
+  await page.reload();
+  const picker = page.getByRole('listbox', { name: /Wybierz ligę/ });
+  await picker.focus();
+  await page.keyboard.press('Home');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  const panel = page.locator('[data-route="competitions"]');
+  await expect(panel.getByRole('heading', { name: 'II Liga Mężczyzn' })).toBeVisible();
+  await panel.getByRole('button', { name: 'Grupa 3', exact: true }).click();
+  await panel.getByRole('tab', { name: 'Drużyny' }).click();
+  await page.getByRole('navigation', { name: 'Główna nawigacja' }).getByRole('button', { name: 'Ulubione' }).click();
+  await page.getByRole('tablist', { name: 'Rodzaj ulubionych' }).getByRole('tab', { name: /Rozgrywki/ }).click();
+  await page.getByRole('tabpanel', { name: 'Polubione rozgrywki' }).locator('.vh-league-main').click();
+  await expect(panel.getByRole('heading', { name: 'SuperLega Credem Banca' })).toBeVisible();
+  await expect(panel.getByRole('tab', { name: 'Mecze' })).toHaveAttribute('aria-selected', 'true');
+  await expect(panel.locator('.vh-match').first()).toBeVisible();
+});

@@ -7,7 +7,7 @@ const CALENDAR_RADIUS = 90;
 const CALENDAR_EDGE_DAYS = 20;
 const CALENDAR_SHIFT_DAYS = 42;
 
-export default function DateStrip({ selected, onSelect }) {
+export default function DateStrip({ selected, onSelect, todayKey = dateKey(NOW()) }) {
   const strip = useRef(null);
   const marker = useRef(null);
   const enabled = useContext(MotionEnabled);
@@ -16,7 +16,6 @@ export default function DateStrip({ selected, onSelect }) {
   const pendingRebase = useRef(null);
   const selectedKey = dateKey(selected), anchorKey = dateKey(anchor);
   const lastExternallySelected = useRef(selectedKey);
-  const todayKey = dateKey(NOW());
   const previous = useRef({ selected: null, anchor: null, width: 0 });
   // Keep a bounded window of 181 days. When the user approaches either edge,
   // recycle off-screen dates instead of exposing the blank spacer at its end.
