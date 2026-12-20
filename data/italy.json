@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-14T20:46:40.354220+00:00",
+  "updated_at": "2026-12-20T20:00:21.982554+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -92,74 +92,74 @@
     },
     {
       "team": "Itas Trentino",
-      "played": 10,
-      "wins": 8,
+      "played": 11,
+      "wins": 9,
       "losses": 2,
-      "points": 23,
-      "sets_for": 26,
+      "points": 26,
+      "sets_for": 29,
       "sets_against": 10,
-      "points_for": 811,
-      "points_against": 735,
+      "points_for": 889,
+      "points_against": 802,
       "rank": 3
     },
     {
       "team": "Gas Sales Bluenergy Piacenza",
-      "played": 10,
-      "wins": 7,
+      "played": 11,
+      "wins": 8,
       "losses": 3,
-      "points": 23,
-      "sets_for": 25,
+      "points": 26,
+      "sets_for": 28,
       "sets_against": 10,
-      "points_for": 810,
-      "points_against": 757,
+      "points_for": 885,
+      "points_against": 820,
       "rank": 4
     },
     {
       "team": "Valsa Group Modena",
-      "played": 10,
-      "wins": 6,
+      "played": 11,
+      "wins": 7,
       "losses": 4,
-      "points": 18,
-      "sets_for": 21,
-      "sets_against": 15,
-      "points_for": 843,
-      "points_against": 797,
+      "points": 21,
+      "sets_for": 24,
+      "sets_against": 16,
+      "points_for": 940,
+      "points_against": 887,
       "rank": 5
     },
     {
-      "team": "Cisterna Volley",
-      "played": 10,
-      "wins": 4,
+      "team": "Rana Verona",
+      "played": 11,
+      "wins": 5,
       "losses": 6,
-      "points": 12,
-      "sets_for": 14,
-      "sets_against": 20,
-      "points_for": 753,
-      "points_against": 799,
+      "points": 14,
+      "sets_for": 18,
+      "sets_against": 23,
+      "points_for": 913,
+      "points_against": 939,
       "rank": 6
     },
     {
-      "team": "Rana Verona",
-      "played": 10,
+      "team": "Cisterna Volley",
+      "played": 11,
       "wins": 4,
-      "losses": 6,
-      "points": 11,
-      "sets_for": 15,
+      "losses": 7,
+      "points": 12,
+      "sets_for": 14,
       "sets_against": 23,
-      "points_for": 838,
-      "points_against": 881,
+      "points_for": 811,
+      "points_against": 874,
       "rank": 7
     },
     {
       "team": "Acqua Sant'Anna Cuneo",
-      "played": 10,
+      "played": 11,
       "wins": 2,
-      "losses": 8,
+      "losses": 9,
       "points": 10,
       "sets_for": 15,
-      "sets_against": 26,
-      "points_for": 900,
-      "points_against": 955,
+      "sets_against": 29,
+      "points_for": 967,
+      "points_against": 1033,
       "rank": 8
     },
     {
@@ -176,26 +176,26 @@
     },
     {
       "team": "Allianz Milano",
-      "played": 10,
+      "played": 11,
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "points": 9,
-      "sets_for": 13,
-      "sets_against": 24,
-      "points_for": 809,
-      "points_against": 859,
+      "sets_for": 14,
+      "sets_against": 27,
+      "points_for": 899,
+      "points_against": 956,
       "rank": 10
     },
     {
       "team": "Tinet Prata di Pordenone",
-      "played": 10,
+      "played": 11,
       "wins": 2,
-      "losses": 8,
+      "losses": 9,
       "points": 6,
       "sets_for": 9,
-      "sets_against": 25,
-      "points_for": 735,
-      "points_against": 823,
+      "sets_against": 28,
+      "points_for": 798,
+      "points_against": 898,
       "rank": 11
     },
     {
@@ -3571,7 +3571,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-andata-63",
+      "id": "it-40347",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 11",
       "date": "20.12.2026",
@@ -3580,33 +3580,50 @@
       "away": "Acqua Sant'Anna Cuneo",
       "home_team_id": "6862",
       "away_team_id": "6863",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40347",
       "venue": {
         "name": "BTS Arena",
-        "city": "Trento (TN)"
+        "city": "Trento"
       },
       "match_number": "63",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "26:24",
+        "27:25",
+        "25:18"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-20T20:00:20.513707+00:00",
       "league": "italy",
       "date_iso": "2026-12-20",
       "phase": "Zasadnicza",
       "round": 11,
       "term_number": 11,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 27,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 18
+        }
+      ],
+      "home_points": 78,
+      "away_points": 67,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-andata-62",
+      "id": "it-40346",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 11",
       "date": "20.12.2026",
@@ -3615,33 +3632,50 @@
       "away": "Cisterna Volley",
       "home_team_id": "6864",
       "away_team_id": "6859",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40346",
       "venue": {
         "name": "Pala MAGIS",
-        "city": "Verona (VR)"
+        "city": "Verona"
       },
       "match_number": "62",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "25:19",
+        "25:18",
+        "25:21"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-20T20:00:19.937361+00:00",
       "league": "italy",
       "date_iso": "2026-12-20",
       "phase": "Zasadnicza",
       "round": 11,
       "term_number": 11,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 25,
+          "away": 21
+        }
+      ],
+      "home_points": 75,
+      "away_points": 58,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-andata-64",
+      "id": "it-40348",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 11",
       "date": "20.12.2026",
@@ -3650,33 +3684,55 @@
       "away": "Allianz Milano",
       "home_team_id": "6867",
       "away_team_id": "6858",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40348",
       "venue": {
         "name": "PalaSport G.Panini",
-        "city": "Modena (MO)"
+        "city": "Modena"
       },
       "match_number": "64",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "25:19",
+        "22:25",
+        "25:23",
+        "25:23"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-20T20:00:21.226940+00:00",
       "league": "italy",
       "date_iso": "2026-12-20",
       "phase": "Zasadnicza",
       "round": 11,
       "term_number": 11,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 23
+        }
+      ],
+      "home_points": 97,
+      "away_points": 90,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-andata-65",
+      "id": "it-40349",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 11",
       "date": "20.12.2026",
@@ -3685,30 +3741,47 @@
       "away": "Tinet Prata di Pordenone",
       "home_team_id": "6861",
       "away_team_id": "6897",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40349",
       "venue": {
         "name": "PalabancaSport",
-        "city": "Piacenza (PC)"
+        "city": "Piacenza"
       },
       "match_number": "65",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "25:19",
+        "25:23",
+        "25:21"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-20T20:00:21.728174+00:00",
       "league": "italy",
       "date_iso": "2026-12-20",
       "phase": "Zasadnicza",
       "round": 11,
       "term_number": 11,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 21
+        }
+      ],
+      "home_points": 75,
+      "away_points": 63,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-andata-66",
