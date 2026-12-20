@@ -75,7 +75,7 @@ test('every poll reaches the source while identical snapshots avoid parsing and 
   assert.equal(c.matches[0].current_points, '22:19');
   assert.equal(c.teams, a.teams);
   assert.equal(calls.length, 3);
-  assert.ok(calls.every(call => call.options.cache === 'no-store'));
+  assert.ok(calls.every(call => call.options.cache === 'no-cache'));
 });
 
 test('a malformed snapshot cannot replace the last verified cached league', async t => {
@@ -83,10 +83,23 @@ test('a malformed snapshot cannot replace the last verified cached league', asyn
   const league = { id: 'format-audit', file: 'format-audit.json' };
   t.mock.method(globalThis, 'fetch', async () => new Response(text));
   const previous = await fetchLeague(league);
-  for (const malformed of ['[]', 'null', 'bad json', '42']) {
+  for (const malformed of ['[]', 'null', 'bad json', '42', '{}', '{"error":true}', '{"matches":[],"teams":{}}', '{"matches":[null],"teams":[]}']) {
     text = malformed;
     await assert.rejects(fetchLeague(league));
   }
   text = JSON.stringify(fixture());
+  assert.equal(await fetchLeague(league), previous);
+});
+
+test('a malformed group or wrong league is rejected before caching', async t => {
+  const league = { id: 'second', file: 'validation-audit.json' };
+  let payload = { league: 'second', groups: [{ name: 'Grupa 1', teams: [], matches: [] }] };
+  t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify(payload)));
+  const previous = await fetchLeague(league);
+  payload = { league: 'men', groups: [] };
+  await assert.rejects(fetchLeague(league));
+  payload = { groups: [null] };
+  await assert.rejects(fetchLeague(league));
+  payload = { league: 'second', groups: [{ name: 'Grupa 1', teams: [], matches: [] }] };
   assert.equal(await fetchLeague(league), previous);
 });

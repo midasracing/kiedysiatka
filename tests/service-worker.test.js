@@ -37,3 +37,17 @@ for (const path of ['data/tauron.json', 'assets/index-test.js']) {
     assert.equal(pending.length, 1, 'cache write extends the fetch event lifetime');
   });
 }
+
+test('HTTP failures fall back to the last cached league snapshot', async () => {
+  const handlers = {};
+  const snapshot = new Response('{"matches":[],"teams":[]}');
+  runInNewContext(source, {
+    self: { location: new URL('https://example.com/kiedysiatka/sw.js'), addEventListener: (name, handler) => { handlers[name] = handler; } },
+    URL, Response, Error,
+    fetch: async () => new Response('unavailable', { status: 503 }),
+    caches: { match: async () => snapshot }
+  });
+  let result;
+  handlers.fetch({ request: { method: 'GET', url: 'https://example.com/kiedysiatka/data/tauron.json', mode: 'cors' }, respondWith: promise => { result = promise; } });
+  assert.equal(await (await result).text(), '{"matches":[],"teams":[]}');
+});

@@ -45,6 +45,7 @@ self.addEventListener('fetch', event => {
 
   if (data) {
     event.respondWith(fetch(request).then(response => {
+      if (!response.ok) throw new Error('Unavailable league feed');
       if (response.ok) {
         const copy = response.clone();
         event.waitUntil(caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {}));

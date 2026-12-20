@@ -9,7 +9,7 @@ export async function fetchText(path, signal, timeoutMs = 15000) {
     new DOMException('Przekroczono czas pobierania danych ligi', 'TimeoutError')
   ), timeoutMs);
   try {
-    const response = await fetch(path, { signal: controller.signal, cache: 'no-store' });
+    const response = await fetch(path, { signal: controller.signal, cache: 'no-cache' });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return await response.text();
   } finally {
