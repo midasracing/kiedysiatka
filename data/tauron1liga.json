@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-19T22:56:15.428505+00:00"
     }
   ],
-  "updated_at": "2026-12-19T22:56:35.163968+00:00",
+  "updated_at": "2026-12-20T12:39:33.952445+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -12007,7 +12007,7 @@
       "date_iso": "2027-01-16",
       "round": 19,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "BKS Bydgoszcz",
@@ -12030,7 +12030,7 @@
       },
       "match_number": "147",
       "term_number": 19,
-      "details_checked_at": "2026-12-17T01:43:21.847636+00:00"
+      "details_checked_at": "2026-12-20T12:39:29.388295+00:00"
     },
     {
       "id": "1105269",
@@ -12041,7 +12041,7 @@
       "date_iso": "2027-01-16",
       "round": 19,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KPS Siedlce",
       "away": "KS Sparta Grodzisk Mazowiecki",
@@ -12064,7 +12064,7 @@
       },
       "match_number": "148",
       "term_number": 19,
-      "details_checked_at": "2026-12-17T01:43:21.847636+00:00"
+      "details_checked_at": "2026-12-20T12:39:29.388295+00:00"
     },
     {
       "id": "1105272",
@@ -12075,7 +12075,7 @@
       "date_iso": "2027-01-16",
       "round": 19,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "CUK Anioły Toruń",
@@ -12098,7 +12098,7 @@
       },
       "match_number": "151",
       "term_number": 19,
-      "details_checked_at": "2026-12-17T01:43:21.847636+00:00"
+      "details_checked_at": "2026-12-20T12:39:29.388295+00:00"
     },
     {
       "id": "1105273",
@@ -12109,7 +12109,7 @@
       "date_iso": "2027-01-16",
       "round": 19,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "KKS MICKIEWICZ Kluczbork",
       "away": "KPS Płock",
@@ -12132,7 +12132,7 @@
       },
       "match_number": "152",
       "term_number": 19,
-      "details_checked_at": "2026-12-17T01:43:21.847636+00:00"
+      "details_checked_at": "2026-12-20T12:39:29.388295+00:00"
     },
     {
       "id": "1105266",
@@ -12177,7 +12177,7 @@
       "date_iso": "2027-01-19",
       "round": 19,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "FORT Poznań",
@@ -12200,7 +12200,7 @@
       },
       "match_number": "146",
       "term_number": 19,
-      "details_checked_at": "2026-11-22T19:14:11.872389+00:00"
+      "details_checked_at": "2026-12-20T12:39:29.388295+00:00"
     },
     {
       "id": "1105270",
