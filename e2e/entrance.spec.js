@@ -81,3 +81,11 @@ test('reduced motion bypasses the entrance and direct links retain their destina
   await expect(page).toHaveURL(/#matches$/);
   await expect(page.locator('.vh-calendar-month')).toBeVisible();
 });
+
+test('completed startup entrance does not replay on reload in the same session', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.vh-startup-intro')).toHaveCount(0, { timeout: 5000 });
+  await page.reload();
+  await expect(page.locator('.vh-startup-intro')).toHaveCount(0);
+  await expect(page.getByRole('img', { name: 'Kiedy Siatka?' })).toBeVisible();
+});

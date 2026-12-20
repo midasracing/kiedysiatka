@@ -27,9 +27,15 @@ function App() {
     window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true
   );
   const startupPage = useRef(page);
-  const [startup, setStartup] = useState(() =>
-    window.matchMedia?.('(prefers-reduced-motion: reduce)').matches !== true);
-  const finishStartup = useCallback(() => setStartup(false), []);
+  const [startup, setStartup] = useState(() => {
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true) return false;
+    try { return sessionStorage.getItem('vh-intro-seen') !== '1'; }
+    catch { return true; }
+  });
+  const finishStartup = useCallback(() => {
+    setStartup(false);
+    try { sessionStorage.setItem('vh-intro-seen', '1'); } catch { /* storage may be blocked */ }
+  }, []);
   useEffect(() => {
     if (reducedMotion || startup) return undefined;
     const warm = () => import('./motionRuntime.js').catch(() => {});

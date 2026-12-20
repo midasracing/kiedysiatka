@@ -11,6 +11,7 @@
     "dev": "vite",
     "prebuild": "node scripts/sync-data.mjs",
     "build": "vite build",
+    "postbuild": "node scripts/prepare-pwa.mjs",
     "preview": "vite preview",
     "test": "node --test",
     "test:e2e": "playwright test"

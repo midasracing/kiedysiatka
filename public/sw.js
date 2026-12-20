@@ -1,6 +1,7 @@
 /* The app shell must be built by Vite, not GitHub Pages' Jekyll branch build. */
-const CACHE = 'kiedy-siatka-reference-red-v8';
-const SHELL = ['./manifest.webmanifest'];
+const CACHE = 'kiedy-siatka-shell-dev'; // replaced by prepare-pwa.mjs
+const DATA_CACHE = 'kiedy-siatka-reference-red-v8'; // preserve previously downloaded snapshots
+const SHELL = ['./manifest.webmanifest']; // replaced by prepare-pwa.mjs
 const isBuiltApp = html =>
   html.includes('assets/index-') &&
   html.includes('type="module"') &&
@@ -12,7 +13,7 @@ self.addEventListener('install', event => {
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(key => (key.startsWith('volley-hub-') || key.startsWith('kiedy-siatka-')) && key !== CACHE)
+    .then(keys => Promise.all(keys.filter(key => (key.startsWith('volley-hub-') || key.startsWith('kiedy-siatka-')) && key !== CACHE && key !== DATA_CACHE)
       .map(key => caches.delete(key))))
     .then(() => self.clients.claim()));
 });
@@ -48,11 +49,11 @@ self.addEventListener('fetch', event => {
       if (!response.ok) throw new Error('Unavailable league feed');
       if (response.ok) {
         const copy = response.clone();
-        event.waitUntil(caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {}));
+        event.waitUntil(caches.open(DATA_CACHE).then(cache => cache.put(request, copy)).catch(() => {}));
       }
       return response;
     }).catch(async () =>
-      (await caches.match(request, { ignoreSearch: true })) ||
+      (await caches.match(request, { ignoreSearch: true, cacheName: DATA_CACHE })) ||
       new Response(JSON.stringify({ error: true, message: 'Brak połączenia' }), {
         status: 503, headers: { 'Content-Type': 'application/json' }
       })));
@@ -60,7 +61,7 @@ self.addEventListener('fetch', event => {
   }
 
   // Versioned Vite JS/CSS assets are immutable and safe to cache-first.
-  event.respondWith(caches.match(request).then(cached => cached || fetch(request).then(response => {
+  event.respondWith(caches.match(request, { cacheName: CACHE }).then(cached => cached || fetch(request).then(response => {
     if (response.ok) {
       const copy = response.clone();
       event.waitUntil(caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {}));
