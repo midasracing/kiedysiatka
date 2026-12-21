@@ -49,6 +49,44 @@ def raster(payload, suffix):
         raise ValueError("empty mark")
     return im.crop(bounds)
 
+def dark_surface_variant(league, image):
+    """Prepare transparent, dark-surface artwork once, not with CSS filters.
+
+    Preserve the official TAURON sponsor tile and SuperLega shield.
+    Only remove the white canvas on the two marks supplied on white.
+    Adapt dark lettering to white where it would disappear on black.
+    """
+    if league not in ("first", "second", "japan", "pomorska"):
+        return image
+    image = image.convert("RGBA")
+    width, height = image.size
+    pixels = image.load()
+    for y in range(height):
+        for x in range(width):
+            r, g, b, a = pixels[x, y]
+            if not a:
+                continue
+            if league in ("japan", "pomorska"):
+                # The supplied backgrounds are neutral white. Keep coloured
+                # areas intact and preserve antialiasing at near-white edges.
+                delta = 255 - min(r, g, b)
+                if delta <= 9:
+                    pixels[x, y] = (255, 255, 255, 0)
+                    continue
+                if delta < 55:
+                    coverage = delta / 55
+                    r, g, b = [max(0, min(255, round(255 - (255 - v) / coverage))) for v in (r, g, b)]
+                    a = round(a * coverage)
+            if league == "japan" and max(r, g, b) - min(r, g, b) < 30 and max(r, g, b) < 220:
+                # Official dark wordmark, adapted for a black surface.
+                r = g = b = 255
+            if league in ("first", "second") and x > width * .45 and b > r and b >= g:
+                # Navy league lettering only, not the coloured emblem.
+                r = g = b = 255
+            pixels[x, y] = (r, g, b, a)
+    bounds = image.getchannel("A").getbbox()
+    return image.crop(bounds) if bounds else image
+
 def from_pack(league, url):
     candidates = []
     with zipfile.ZipFile(io.BytesIO(download(url))) as pack:
@@ -88,6 +126,7 @@ def main():
                 image, member = from_pack(league, url)
             else:
                 image, member = raster(download(url), ".svg" if url.endswith(".svg") else ".png"), None
+            image = dark_surface_variant(league, image)
             image.thumbnail((720, 400), Image.Resampling.LANCZOS)
             buf = io.BytesIO()
             image.save(buf, format="PNG", optimize=True)

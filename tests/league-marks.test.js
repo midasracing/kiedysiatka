@@ -16,3 +16,8 @@ test('local league marks have content-versioned filenames', () => {
     assert.equal(entry.file, id + '-' + createHash('sha256').update(bytes).digest('hex').slice(0,10) + '.png');
   }
 });
+
+test('league marks do not have added background tiles', () => {
+  const css = readFileSync('src/components/LeagueMark.css', 'utf8');
+  assert.doesNotMatch(css, /background(?:-color)?\s*:\s*(?:#fff\b|#ffffff\b|white\b)/i);
+});
