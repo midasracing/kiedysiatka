@@ -19,7 +19,18 @@ test('home card opens a court page, supports back and a direct match URL', async
   const geometry = await detail.locator('.vh-court-drawing').evaluate(svg => {
     const line = node => [node.x1.baseVal.value, node.y1.baseVal.value, node.x2.baseVal.value, node.y2.baseVal.value];
     const corners = role => Array.from(svg.querySelector(`[data-court-line="${role}"]`).points, p => p.x);
+    const width = svg.viewBox.baseVal.width;
+    const apron = svg.querySelector('[data-court-apron]');
+    const length = apron.getTotalLength();
+    // Walk the rim in both directions from the centre of its back edge.
+    let rimError = 0;
+    for (let d = 0; d < length / 2; d += 4) {
+      const left = apron.getPointAtLength(length - d);
+      const right = apron.getPointAtLength(d);
+      rimError = Math.max(rimError, Math.abs(left.x + right.x - width), Math.abs(left.y - right.y));
+    }
     return {
+      axis: width / 2, rimError,
       boundary: corners('boundary'), attack: corners('attack'),
       centre: line(svg.querySelector('[data-court-line="centre"]')),
       posts: Array.from(svg.querySelectorAll('[data-court-net] line'), line)
@@ -27,11 +38,12 @@ test('home card opens a court page, supports back and a direct match URL', async
   });
   const [far, back, near, front] = geometry.centre;
   expect(far).toBeGreaterThan(near);
-  const midpoints = [far, far, near, near];
-  const offsets = geometry.boundary.map((x, i) => x - midpoints[i]);
+  expect(geometry.rimError).toBeLessThan(.1);
+  expect((far + near) / 2).toBe(geometry.axis);
+  const offsets = geometry.boundary.map(x => x - geometry.axis);
   expect(offsets[0]).toBe(-offsets[1]);
   expect(offsets[2]).toBe(-offsets[3]);
-  expect(geometry.attack).toEqual(offsets.map((dx, i) => midpoints[i] + dx / 3));
+  expect(geometry.attack).toEqual(offsets.map(dx => geometry.axis + dx / 3));
   expect(geometry.posts).toHaveLength(2);
   for (const [x, y, topX] of geometry.posts) {
     expect(topX).toBe(x);

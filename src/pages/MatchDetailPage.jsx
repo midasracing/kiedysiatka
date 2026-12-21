@@ -6,7 +6,7 @@ import TeamLogo from '../components/TeamLogo.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
-// Every depth line uses the same projection. Centre x = 200 - (y - 90) / 4.
+// Mirror the floor about x = 200. Only the net is shown at a slight angle.
 const Court = memo(function Court() {
   return <svg className="vh-court-drawing" viewBox="0 18 400 116" aria-hidden="true" focusable="false">
     <defs>
@@ -28,23 +28,20 @@ const Court = memo(function Court() {
         <stop offset="1" stopColor="#386587" />
       </linearGradient>
     </defs>
-    <g transform="translate(9 0)">
-      <path fill="#091427" d="M5 122H377V125Q377 130 371 130H11Q5 130 5 125Z" />
-      <path fill="url(#court-apron)" stroke="url(#court-rim)" strokeWidth=".7"
-        d="M48 58H368Q373 58 374 63L376 119Q378 126 371 126H11Q3 126 6 119L41 63Q44 58 48 58Z" />
-      {/* Each attack line is one third of the way from the centre to the end line. */}
-      <g stroke="#e0faff" strokeWidth="1.25" strokeLinejoin="round">
-        <polygon data-court-line="boundary" fill="url(#court-floor)" points="54,62 360,62 367,118 19,118" />
-        <polygon data-court-line="attack" fill="url(#court-front)" points="156,62 258,62 251,118 135,118" />
-        <line data-court-line="centre" x1="207" y1="62" x2="193" y2="118" />
-      </g>
-      <g data-court-net="" strokeLinecap="round">
-        <line x1="208" y1="58" x2="208" y2="27" stroke="#d8eff8" strokeWidth="2" />
-        <path d="M208 27L192 86V101L208 40Z" fill="#081826" fillOpacity=".75" stroke="#c7e4f1" strokeWidth=".7" />
-        <path d="M208 33.5L192 93.5M204 42V55M200 57V70M196 72V86" stroke="#dcecf4" strokeWidth=".65" />
-        <path d="M208 27L192 86" stroke="#fff" strokeWidth="1.8" />
-        <line x1="192" y1="122" x2="192" y2="86" stroke="#eefaff" strokeWidth="2.4" />
-      </g>
+    <path fill="#091427" d="M14 122H386V125Q386 130 380 130H20Q14 130 14 125Z" />
+    <path data-court-apron="" fill="url(#court-apron)" stroke="url(#court-rim)" strokeWidth=".7"
+      d="M200 58H354Q360 58 362 63L385 119Q388 126 380 126H20Q12 126 15 119L38 63Q40 58 46 58Z" />
+    <g stroke="#e0faff" strokeWidth="1.25" strokeLinejoin="round">
+      <polygon data-court-line="boundary" fill="url(#court-floor)" points="47,62 353,62 374,118 26,118" />
+      <polygon data-court-line="attack" fill="url(#court-front)" points="149,62 251,62 258,118 142,118" />
+      <line data-court-line="centre" x1="207" y1="62" x2="193" y2="118" />
+    </g>
+    <g data-court-net="" strokeLinecap="round">
+      <line x1="208" y1="58" x2="208" y2="27" stroke="#d8eff8" strokeWidth="2" />
+      <path d="M208 27L192 86V101L208 40Z" fill="#081826" fillOpacity=".75" stroke="#c7e4f1" strokeWidth=".7" />
+      <path d="M208 33.5L192 93.5M204 42V55M200 57V70M196 72V86" stroke="#dcecf4" strokeWidth=".65" />
+      <path d="M208 27L192 86" stroke="#fff" strokeWidth="1.8" />
+      <line x1="192" y1="122" x2="192" y2="86" stroke="#eefaff" strokeWidth="2.4" />
     </g>
     {[76, 324].map(x => <g key={x} transform={`translate(${x} 94)`}>
       <path d="M0 -69V0" stroke="white" opacity=".8" fill="none" />
