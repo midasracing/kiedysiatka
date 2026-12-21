@@ -17,37 +17,27 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
   const geometry = await detail.locator('.vh-court-drawing').evaluate(svg => {
-    const line = node => [node.x1.baseVal.value, node.y1.baseVal.value, node.x2.baseVal.value, node.y2.baseVal.value];
-    const corners = role => Array.from(svg.querySelector(`[data-court-line="${role}"]`).points, p => p.x);
-    const width = svg.viewBox.baseVal.width;
-    const apron = svg.querySelector('[data-court-apron]');
-    const length = apron.getTotalLength();
-    // Walk the rim in both directions from the centre of its back edge.
-    let rimError = 0;
-    for (let d = 0; d < length / 2; d += 4) {
-      const left = apron.getPointAtLength(length - d);
-      const right = apron.getPointAtLength(d);
-      rimError = Math.max(rimError, Math.abs(left.x + right.x - width), Math.abs(left.y - right.y));
-    }
+    // Measure rendered coordinates, including the floor's SVG transform.
+    const point = (node, x, y) => new DOMPoint(x, y).matrixTransform(node.getCTM());
+    const slope = (a, b) => (b.x - a.x) / (b.y - a.y);
+    const floor = [...svg.querySelectorAll('rect')].map(rect => {
+      const { x, y, height } = rect.getBBox();
+      return slope(point(rect, x, y), point(rect, x, y + height));
+    });
+    const centre = svg.querySelector('[data-court-line="centre"]');
+    const start = node => point(node, node.x1.baseVal.value, node.y1.baseVal.value);
+    const end = node => point(node, node.x2.baseVal.value, node.y2.baseVal.value);
+    const [far, near] = svg.querySelectorAll('[data-court-net] line');
     return {
-      axis: width / 2, rimError,
-      boundary: corners('boundary'), attack: corners('attack'),
-      centre: line(svg.querySelector('[data-court-line="centre"]')),
-      posts: Array.from(svg.querySelectorAll('[data-court-net] line'), line)
+      floor, centre: slope(start(centre), end(centre)),
+      net: slope(end(far), end(near)), posts: slope(start(far), start(near)),
+      alignment: slope(start(far), end(centre))
     };
   });
-  const [far, back, near, front] = geometry.centre;
-  expect(far).toBeGreaterThan(near);
-  expect(geometry.rimError).toBeLessThan(.1);
-  expect((far + near) / 2).toBe(geometry.axis);
-  const offsets = geometry.boundary.map(x => x - geometry.axis);
-  expect(offsets[0]).toBe(-offsets[1]);
-  expect(offsets[2]).toBe(-offsets[3]);
-  expect(geometry.attack).toEqual(offsets.map(dx => geometry.axis + dx / 3));
-  expect(geometry.posts).toHaveLength(2);
-  for (const [x, y, topX] of geometry.posts) {
-    expect(topX).toBe(x);
-    expect(x).toBeCloseTo(far + (near - far) * (y - back) / (front - back));
+  expect(geometry.net).toBeLessThan(0);
+  expect(geometry.floor).toHaveLength(4);
+  for (const angle of [...geometry.floor, geometry.centre, geometry.posts, geometry.alignment]) {
+    expect(angle).toBeCloseTo(geometry.net, 4);
   }
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
