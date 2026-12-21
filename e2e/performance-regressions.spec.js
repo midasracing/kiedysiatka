@@ -47,16 +47,13 @@ test('a provisional unstyled picker layout cannot erase the selected league', as
 
 test('a fast failing logo keeps its initials and a new logo can load after refresh', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  let logo = '/audit-logo-failed.svg';
+  let id = '2';
   await page.route('**/data/*.json', route => route.fulfill({ json:
     route.request().url().includes('/tauron.json')
-      ? { teams: [{ name: 'Audit Team', logo }], matches: [] }
+      ? { teams: [{ name: 'Audit Team', id }], matches: [] }
       : { teams: [], matches: [], groups: [] }
   }));
-  await page.route('**/audit-logo-failed.svg', route => route.fulfill({ status: 404, body: '' }));
-  await page.route('**/audit-logo-ok.svg', route => route.fulfill({
-    contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><rect width="40" height="40" fill="red"/></svg>'
-  }));
+  await page.route('**/logos/men/2-*.png', route => route.fulfill({ status: 404, body: '' }));
   await page.goto('/#competitions');
   await page.getByRole('option', { name: 'TAURON Liga Mężczyzn', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'TAURON Liga Mężczyzn' })).toBeVisible();
@@ -65,15 +62,12 @@ test('a fast failing logo keeps its initials and a new logo can load after refre
   await row.scrollIntoViewIfNeeded();
   await expect(row.locator('.team-mark')).toHaveText('AT');
   await expect(row.locator('img')).toHaveCount(0);
-  logo = '/audit-logo-ok.svg';
+  id = '3';
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
-  await expect(row.locator('img')).toHaveAttribute('src', logo);
-  await expect.poll(() => row.locator('img').evaluate(image => image.naturalWidth)).toBe(40);
+  await expect(row.locator('img')).toHaveAttribute('src', /logos\/men\/3-.*\.png$/);
+  await expect.poll(() => row.locator('img').evaluate(image => image.naturalWidth)).toBe(336);
   await expect(row.locator('.team-mark')).toHaveCount(0);
-  await expect(row.locator('.vh-team-logo')).toHaveAttribute('data-crest-ink', 'outline');
-  await expect(row.locator('img')).toHaveCSS('filter', /ks-crest-outline/);
-  await expect(page.locator('filter#ks-crest-outline')).toHaveCount(1);
-  await expect(page.locator('filter#ks-crest-outline feFlood')).toHaveAttribute('flood-color', '#ffffff');
+  await expect(row.locator('img')).toHaveCSS('filter', 'none');
   await expect(page.getByRole('img', { name: 'Kiedy Siatka?' })).toHaveCount(0);
 });
 

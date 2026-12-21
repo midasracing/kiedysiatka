@@ -1,5 +1,19 @@
+import versions from '../clubLogos.json' with { type: 'json' };
 import { shareFeedValue } from '../feedUpdates.js';
 import { fetchText } from './fetchText.js';
+
+// Resolve once on feed ingestion. Importers own the upstream URLs, while
+// the application owns the versioned artwork, including grouped rosters.
+export function localizeLogos(feed, leagueId) {
+  const catalog = versions[leagueId];
+  const base = (import.meta.env?.BASE_URL ?? './') + 'logos/' + leagueId + '/';
+  for (const roster of leagueId === 'second' ? feed.groups : [feed]) {
+    for (const team of roster.teams) {
+      const version = catalog && Object.hasOwn(catalog, team.id) && catalog[team.id];
+      team.logo = version ? base + team.id + '-' + version + '.png' : '';
+    }
+  }
+}
 
 export function flattenFeed(data, id) {
   if (id !== 'second') return { ...data, matches: Array.isArray(data.matches) ? data.matches : [], teams: Array.isArray(data.teams) ? data.teams : [] };
@@ -63,6 +77,7 @@ export async function fetchLeague(league, signal, { version, force = false } = {
   }
   const json = JSON.parse(text);
   validateFeed(json, league.id);
+  localizeLogos(json, league.id);
   const data = shareFeedValue(cached?.data, flattenFeed(json, league.id));
   feedCache.set(key, { text, data, version: validVersion(version) ? await digest(text) : null });
   return data;

@@ -11,24 +11,6 @@
   unicode-range: U+0030-0039,U+003A,U+002D,U+2013-2014;
 }
 
-/* White outline for detailed emblems; flat white for simple wordmarks.
-   Alpha preserves the transparent background. No grey tint or glow. */
-.vh-crest-ink-defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.vh-team-logo > img {
-  filter: grayscale(1) contrast(4);
-}
-@supports (filter: url("#ks-crest-outline")) {
-  .vh-team-logo > img { filter: url("#ks-crest-outline"); }
-}
-.vh-team-logo[data-crest-ink="solid"] > img {
-  filter: brightness(0) invert(1);
-}
 .vh-team-logo .team-mark { color: #fff; }
 
 /* Actual match scores only: sets, live points and previous fixture results.

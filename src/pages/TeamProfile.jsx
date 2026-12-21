@@ -23,7 +23,7 @@ function FixtureSnapshot({ title, match, opponent, logos, upcoming = false }) {
     {opponent ? <div className="vh-team-snapshot__fixture-content">
       <div className="vh-team-snapshot__opponent">
         <TeamLogo name={opponent.opponent}
-          logo={opponent.opponentLogo || logos.get(normalizeName(opponent.opponent))} />
+          logo={logos.get(normalizeName(opponent.opponent))} />
         <strong>{opponent.opponent}</strong>
       </div>
       {upcoming ? <div className="vh-team-snapshot__kickoff">
