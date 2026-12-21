@@ -5,12 +5,17 @@
 .vh-match.im-card.vh-match-glass:hover {
   background:
     linear-gradient(180deg, rgba(255,255,255,.035), transparent 100%),
-    linear-gradient(90deg,
-      rgba(var(--card-home-rgb), .30) 0%,
-      rgba(var(--card-home-rgb), .17) 32%,
-      transparent 50%,
-      rgba(var(--card-away-rgb), .17) 68%,
-      rgba(var(--card-away-rgb), .30) 100%),
+    radial-gradient(ellipse var(--card-wave-width) 116% at var(--card-home-wave-x) var(--card-home-wave-y),
+      rgb(var(--card-home-tint)) 0%,
+      rgba(var(--card-home-tint), .78) 28%,
+      rgba(var(--card-home-tint), 0) 100%),
+    radial-gradient(ellipse var(--card-wave-width) 116% at var(--card-away-wave-x) var(--card-away-wave-y),
+      rgb(var(--card-away-tint)) 0%,
+      rgba(var(--card-away-tint), .78) 28%,
+      rgba(var(--card-away-tint), 0) 100%),
+    linear-gradient(var(--card-gradient-angle),
+      rgb(var(--card-home-tint)) var(--card-blend-start),
+      rgb(var(--card-away-tint)) var(--card-blend-end)),
     #171719;
   color: #fff;
   border: 1px solid rgba(255,255,255,.10);
