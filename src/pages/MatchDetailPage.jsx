@@ -3,6 +3,7 @@ import { ChevronLeft, ArrowUpRight } from 'lucide-react';
 import { feedDateKey, fromKey, isFinished, isLive } from '../data.js';
 import { broadcastLinks } from '../broadcasts.js';
 import TeamLogo from '../components/TeamLogo.jsx';
+import MatchStatus from '../components/MatchStatus.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
@@ -62,12 +63,6 @@ function Team({ club }) {
     <strong>{name}</strong>
   </div>;
 }
-function statusLabel(match, todayKey) {
-  if (isLive(match)) return 'Na żywo';
-  if (isFinished(match)) return 'Zakończony';
-  if (match.status === 'scheduled' && feedDateKey(match.date) < todayKey) return 'Brak wyniku';
-  return 'Zaplanowany';
-}
 const displayScore = value => value == null || value === '' ? '–' : String(value);
 function SetCount({ side, value }) {
   return <span className={`vh-match-detail__score-${side}`}>
@@ -108,7 +103,7 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
               <SetCount side="home" value={match.home_sets} />
               <SetCount side="away" value={match.away_sets} />
             </h1> : <h1 className="vh-match-detail__kickoff">{match.time || '–:–'}</h1>}
-            <span className={live ? 'vh-match-detail__live' : ''}>{statusLabel(match, todayKey)}</span>
+            <MatchStatus match={match} todayKey={todayKey} />
             {live && match.current_points != null && <strong aria-label="Aktualny set" aria-live="polite">{String(match.current_points)}</strong>}
           </div>
           <Team club={away} />

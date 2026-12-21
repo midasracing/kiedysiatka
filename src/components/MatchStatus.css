@@ -1,0 +1,33 @@
+/* Original hand-lettered silhouettes traced to vector curves. No raster
+   textures, filters, fonts, blinking, or layout-dependent processing. */
+.vh-match-status {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+  min-height: 23px;
+  color: #ff0000;
+  white-space: nowrap;
+}
+.vh-match-status__art {
+  display: block;
+  width: clamp(100px, 30vw, 128px);
+  height: auto;
+  max-height: 29px;
+  object-fit: contain;
+  object-position: right center;
+}
+.vh-match-status[data-status="live"] .vh-match-status__art {
+  width: clamp(78px, 23vw, 99px);
+}
+.vh-match-status__accessible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

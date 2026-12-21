@@ -6,14 +6,9 @@ import { broadcastLinks } from '../broadcasts.js';
 import { AnimatedSets } from './ScheduleMotion.jsx';
 import { ScoreValue } from './MatchMotion.jsx';
 import TeamLogo from './TeamLogo.jsx';
+import MatchStatus from './MatchStatus.jsx';
 import { EmptyState } from './UiPrimitives.jsx';
 
-function Status({ match, todayKey }) {
-  if (isLive(match)) return <span className="im-live">NA ŻYWO</span>;
-  if (isFinished(match)) return <span>Zakończony</span>;
-  if (match.status === 'scheduled' && feedDateKey(match.date) < todayKey) return <span>Brak wyniku</span>;
-  return <span>Zaplanowany</span>;
-}
 const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch }) {
   const [expanded, setExpanded] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
@@ -30,7 +25,7 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   const verifiedPlsUrl = /^(https:\/\/www\.tauron(?:1)?liga\.pl\/games\/action\/show\/id\/\d+\/)/.test(match.source_url || '') ? match.source_url : null;
   return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')}>
     {onOpenMatch && <button className="vh-match-open" type="button" aria-label={'Otwórz mecz: ' + match.home + ' – ' + match.away} onClick={() => onOpenMatch(match)} />}
-    <div className="im-meta"><span>{match.group ? match.group + ' · ' : ''}{match.leagueName || match.competition || 'Siatkówka'}</span><Status match={match} todayKey={todayKey} /></div>
+    <div className="im-meta"><span>{match.group ? match.group + ' · ' : ''}{match.leagueName || match.competition || 'Siatkówka'}</span><MatchStatus match={match} todayKey={todayKey} /></div>
     <div className={'im-body ' + (score ? 'has-score' : '')}>
       <div className="im-row">
         <TeamLogo name={match.home} logo={logos.get(normalizeName(match.home))} className="im-logo" />
