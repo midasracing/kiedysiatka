@@ -30,8 +30,10 @@ from bs4 import BeautifulSoup
 
 if __package__:
     from .feed_io import atomic_json
+    from .pls_crest_urls import preserve_match_crests
 else:  # python scripts/<importer>.py
     from feed_io import atomic_json
+    from pls_crest_urls import preserve_match_crests
 
 HEADERS = {
     "User-Agent": "VolleyHub/1.0 (+https://github.com/midasracing/Volley-hub)",
@@ -1303,6 +1305,7 @@ def run_league(key, cfg, full_details=False, full_rosters=False):
     print(f"INFO [{key}]: standings verified: {len(standings)} clubs, "
           f"ranks 1–{len(standings)}, totals agree with completed matches", flush=True)
 
+    preserve_match_crests(matches, previous)
     payload = {
         "league": key,
         "teams": refresh_team_rosters(build_official_fixture_teams(matches, previous), base, previous, full_rosters),
