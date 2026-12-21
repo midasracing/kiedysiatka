@@ -61,6 +61,7 @@ test('a fast failing logo keeps its initials and a new logo can load after refre
   const row = page.locator('.vh-club-wall__row').filter({ hasText: 'Audit Team' });
   await row.scrollIntoViewIfNeeded();
   await expect(row.locator('.team-mark')).toHaveText('AT');
+  await expect(row.locator('.team-mark')).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
   await expect(row.locator('img')).toHaveCount(0);
   id = '3';
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));

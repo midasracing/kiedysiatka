@@ -53,7 +53,7 @@ button.vh-league-tile:hover,.vh-league-select:hover{background:#272f3e;border-co
 .vh-match .im-body:not(.has-score) .im-sep{margin-right:84px}
 .vh-team-logo{display:inline-flex;flex:0 0 40px;width:40px;height:40px;align-items:center;justify-content:center}
 .vh-team-logo img{width:100%;height:100%;object-fit:contain}
-.vh-team-logo .team-mark{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#e8eefc;color:#4566af;font-size:13px;font-weight:800;border:0}
+.vh-team-logo .team-mark{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;color:#4566af;font-size:13px;font-weight:800;border:0}
 .vh-match-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid #edf0f5;color:#65758c;font-size:13px;font-weight:600}
 .vh-match-footer>span{display:inline-flex;align-items:center;gap:5px}
 .vh-details-button{display:flex;align-items:center;gap:5px;color:#4866a4;background:transparent;border:0;padding:4px 0;font-size:13px;font-weight:750}

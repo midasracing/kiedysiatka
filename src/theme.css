@@ -69,7 +69,7 @@ button.vh-league-tile:hover, .vh-league-select:hover { background: var(--surface
 .vh-match .im-live::before { background: #fc0001; }
 .vh-match .im-sep, .vh-match-footer { border-color: #68303a; }
 .vh-match .im-sep { background: #68303a; }
-.vh-team-logo .team-mark { background: #5c1522; color: #fff3ed; }
+.vh-team-logo .team-mark { background: transparent; color: #fff3ed; }
 .vh-details-button { color: #ff8b98; }
 .vh-sets > span { background: #4a101c; color: #fff3ed; }
 .vh-sets small { color: #d9b4b9; }
