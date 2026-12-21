@@ -3,7 +3,7 @@
   "teams": [
     {
       "name": "AVIA Sędziszów Małopolski",
-      "logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "id": "95",
       "players": [
         {
@@ -264,7 +264,7 @@
     },
     {
       "name": "BBTS Bielsko-Biała",
-      "logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "id": "12",
       "players": [
         {
@@ -525,7 +525,7 @@
     },
     {
       "name": "BKS Bydgoszcz",
-      "logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "id": "16",
       "players": [
         {
@@ -804,7 +804,7 @@
     },
     {
       "name": "CUK Anioły Toruń",
-      "logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "id": "86",
       "players": [
         {
@@ -1083,7 +1083,7 @@
     },
     {
       "name": "FORT Poznań",
-      "logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "id": "57",
       "players": [
         {
@@ -1416,7 +1416,7 @@
     },
     {
       "name": "ICT PIERROT Czarni Radom",
-      "logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "id": "85",
       "players": [
         {
@@ -1677,7 +1677,7 @@
     },
     {
       "name": "KKS MICKIEWICZ Kluczbork",
-      "logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "id": "37",
       "players": [
         {
@@ -1938,7 +1938,7 @@
     },
     {
       "name": "KPS Płock",
-      "logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "id": "94",
       "players": [
         {
@@ -2199,7 +2199,7 @@
     },
     {
       "name": "KPS Siedlce",
-      "logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "id": "39",
       "players": [
         {
@@ -2460,7 +2460,7 @@
     },
     {
       "name": "KS Sparta Grodzisk Mazowiecki",
-      "logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "id": "89",
       "players": [
         {
@@ -2757,7 +2757,7 @@
     },
     {
       "name": "Lechia Tomaszów Mazowiecki",
-      "logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "id": "41",
       "players": [
         {
@@ -3018,7 +3018,7 @@
     },
     {
       "name": "MCKiS Jaworzno",
-      "logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "id": "51",
       "players": [
         {
@@ -3279,7 +3279,7 @@
     },
     {
       "name": "Nowak-Mosty MKS Będzin",
-      "logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "id": "53",
       "players": [
         {
@@ -3594,7 +3594,7 @@
     },
     {
       "name": "PZL LEONARDO Avia Świdnik",
-      "logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "id": "5",
       "players": [
         {
@@ -3891,7 +3891,7 @@
     },
     {
       "name": "SMS PZPS Spała",
-      "logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "id": "66",
       "players": [
         {
@@ -4224,7 +4224,7 @@
     },
     {
       "name": "Stal Nysa",
-      "logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "id": "90",
       "players": [
         {
@@ -4544,8 +4544,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105124/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -4605,8 +4605,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105127/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -4659,8 +4659,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105128/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -4710,8 +4710,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105126/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -4761,8 +4761,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105122/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -4822,8 +4822,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105129/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -4856,8 +4856,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105125/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -4890,8 +4890,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105123/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -4946,8 +4946,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105134/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -5005,8 +5005,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105133/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -5056,8 +5056,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105135/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -5112,8 +5112,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105132/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -5168,8 +5168,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105131/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -5219,8 +5219,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105137/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -5275,8 +5275,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105130/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -5326,8 +5326,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105136/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -5385,8 +5385,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105141/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -5436,8 +5436,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105144/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -5500,8 +5500,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105138/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -5556,8 +5556,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105145/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -5617,8 +5617,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105139/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -5673,8 +5673,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105142/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -5729,8 +5729,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105140/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -5763,8 +5763,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105143/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -5824,8 +5824,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105146/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -5878,8 +5878,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105149/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -5942,8 +5942,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105147/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -5993,8 +5993,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105153/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -6044,8 +6044,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105148/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -6105,8 +6105,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105150/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -6156,8 +6156,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105151/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -6190,8 +6190,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105152/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -6251,8 +6251,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105160/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "broadcast": [
         "TV Polsat Sport 2"
       ],
@@ -6315,8 +6315,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105161/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -6366,8 +6366,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105155/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -6422,8 +6422,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105154/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -6473,8 +6473,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105157/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -6524,8 +6524,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105159/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -6585,8 +6585,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105156/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -6636,8 +6636,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105158/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -6692,8 +6692,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105167/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "broadcast": [
         "TV Polsat Sport 2"
       ],
@@ -6751,8 +6751,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105165/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -6802,8 +6802,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105166/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -6863,8 +6863,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105163/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -6919,8 +6919,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105169/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -6970,8 +6970,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105168/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -7031,8 +7031,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105162/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -7082,8 +7082,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105164/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -7141,8 +7141,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105177/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -7195,8 +7195,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105173/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -7246,8 +7246,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105171/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -7307,8 +7307,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105174/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -7358,8 +7358,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105170/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -7409,8 +7409,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105176/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -7460,8 +7460,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105172/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -7511,8 +7511,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105175/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -7567,8 +7567,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105180/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -7618,8 +7618,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105181/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -7672,8 +7672,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105185/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -7728,8 +7728,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105182/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -7789,8 +7789,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105183/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -7850,8 +7850,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105179/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -7914,8 +7914,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105184/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -7970,8 +7970,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105178/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -8021,8 +8021,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105186/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -8082,8 +8082,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105193/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -8143,8 +8143,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105187/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -8204,8 +8204,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105191/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -8255,8 +8255,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105188/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -8306,8 +8306,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105189/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -8362,8 +8362,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105190/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -8418,8 +8418,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105192/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -8474,8 +8474,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105195/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -8528,8 +8528,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105200/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -8587,8 +8587,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105196/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -8648,8 +8648,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105199/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -8709,8 +8709,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105201/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -8770,8 +8770,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105197/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -8831,8 +8831,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105198/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -8887,8 +8887,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105194/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -8948,8 +8948,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105203/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -9004,8 +9004,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105208/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -9065,8 +9065,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105206/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -9126,8 +9126,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105207/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -9182,8 +9182,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105202/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -9238,8 +9238,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105204/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -9299,8 +9299,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105205/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -9355,8 +9355,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105209/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "broadcast": [
         "TV Polsat Sport 1"
       ],
@@ -9409,8 +9409,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105213/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "broadcast": [
         "Polsat Sport Fight"
       ],
@@ -9468,8 +9468,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105211/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -9527,8 +9527,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105214/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -9578,8 +9578,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105215/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -9634,8 +9634,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105217/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -9685,8 +9685,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105212/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -9749,8 +9749,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105216/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -9800,8 +9800,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105210/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -9851,8 +9851,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105223/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -9902,8 +9902,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105225/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -9963,8 +9963,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105224/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -10024,8 +10024,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105218/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -10080,8 +10080,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105222/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -10141,8 +10141,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105221/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -10192,8 +10192,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105219/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -10243,8 +10243,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105220/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -10299,8 +10299,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105230/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -10350,8 +10350,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105231/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -10406,8 +10406,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105226/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -10462,8 +10462,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105229/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -10526,8 +10526,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105228/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -10577,8 +10577,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105233/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -10638,8 +10638,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105232/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "broadcast": [
         "TV Polsat Sport 3"
       ],
@@ -10692,8 +10692,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105227/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -10743,8 +10743,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105240/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -10804,8 +10804,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105241/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -10855,8 +10855,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105234/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -10906,8 +10906,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105236/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -10967,8 +10967,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105239/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -11021,8 +11021,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105238/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -11072,8 +11072,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105235/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -11128,8 +11128,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105237/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -11162,8 +11162,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105244/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -11196,8 +11196,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105247/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -11230,8 +11230,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105249/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -11264,8 +11264,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105242/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -11298,8 +11298,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105245/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -11332,8 +11332,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105243/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -11369,8 +11369,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105246/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -11403,8 +11403,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105248/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "broadcast": [
         "TV Polsat Sport 1"
       ],
@@ -11440,8 +11440,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105250/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -11474,8 +11474,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105253/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -11508,8 +11508,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105254/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "broadcast": [
         "Polsat Box"
       ],
@@ -11545,8 +11545,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105251/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -11579,8 +11579,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105252/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -11613,8 +11613,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105256/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -11647,8 +11647,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105257/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -11681,8 +11681,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105255/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -11715,8 +11715,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105258/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -11749,8 +11749,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105259/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -11783,8 +11783,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105261/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -11817,8 +11817,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105263/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -11851,8 +11851,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105264/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -11885,8 +11885,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105265/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -11919,8 +11919,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105262/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -11953,8 +11953,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105260/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -11987,8 +11987,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105271/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -12021,8 +12021,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105268/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -12055,8 +12055,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105269/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -12089,8 +12089,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105272/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -12123,8 +12123,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105273/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -12157,8 +12157,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105266/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -12191,8 +12191,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105267/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -12225,8 +12225,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105270/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -12259,8 +12259,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105274/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -12293,8 +12293,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105279/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -12327,8 +12327,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105275/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -12361,8 +12361,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105276/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -12395,8 +12395,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105277/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -12429,8 +12429,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105280/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -12463,8 +12463,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105281/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -12497,8 +12497,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105278/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -12531,8 +12531,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105285/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -12565,8 +12565,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105286/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -12599,8 +12599,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105289/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -12633,8 +12633,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105282/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -12667,8 +12667,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105284/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -12701,8 +12701,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105287/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -12735,8 +12735,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105283/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -12769,8 +12769,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105288/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -12803,8 +12803,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105290/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -12837,8 +12837,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105291/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -12871,8 +12871,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105292/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -12905,8 +12905,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105297/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -12939,8 +12939,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105294/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -12973,8 +12973,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105295/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -13007,8 +13007,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105296/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -13041,8 +13041,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105293/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -13075,8 +13075,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105298/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -13109,8 +13109,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105300/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -13143,8 +13143,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105299/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -13177,8 +13177,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105304/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -13211,8 +13211,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105302/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -13245,8 +13245,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105303/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -13279,8 +13279,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105301/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -13313,8 +13313,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105305/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -13347,8 +13347,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105312/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -13381,8 +13381,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105307/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -13415,8 +13415,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105311/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -13449,8 +13449,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105306/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -13483,8 +13483,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105308/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -13517,8 +13517,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105309/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -13551,8 +13551,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105313/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -13585,8 +13585,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105310/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -13619,8 +13619,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105316/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -13653,8 +13653,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105320/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -13687,8 +13687,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105321/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -13721,8 +13721,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105314/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -13755,8 +13755,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105317/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -13789,8 +13789,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105315/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -13823,8 +13823,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105319/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -13857,8 +13857,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105318/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -13891,8 +13891,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105325/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -13925,8 +13925,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105329/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -13959,8 +13959,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105322/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -13993,8 +13993,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105323/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -14027,8 +14027,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105326/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -14061,8 +14061,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105327/nocookies/1.html",
       "home_team_id": "86",
       "away_team_id": "57",
-      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
       "venue": {
         "name": "Hala Sportowa SP nr 28",
         "address": "Przy Skarpie 13",
@@ -14095,8 +14095,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105324/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -14129,8 +14129,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105328/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -14163,8 +14163,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105331/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "12",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -14197,8 +14197,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105332/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -14231,8 +14231,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105337/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -14265,8 +14265,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105330/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -14299,8 +14299,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105334/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -14333,8 +14333,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105335/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -14367,8 +14367,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105336/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -14401,8 +14401,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105333/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -14435,8 +14435,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105341/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -14469,8 +14469,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105344/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -14503,8 +14503,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105338/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -14537,8 +14537,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105340/nocookies/1.html",
       "home_team_id": "53",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Będzin Arena",
         "address": "ul. Sportowa 20",
@@ -14571,8 +14571,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105343/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
@@ -14605,8 +14605,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105345/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -14639,8 +14639,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105339/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -14673,8 +14673,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105342/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -14707,8 +14707,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105348/nocookies/1.html",
       "home_team_id": "89",
       "away_team_id": "94",
-      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
       "venue": {
         "name": "HWS CAiIS",
         "address": "Sportwa 29",
@@ -14741,8 +14741,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105346/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "51",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -14775,8 +14775,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105347/nocookies/1.html",
       "home_team_id": "66",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "COS Spała",
         "address": "ul. Mościckiego 6",
@@ -14809,8 +14809,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105351/nocookies/1.html",
       "home_team_id": "41",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "ZSP nr 3 im. Jana Pawła II",
         "address": "ul. Legionów 47",
@@ -14843,8 +14843,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105352/nocookies/1.html",
       "home_team_id": "85",
       "away_team_id": "5",
-      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
       "venue": {
         "name": "ENEA RCS",
         "address": "Struga 63",
@@ -14877,8 +14877,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105353/nocookies/1.html",
       "home_team_id": "95",
       "away_team_id": "39",
-      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
       "venue": {
         "name": "Hala sportowa przy SP2",
         "address": "Ul. Ks. Stanisława Maciąga 3",
@@ -14911,8 +14911,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105349/nocookies/1.html",
       "home_team_id": "16",
       "away_team_id": "37",
-      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
       "venue": {
         "name": "HSW Immobile Łuczniczka",
         "address": "ul. Toruńska 59",
@@ -14945,8 +14945,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105350/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "90",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -14979,8 +14979,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105358/nocookies/1.html",
       "home_team_id": "90",
       "away_team_id": "16",
-      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalecrop=100x100/9f4392/stal_nysa.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalecrop=100x100/c0bbf6/bks_bydgoszcz.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
       "venue": {
         "name": "Hala Nysa",
         "address": "ul. Sudecka 23",
@@ -15013,8 +15013,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105354/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "95",
-      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalecrop=100x100/8a77f6/mckis_jaworzno.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalecrop=100x100/d65cdc/avia_solar.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
       "venue": {
         "name": "Hala Widowiskowo – Sportowa Miejskiego Centrum Kultury i Sportu",
         "address": "Grunwaldzka 80",
@@ -15047,8 +15047,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105359/nocookies/1.html",
       "home_team_id": "37",
       "away_team_id": "89",
-      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalecrop=100x100/051456/kks_mickiewicz.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalecrop=100x100/a85d50/ks_sparta.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
       "venue": {
         "name": "Hala OSiR",
         "address": "ul. Mickiewicza 10",
@@ -15081,8 +15081,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105361/nocookies/1.html",
       "home_team_id": "12",
       "away_team_id": "86",
-      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalecrop=100x100/6c1b3f/bbts_bielsko_biala-1.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalecrop=100x100/ea1fad/cuk_anioly.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
       "venue": {
         "name": "HWS im. Z.Pietrzykowskiego",
         "address": "Karbowa 26",
@@ -15115,8 +15115,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105355/nocookies/1.html",
       "home_team_id": "39",
       "away_team_id": "85",
-      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalecrop=100x100/f14be8/kps_siedlce.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalecrop=100x100/695d8d/ict_czarni_radom.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
       "venue": {
         "name": "Hala sportowa Agencji Rozwoju Miasta Siedlce",
         "address": "ul. Prusa 6",
@@ -15149,8 +15149,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105356/nocookies/1.html",
       "home_team_id": "5",
       "away_team_id": "41",
-      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalecrop=100x100/f52058/pzl_avia_swidnik.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalecrop=100x100/f9b94c/lechia_tomaszow_mazowiecki.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
       "venue": {
         "name": "Hala Sportowa SP nr 7",
         "address": "Armii Krajowej 3",
@@ -15183,8 +15183,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105357/nocookies/1.html",
       "home_team_id": "57",
       "away_team_id": "53",
-      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalecrop=100x100/42a8a2/logo_fort_poznan.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalecrop=100x100/518acc/mks_bedzin.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
       "venue": {
         "name": "Hala UAM w Poznaniu",
         "address": "ul. Zagajnikowa 9, 61-602 Poznań",
@@ -15217,8 +15217,8 @@
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105360/nocookies/1.html",
       "home_team_id": "94",
       "away_team_id": "66",
-      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalecrop=100x100/6d9260/kps_plock.png",
-      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalecrop=100x100/fae416/sms_spala.png",
+      "home_logo": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "away_logo": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
       "venue": {
         "name": "CSR w Płocku",
         "address": "Aleja Jana Kilińskiego 12",
