@@ -6,43 +6,49 @@ import TeamLogo from '../components/TeamLogo.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
-// Low-angle broadcast court: one consistent projected plane, with an
-// 18 x 9 playing rectangle, 3 m attack lines and a net anchored to its
-// centre line. Static SVG artwork, independent of the score and entrance.
+// A slight lateral offset exposes the net in the low projection.
 const Court = memo(function Court() {
-  // Both edges of the net are projected between the same two posts.
-  const mesh = Array.from({ length: 11 }, (_, i) => {
-    const t = (i + 1) / 12;
-    const x = 218 - 28 * t;
-    const y = 39 + 76 * t;
-    return <path key={i} d={`M${x} ${y}v${17 + 5 * t}`} />;
-  });
-  return <svg className="vh-court-drawing" viewBox="0 16 400 174" aria-hidden="true" focusable="false">
-    {/* A shallow, rounded platform with a visible front and side edge. */}
-    <path d="M58 78H374Q379 78 381 84L393 173Q395 183 385 185H15Q5 185 5 176L52 85Q54 78 58 78Z" fill="#432322" />
-    <path d="M58 75H374Q378 75 380 81L391 169Q393 176 384 177H15Q5 177 9 169L52 82Q54 75 58 75Z" fill="#75514a" />
-    <path d="M60 79H373L386 170H14Z" fill="#68423c" />
-    {/* Muted sports-floor colour; the perimeter remains a separate free zone. */}
-    <path d="M72 88H360L363 166H21Z" fill="#ae5741" />
-    <path d="M72 88H216L192 166H21Z" fill="#b76049" />
-    <g fill="none" stroke="#f8eee0" strokeWidth="1.45" strokeLinejoin="round">
-      <path data-court-line="boundary" d="M72 88H360L363 166H21Z" />
-      <path data-court-line="attack" d="M168 88L135 166M264 88L249 166" />
-      <path data-court-line="centre" d="M216 88L192 166" />
+  return <svg className="vh-court-drawing" viewBox="0 0 400 124" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="court-apron" x2="0" y2="1">
+        <stop stopColor="#4da8aa" />
+        <stop offset="1" stopColor="#267477" />
+      </linearGradient>
+      <linearGradient id="court-wood" x2="0" y2="1">
+        <stop stopColor="#efa46e" />
+        <stop offset="1" stopColor="#cb623c" />
+      </linearGradient>
+      <linearGradient id="court-edge">
+        <stop stopColor="#103432" />
+        <stop offset=".5" stopColor="#215250" />
+        <stop offset="1" stopColor="#103432" />
+      </linearGradient>
+    </defs>
+    {/* The three-metre lines divide both sidelines into thirds. */}
+    <path fill="url(#court-edge)" d="M4 111H396V114Q396 119 389 119H11Q4 119 4 114Z" />
+    <path fill="url(#court-apron)" d="M39 46H373Q379 46 380 51L395 108Q398 115 389 115H11Q2 115 5 108L32 51Q35 46 39 46Z" />
+    <path fill="url(#court-wood)" d="M52 51H366L373 107H15Z" />
+    <path fill="#fff3cd" opacity=".12" d="M157 51H261L254 107H134Z" />
+    <g fill="none" stroke="#fff9ec" strokeWidth="1.5" strokeLinejoin="round">
+      <path data-court-line="boundary" d="M52 51H366L373 107H15Z" />
+      <path data-court-line="attack" d="M157 51L134 107M261 51L254 107" />
+      <path data-court-line="centre" d="M209 51L194 107" />
     </g>
-    {/* Rear and front posts extend beyond the sidelines, never float above them. */}
-    <path d="M218 83V37" stroke="#d4cbc0" strokeWidth="2.8" strokeLinecap="round" />
-    <path d="M218 39L190 115L190 137L218 56Z" fill="#211614" fillOpacity=".42" />
-    <g fill="none" stroke="#f3e8d9" strokeWidth=".6" opacity=".67">
-      {mesh}
-      <path d="M218 44.7L190 122.3M218 50.3L190 129.7" />
+    {/* Project the two club positions onto their respective halves. */}
+    {[76, 324].map(x => <g key={x} transform={`translate(${x} 77)`}>
+      <ellipse rx="11" ry="4" fill="#662d21" opacity=".3" />
+      <ellipse rx="6" ry="2.4" fill="#fff" />
+      <path d="M0 0V-63" stroke="#fff" strokeWidth="1.25" opacity=".8" />
+    </g>)}
+    <path d="M210 47H219L206 110H193Z" fill="#482318" opacity=".1" />
+    <path d="M210 47V14" stroke="#d4e5e6" strokeWidth="2" />
+    <path d="M210 14L193 70V86L210 28Z" fill="#192126" opacity=".54" />
+    <g stroke="#fff" strokeWidth=".65" opacity=".66">
+      <path d="M210 21L193 78M207 24V38M204 34V48M201 44V59M198 54V69M195 63V79" />
+      <path d="M210 28L193 86" />
     </g>
-    <g fill="none" strokeLinecap="round">
-      <path d="M218 39L190 115" stroke="#fff5e7" strokeWidth="2.7" />
-      <path d="M218 56L190 137" stroke="#e1d5c6" strokeWidth="1" />
-      <path d="M190 172V112" stroke="#e9dfd4" strokeWidth="3.1" />
-    </g>
-    <path d="M190 172L198 172" stroke="#412522" strokeWidth="1.2" strokeLinecap="round" />
+    <path d="M210 14L193 70" stroke="#fffcf4" strokeWidth="1.8" strokeLinecap="round" />
+    <path d="M193 70V110" stroke="#ecf1ee" strokeWidth="2.4" strokeLinecap="round" />
   </svg>;
 });
 function Team({ club }) {
@@ -87,18 +93,15 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
           <span>{date ? date.toLocaleDateString('pl-PL', { weekday: 'long', day: 'numeric', month: 'long' }) : match.date}</span>
           <span className={live ? 'vh-match-detail__live' : ''}>{statusLabel(match, todayKey)}</span>
         </div>
-        {!scored && <h1 className="vh-match-detail__kickoff">{match.time || '–:–'}</h1>}
         <div className="vh-match-detail__teams">
-          <Team club={home}/>
-          <Team club={away}/>
-        </div>
-        <div className="vh-match-detail__court">
-          <Court />
-          {scored && <div className="vh-match-detail__floor-score" aria-label={`Wynik w setach: ${displayScore(match.home_sets)} do ${displayScore(match.away_sets)}`} aria-live="polite">
+          <Team club={home} />
+          {scored ? <h1 className="vh-match-detail__score" aria-label={`Wynik w setach: ${displayScore(match.home_sets)} do ${displayScore(match.away_sets)}`} aria-live="polite">
             <span className="vh-match-detail__score-home">{displayScore(match.home_sets)}</span>
             <span className="vh-match-detail__score-away">{displayScore(match.away_sets)}</span>
-          </div>}
+          </h1> : <h1 className="vh-match-detail__kickoff">{match.time || '–:–'}</h1>}
+          <Team club={away} />
         </div>
+        <div className="vh-match-detail__court"><Court /></div>
         {live && match.current_points != null && <div className="vh-match-detail__points"><span>Aktualny set</span><strong aria-live="polite">{String(match.current_points)}</strong></div>}
       </section>
       {sets.length > 0 && <section className="vh-match-detail__section" aria-label="Wyniki setów">

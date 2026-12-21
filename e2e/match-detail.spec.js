@@ -13,11 +13,11 @@ test('home card opens a court page, supports back and a direct match URL', async
   const detail = page.getByRole('main', { name: 'Strona meczu' });
   await expect(detail).toBeVisible();
   await expect(detail.locator('.vh-court-drawing')).toBeVisible();
-  await expect(detail.locator('.vh-court-drawing')).toHaveAttribute('viewBox', '0 16 400 174');
+  await expect(detail.locator('[data-court-line="boundary"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
-  await expect(detail.locator('.vh-match-detail__floor-score')).toHaveCount(0);
+  await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
   await detail.getByRole('button', { name: 'Wróć do meczów' }).click();
   await expect(page.getByRole('button', { name: 'Otwórz mecz: Resovia – Trefl' })).toBeVisible();
@@ -52,4 +52,38 @@ test('court entrance is short, directional, and disabled for reduced motion', as
   await expect(detail.locator('.vh-match-detail__team').first()).toHaveCSS('opacity', '1');
   await detail.getByRole('button', { name: 'Wróć do meczów' }).click();
   await expect(page.getByRole('button', { name: 'Otwórz mecz: ZAKSA – Skra' })).toBeVisible();
+});
+
+test('portrait scoreboard and clubs stay aligned over a full-width court', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const match = {
+    id: 'hero', date: '21.12.2026', status: 'live', current_points: '18:16',
+    home: 'ZAKSA Kędzierzyn-Koźle', away: 'PGE GiEK SKRA Bełchatów', home_sets: 2, away_sets: 1
+  };
+  await page.route('**/data/*.json', route => route.fulfill({ json: route.request().url().includes('/tauron.json')
+    ? { teams: [{ id: '21', name: match.home }, { id: '61', name: match.away }], matches: [match] }
+    : { teams: [], matches: [], groups: [] } }));
+  await page.goto('/#match/' + encodeURIComponent(JSON.stringify(['men', '', match.id])));
+  const hero = page.locator('.vh-match-detail__hero');
+  await expect(hero.getByRole('heading', { name: 'Wynik w setach: 2 do 1' })).toBeVisible();
+  await expect(hero.getByText('18:16')).toBeVisible();
+  await expect(hero.locator('.vh-team-logo img')).toHaveCount(2);
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [320, 375, 390, 393, 430]) {
+    await page.setViewportSize({ width, height: 844 });
+    const [home, score, away, court] = await hero.evaluate(section =>
+      [...section.querySelectorAll('.vh-team-logo, h1, .vh-court-drawing')].map(node => {
+        const { left, right, top, bottom, width, height } = node.getBoundingClientRect();
+        return { left, right, top, bottom, width, height, center: (left + right) / 2 };
+      }));
+    expect(court.width).toBeGreaterThanOrEqual(width * .96);
+    expect(court.height).toBeLessThan(court.width * .35);
+    expect(Math.abs(score.center - width / 2)).toBeLessThan(2);
+    expect(home.right).toBeLessThan(score.left);
+    expect(away.left).toBeGreaterThan(score.right);
+    expect(score.bottom).toBeLessThan(court.top);
+    expect(Math.abs(home.center - width * .19)).toBeLessThan(2);
+    expect(Math.abs(away.center - width * .81)).toBeLessThan(2);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+  }
 });

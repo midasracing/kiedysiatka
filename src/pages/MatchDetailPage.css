@@ -40,44 +40,93 @@
   font-weight: 750;
 }
 .vh-match-detail__league { font-size: 13px; font-weight: 700; text-align: right; }
-.vh-match-detail__hero { padding: 22px 0 14px; }
+.vh-match-detail__hero {
+  --crest: clamp(56px, 17vw, 94px);
+  margin-inline: -20px;
+  padding: 21px 0 18px;
+}
+@media (max-width: 390px) {
+  .vh-match-detail__hero { margin-inline: -14px; }
+}
 .vh-match-detail__meta {
-  display: flex; justify-content: space-between; gap: 8px;
-  font-size: 12px; font-weight: 700; color: #b8b5b5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #cbc6c4;
 }
+.vh-match-detail__meta::before {
+  content: '';
+  order: 1;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #928a88;
+}
+.vh-match-detail__meta span:last-child { order: 2; }
 .vh-match-detail__live { color: #ff5964; text-transform: uppercase; }
-.vh-match-detail__kickoff {
-  margin: 20px 0 4px; font-size: clamp(44px, 13vw, 72px); text-align: center;
-  line-height: .96; letter-spacing: -.05em; font-weight: 800;
-  font-variant-numeric: tabular-nums;
-}
 .vh-match-detail__teams {
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px; align-items: start; margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: 34% 32% 34%;
+  padding-inline: 3%;
+  align-items: start;
+  margin-top: 21px;
 }
-.vh-match-detail__team { display: grid; justify-items: center; gap: 9px; text-align: center; min-width: 0; }
+.vh-match-detail__team {
+  align-self: stretch;
+  grid-template-rows: var(--crest) 1fr;
+  align-items: center;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 0 2px;
+  min-width: 0;
+  text-align: center;
+}
 .vh-match-detail__team .vh-team-logo,
 .vh-match-detail__team .vh-team-logo .team-mark {
-  width: clamp(55px, 18vw, 90px); height: clamp(55px, 18vw, 90px);
+  width: var(--crest);
+  height: var(--crest);
 }
+.vh-match-detail__team .team-mark { font-size: calc(var(--crest) * .42); }
 .vh-match-detail__team strong {
-  font: 900 clamp(18px, 5.3vw, 30px)/1.04 Impact, 'Arial Narrow', 'Arial Black', sans-serif;
-  text-transform: uppercase; overflow-wrap: anywhere;
+  font: 800 clamp(13px, 3.65vw, 22px)/1.12 var(--font-ui);
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
-.vh-match-detail__court {
-  position: relative; aspect-ratio: 400/174; margin: 12px -7px 0;
+.vh-match-detail__kickoff,
+.vh-match-detail__score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  min-height: var(--crest);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
-.vh-court-drawing { display: block; width: 100%; height: 100%; }
-.vh-match-detail__floor-score {
-  position: absolute; inset: 0; pointer-events: none;
-  font: 900 clamp(38px, 12vw, 72px)/1 'KS Score', Impact, 'Arial Black', sans-serif;
-  font-variant-numeric: tabular-nums; color: #f5f2ed;
+.vh-match-detail__kickoff {
+  font-size: clamp(30px, 9.3vw, 56px);
+  letter-spacing: -.045em;
+  font-weight: 750;
 }
-.vh-match-detail__floor-score > span {
-  position: absolute; top: 64%; transform: translate(-50%, -50%);
+.vh-match-detail__score {
+  font: 900 clamp(42px, 13.5vw, 82px)/1 'KS Score', Impact, sans-serif;
+  gap: .25em;
 }
-.vh-match-detail__score-home { left: 31%; }
-.vh-match-detail__score-away { left: 71%; }
+.vh-match-detail__score::before {
+  content: '';
+  order: 1;
+  width: .18em;
+  height: .065em;
+  background: #a39c99;
+}
+.vh-match-detail__score-away { order: 2; }
+.vh-match-detail__court { margin-top: -4px; }
+.vh-court-drawing { display: block; width: 100%; height: auto; }
 .vh-match-detail__points {
   display: flex; align-items: center; justify-content: center; gap: 12px;
   margin: 5px 0 0; color: #c9c3be; font-size: 13px;
@@ -116,7 +165,7 @@
     animation: vh-court-away-arrive 420ms cubic-bezier(.16,1,.3,1) 65ms both;
   }
   .vh-match-detail__kickoff,
-  .vh-match-detail__floor-score,
+  .vh-match-detail__score,
   .vh-match-detail__points {
     animation: vh-court-score-arrive 260ms cubic-bezier(.2,.8,.2,1) 220ms both;
   }
