@@ -67,6 +67,8 @@ test('portrait scoreboard and clubs stay aligned over a full-width court', async
   const hero = page.locator('.vh-match-detail__hero');
   await expect(hero.getByRole('heading', { name: 'Wynik w setach: 2 do 1' })).toBeVisible();
   await expect(hero.getByText('18:16')).toBeVisible();
+  await expect(hero.locator('.vh-match-detail__score-home [data-won="true"]')).toHaveCount(2);
+  await expect(hero.locator('.vh-match-detail__score-away [data-won="true"]')).toHaveCount(1);
   await expect(hero.locator('.vh-team-logo img')).toHaveCount(2);
   await page.evaluate(() => document.fonts.ready);
   for (const width of [320, 375, 390, 393, 430]) {
@@ -82,6 +84,12 @@ test('portrait scoreboard and clubs stay aligned over a full-width court', async
     expect(home.right).toBeLessThan(score.left);
     expect(away.left).toBeGreaterThan(score.right);
     expect(score.bottom).toBeLessThan(court.top);
+    const [left, points, right] = await hero.locator('.vh-match-detail__score > span, .vh-match-detail__board strong').evaluateAll(nodes => {
+      const [home, away, current] = nodes.map(node => node.getBoundingClientRect());
+      return [home.right, { left: current.left, right: current.right }, away.left];
+    });
+    expect(left).toBeLessThan(points.left);
+    expect(points.right).toBeLessThan(right);
     expect(Math.abs(home.center - width * .19)).toBeLessThan(2);
     expect(Math.abs(away.center - width * .81)).toBeLessThan(2);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
