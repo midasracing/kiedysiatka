@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-20T20:00:21.982554+00:00",
+  "updated_at": "2026-12-21T07:29:10.922479+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -80,14 +80,14 @@
     },
     {
       "team": "Cucine Lube Civitanova",
-      "played": 10,
-      "wins": 9,
+      "played": 11,
+      "wins": 10,
       "losses": 1,
-      "points": 26,
-      "sets_for": 27,
-      "sets_against": 7,
-      "points_for": 836,
-      "points_against": 702,
+      "points": 28,
+      "sets_for": 30,
+      "sets_against": 9,
+      "points_for": 955,
+      "points_against": 815,
       "rank": 2
     },
     {
@@ -151,6 +151,18 @@
       "rank": 7
     },
     {
+      "team": "Vero Volley Monza",
+      "played": 11,
+      "wins": 3,
+      "losses": 8,
+      "points": 10,
+      "sets_for": 16,
+      "sets_against": 27,
+      "points_for": 930,
+      "points_against": 1008,
+      "rank": 8
+    },
+    {
       "team": "Acqua Sant'Anna Cuneo",
       "played": 11,
       "wins": 2,
@@ -160,18 +172,6 @@
       "sets_against": 29,
       "points_for": 967,
       "points_against": 1033,
-      "rank": 8
-    },
-    {
-      "team": "Vero Volley Monza",
-      "played": 10,
-      "wins": 3,
-      "losses": 7,
-      "points": 9,
-      "sets_for": 14,
-      "sets_against": 24,
-      "points_for": 817,
-      "points_against": 889,
       "rank": 9
     },
     {
@@ -3784,7 +3784,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-andata-66",
+      "id": "it-40350",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 11",
       "date": "20.12.2026",
@@ -3793,30 +3793,57 @@
       "away": "Cucine Lube Civitanova",
       "home_team_id": "6868",
       "away_team_id": "6860",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40350",
       "venue": {
         "name": "OpiquadArena",
-        "city": "Monza (MB)"
+        "city": "Monza"
       },
       "match_number": "66",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 2,
+      "away_sets": 3,
+      "set_scores": [
+        "25:22",
+        "22:25",
+        "19:25",
+        "27:25",
+        "20:22"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-21T07:29:10.666892+00:00",
       "league": "italy",
       "date_iso": "2026-12-20",
       "phase": "Zasadnicza",
       "round": 11,
       "term_number": 11,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 27,
+          "away": 25
+        },
+        {
+          "home": 20,
+          "away": 22
+        }
+      ],
+      "home_points": 113,
+      "away_points": 119,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-ritorno-72",
