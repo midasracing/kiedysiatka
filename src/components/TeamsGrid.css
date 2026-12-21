@@ -52,12 +52,6 @@ button.vh-club-wall__open { cursor: pointer; }
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: none;
-}
-/* One-colour alternative only for near-black artwork. The real crest asset
-   is unchanged; this is a CSS contrast treatment, not an invented logo. */
-.vh-club-wall__crest.is-dark-crest > .vh-team-logo img {
-  filter: grayscale(1) brightness(0) invert(.88);
 }
 .vh-club-wall__crest > .vh-team-logo .team-mark {
   border: 0;

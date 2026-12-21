@@ -1,0 +1,37 @@
+/* A small, original collegiate numeral face: chamfered corners, wide strokes
+   and equal digit advances. Embedded WOFF2 (760 bytes), so the PWA also
+   renders scores offline without an additional asset or font request.
+   Only numerical glyphs are included; all other typography stays unchanged. */
+@font-face {
+  font-family: 'KS Score';
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAL4AAoAAAAABoQAAAKuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAARAqFLINtATYCJAM8CyAABCAFglwHVBv2BEAehU3Zejg9ZXotXdVnuJnDFQ/f35vn3re18c4D2QK2BE1rGuAax+THApiJUWvbPXk5+0+ITSd5iWIWEyFkQiHjA/P6dx+WkxBB1G2XvlgKN3BOXdiApy08ggk+s3AgT7EDl0VRNPHBbhe6OV20kKZdJAYvnw46CIKfouRAtoGdIuwXEMDDvwNsqhir0r8LSkUVAOQPKiBBASusCFbYtEBPQoANmypG02DDqIrSNP1CUy/fSJCpe9dgBb4B/wBaABJJgDySsNb0VJwVM+HsgLecKlOy00pH+nAV5lIljzh5NqPN6mSbhaQxQrmRB2bKw1T9KIK8sGFIBTBPm2YtcqgmHE8ZnFCNmDp3gn7whLGCiOt08iAq8h7kupOqI6spT1icaF8yecR3Q5ii0SP50SyI0kUkIWEogQ8wXc+7zUNJ40oe8XTaJ0Pqy7n8cfB9aCNAfvBLlhlyYrZd+HjsygvwvuETV2bq8NxwMtP1BLrNjcLS2MTBhPOGc/FBcegGpJqAjaFY44QE9vj6xhM9ZuIQKhsU7zuxZmb44O8CkcGTNGZaxvQlbVVCW77x8nQJ68F65qwWJotd0hKGwZ1uC1v0ifxiFUBvXyVQxXAHoHE3IEDAb9LudaKg3a8n5Rf+Amod+ThpyKsgUQhAwI2oz5cfkJ4ABpFPfcLO12ApY+nfCQuERxb049Umm6CPAaaKWAFJaCMfMKRDAghLWoIVGY+1BDWszWqu7vD6WLGVgnIuCBOMKSY1xGFKTQ2mFQwXRyqWfEN/ry783I9HQqTUbxZ9Y69SicQvJePGBkaRh8NXKCWhUhUqkc5FnmSptt7B1W+T9RlncpX4u0ZIV6JUtkIFlBgzYFSxDxayzxQiKamoGTFmwvQJOwl1QjawyTCiMU1oSjOa04KWtKI1AA==') format('woff2');
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  unicode-range: U+0030-0039,U+003A,U+002D,U+2013-2014;
+}
+
+/* Shared monochrome print treatment, retaining the actual crest's alpha and
+   internal dark detail instead of flattening every shield into a silhouette. */
+.vh-team-logo > img {
+  filter: grayscale(1) brightness(1.95) contrast(1.45);
+}
+.vh-team-logo[data-crest-tone="dark"] > img {
+  filter: grayscale(1) invert(1) brightness(1.35) contrast(1.4);
+}
+.vh-team-logo .team-mark { color: #fff; }
+
+/* Actual match scores only: sets, live points and previous fixture results.
+   Dates, kickoff times, standings, roster metrics and names keep their font. */
+.vh-match .im-pts,
+.vh-match .vh-live-points,
+.vh-sets > span > strong,
+.vh-team-snapshot__result > .vh-team-snapshot__set,
+.vh-team-snapshot__result > .vh-team-snapshot__colon {
+  font-family: 'KS Score', var(--font-ui), sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-synthesis: none;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}

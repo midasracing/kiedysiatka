@@ -156,3 +156,19 @@ test('a stalled league times out, retains scores and recovers on the next poll',
   await expect(page.locator('[data-route="matches"]').getByRole('alert')).toHaveCount(0);
   expect(state.counts['tauron.json']).toBeGreaterThan(count);
 });
+
+test('match scores and set points use the locally embedded collegiate numeral face', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await setup(page);
+  const target = card(page, 'live-one');
+  const loaded = await page.evaluate(async () => {
+    const faces = await document.fonts.load('900 27px "KS Score"', '0123456789:');
+    return faces.some(face => face.status === 'loaded' && face.family.includes('KS Score'));
+  });
+  expect(loaded).toBe(true);
+  await expect(target.locator('.im-pts').first()).toHaveCSS('font-family', /KS Score/);
+  await expect(target.locator('.vh-live-points')).toHaveCSS('font-family', /KS Score/);
+  await target.getByRole('button', { name: 'Pokaż sety' }).evaluate(el => el.click());
+  await expect(target.locator('.vh-sets strong').first()).toHaveCSS('font-family', /KS Score/);
+  await expect(target.locator('.im-name').first()).not.toHaveCSS('font-family', /KS Score/);
+});
