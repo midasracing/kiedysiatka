@@ -4,9 +4,13 @@
 .vh-match.im-card.vh-match-glass,
 .vh-match.im-card.vh-match-glass:hover {
   background:
-    linear-gradient(180deg, rgba(255,255,255,.045), transparent 54%),
-    radial-gradient(ellipse at 0% 50%, rgba(var(--card-home-rgb), .23), transparent 57%),
-    radial-gradient(ellipse at 100% 50%, rgba(var(--card-away-rgb), .23), transparent 57%),
+    linear-gradient(180deg, rgba(255,255,255,.035), transparent 100%),
+    linear-gradient(90deg,
+      rgba(var(--card-home-rgb), .30) 0%,
+      rgba(var(--card-home-rgb), .17) 32%,
+      transparent 50%,
+      rgba(var(--card-away-rgb), .17) 68%,
+      rgba(var(--card-away-rgb), .30) 100%),
     #171719;
   color: #fff;
   border: 1px solid rgba(255,255,255,.10);
