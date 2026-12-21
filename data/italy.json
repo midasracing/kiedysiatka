@@ -6,62 +6,62 @@
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "id": "6863"
     },
     {
       "name": "Allianz Milano",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "id": "6858"
     },
     {
       "name": "Cisterna Volley",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "id": "6859"
     },
     {
       "name": "Cucine Lube Civitanova",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "id": "6860"
     },
     {
       "name": "Gas Sales Bluenergy Piacenza",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "id": "6861"
     },
     {
       "name": "Itas Trentino",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "id": "6862"
     },
     {
       "name": "Pallavolo Padova",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "id": "6866"
     },
     {
       "name": "Rana Verona",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "id": "6864"
     },
     {
       "name": "Sir Susa Scai Perugia",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "id": "6865"
     },
     {
       "name": "Tinet Prata di Pordenone",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "id": "6897"
     },
     {
       "name": "Valsa Group Modena",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "id": "6867"
     },
     {
       "name": "Vero Volley Monza",
-      "logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "id": "6868"
     }
   ],
@@ -261,8 +261,8 @@
       ],
       "home_points": 65,
       "away_points": 78,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": []
     },
     {
@@ -313,8 +313,8 @@
       ],
       "home_points": 56,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -365,8 +365,8 @@
       ],
       "home_points": 79,
       "away_points": 56,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": []
     },
     {
@@ -427,8 +427,8 @@
       ],
       "home_points": 95,
       "away_points": 114,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": []
     },
     {
@@ -484,8 +484,8 @@
       ],
       "home_points": 94,
       "away_points": 91,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": []
     },
     {
@@ -536,8 +536,8 @@
       ],
       "home_points": 61,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": []
     },
     {
@@ -588,8 +588,8 @@
       ],
       "home_points": 75,
       "away_points": 68,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -640,8 +640,8 @@
       ],
       "home_points": 75,
       "away_points": 56,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -692,8 +692,8 @@
       ],
       "home_points": 75,
       "away_points": 66,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": []
     },
     {
@@ -744,8 +744,8 @@
       ],
       "home_points": 75,
       "away_points": 57,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -801,8 +801,8 @@
       ],
       "home_points": 84,
       "away_points": 100,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": []
     },
     {
@@ -863,8 +863,8 @@
       ],
       "home_points": 114,
       "away_points": 110,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -915,8 +915,8 @@
       ],
       "home_points": 79,
       "away_points": 67,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -967,8 +967,8 @@
       ],
       "home_points": 55,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": []
     },
     {
@@ -1024,8 +1024,8 @@
       ],
       "home_points": 100,
       "away_points": 83,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": []
     },
     {
@@ -1076,8 +1076,8 @@
       ],
       "home_points": 75,
       "away_points": 54,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -1133,8 +1133,8 @@
       ],
       "home_points": 87,
       "away_points": 98,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -1190,8 +1190,8 @@
       ],
       "home_points": 89,
       "away_points": 96,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": []
     },
     {
@@ -1242,8 +1242,8 @@
       ],
       "home_points": 60,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": []
     },
     {
@@ -1294,8 +1294,8 @@
       ],
       "home_points": 75,
       "away_points": 54,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -1356,8 +1356,8 @@
       ],
       "home_points": 109,
       "away_points": 101,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": []
     },
     {
@@ -1418,8 +1418,8 @@
       ],
       "home_points": 106,
       "away_points": 94,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -1475,8 +1475,8 @@
       ],
       "home_points": 112,
       "away_points": 106,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": []
     },
     {
@@ -1537,8 +1537,8 @@
       ],
       "home_points": 110,
       "away_points": 114,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": []
     },
     {
@@ -1589,8 +1589,8 @@
       ],
       "home_points": 51,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": []
     },
     {
@@ -1651,8 +1651,8 @@
       ],
       "home_points": 91,
       "away_points": 110,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": []
     },
     {
@@ -1703,8 +1703,8 @@
       ],
       "home_points": 76,
       "away_points": 69,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": []
     },
     {
@@ -1760,8 +1760,8 @@
       ],
       "home_points": 87,
       "away_points": 95,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -1812,8 +1812,8 @@
       ],
       "home_points": 78,
       "away_points": 61,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -1864,8 +1864,8 @@
       ],
       "home_points": 57,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": []
     },
     {
@@ -1916,8 +1916,8 @@
       ],
       "home_points": 80,
       "away_points": 72,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -1973,8 +1973,8 @@
       ],
       "home_points": 100,
       "away_points": 92,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": []
     },
     {
@@ -2025,8 +2025,8 @@
       ],
       "home_points": 61,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": []
     },
     {
@@ -2077,8 +2077,8 @@
       ],
       "home_points": 65,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": []
     },
     {
@@ -2129,8 +2129,8 @@
       ],
       "home_points": 75,
       "away_points": 60,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -2181,8 +2181,8 @@
       ],
       "home_points": 62,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": []
     },
     {
@@ -2233,8 +2233,8 @@
       ],
       "home_points": 75,
       "away_points": 55,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -2285,8 +2285,8 @@
       ],
       "home_points": 75,
       "away_points": 64,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": []
     },
     {
@@ -2337,8 +2337,8 @@
       ],
       "home_points": 52,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": []
     },
     {
@@ -2399,8 +2399,8 @@
       ],
       "home_points": 111,
       "away_points": 95,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -2456,8 +2456,8 @@
       ],
       "home_points": 96,
       "away_points": 90,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": []
     },
     {
@@ -2513,8 +2513,8 @@
       ],
       "home_points": 88,
       "away_points": 100,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -2570,8 +2570,8 @@
       ],
       "home_points": 88,
       "away_points": 97,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -2632,8 +2632,8 @@
       ],
       "home_points": 110,
       "away_points": 102,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": []
     },
     {
@@ -2689,8 +2689,8 @@
       ],
       "home_points": 97,
       "away_points": 84,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -2751,8 +2751,8 @@
       ],
       "home_points": 106,
       "away_points": 107,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -2808,8 +2808,8 @@
       ],
       "home_points": 89,
       "away_points": 94,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": []
     },
     {
@@ -2860,8 +2860,8 @@
       ],
       "home_points": 75,
       "away_points": 55,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -2912,8 +2912,8 @@
       ],
       "home_points": 52,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": []
     },
     {
@@ -2964,8 +2964,8 @@
       ],
       "home_points": 75,
       "away_points": 53,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": []
     },
     {
@@ -3016,8 +3016,8 @@
       ],
       "home_points": 75,
       "away_points": 52,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": []
     },
     {
@@ -3073,8 +3073,8 @@
       ],
       "home_points": 94,
       "away_points": 71,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": []
     },
     {
@@ -3125,8 +3125,8 @@
       ],
       "home_points": 65,
       "away_points": 77,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": []
     },
     {
@@ -3177,8 +3177,8 @@
       ],
       "home_points": 59,
       "away_points": 75,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -3234,8 +3234,8 @@
       ],
       "home_points": 93,
       "away_points": 96,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -3291,8 +3291,8 @@
       ],
       "home_points": 85,
       "away_points": 97,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": []
     },
     {
@@ -3348,8 +3348,8 @@
       ],
       "home_points": 100,
       "away_points": 89,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": []
     },
     {
@@ -3400,8 +3400,8 @@
       ],
       "home_points": 75,
       "away_points": 58,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -3452,8 +3452,8 @@
       ],
       "home_points": 75,
       "away_points": 82,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": []
     },
     {
@@ -3504,8 +3504,8 @@
       ],
       "home_points": 78,
       "away_points": 69,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -3566,8 +3566,8 @@
       ],
       "home_points": 112,
       "away_points": 99,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": []
     },
     {
@@ -3618,8 +3618,8 @@
       ],
       "home_points": 78,
       "away_points": 67,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": []
     },
     {
@@ -3670,8 +3670,8 @@
       ],
       "home_points": 75,
       "away_points": 58,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": []
     },
     {
@@ -3727,8 +3727,8 @@
       ],
       "home_points": 97,
       "away_points": 90,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": []
     },
     {
@@ -3779,8 +3779,8 @@
       ],
       "home_points": 75,
       "away_points": 63,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": []
     },
     {
@@ -3813,8 +3813,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -3848,8 +3848,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -3883,8 +3883,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -3918,8 +3918,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -3953,8 +3953,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -3988,8 +3988,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4023,8 +4023,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4058,8 +4058,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4093,8 +4093,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4128,8 +4128,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4163,8 +4163,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4198,8 +4198,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4233,8 +4233,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4268,8 +4268,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4303,8 +4303,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4338,8 +4338,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4373,8 +4373,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4408,8 +4408,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4443,8 +4443,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4478,8 +4478,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4513,8 +4513,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4548,8 +4548,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4583,8 +4583,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4618,8 +4618,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4653,8 +4653,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4688,8 +4688,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4723,8 +4723,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4758,8 +4758,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4793,8 +4793,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4828,8 +4828,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4863,8 +4863,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4898,8 +4898,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4933,8 +4933,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -4968,8 +4968,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5003,8 +5003,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5038,8 +5038,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5073,8 +5073,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5108,8 +5108,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5143,8 +5143,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5178,8 +5178,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5213,8 +5213,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5248,8 +5248,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5283,8 +5283,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5318,8 +5318,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5353,8 +5353,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5388,8 +5388,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5423,8 +5423,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5458,8 +5458,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5493,8 +5493,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5528,8 +5528,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5563,8 +5563,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5598,8 +5598,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5633,8 +5633,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5668,8 +5668,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5703,8 +5703,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5738,8 +5738,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5773,8 +5773,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5808,8 +5808,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5843,8 +5843,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5878,8 +5878,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5913,8 +5913,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5948,8 +5948,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PGA",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MZA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -5983,8 +5983,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PIA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -6018,8 +6018,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_TRE",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CVA",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -6053,8 +6053,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MOD",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PAD",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -6088,8 +6088,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_MIL",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_PDP",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "broadcast": [],
       "details_checked_at": null
     },
@@ -6123,8 +6123,8 @@
       "set_points": [],
       "home_points": 0,
       "away_points": 0,
-      "home_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CUN",
-      "away_logo": "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_CIS",
+      "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "broadcast": [],
       "details_checked_at": null
     }

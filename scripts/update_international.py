@@ -197,6 +197,15 @@ def parse_italy(html):
 ITALY_CLUBS_URL = "https://en.volleyballworld.com/volleyball/competitions/superlega/teams/"
 
 
+def italy_crest_url(url):
+    """Use the verified 400px source instead of the 96px named thumbnail."""
+    return url.replace(
+        "https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/",
+        "https://images.volleyballworld.com/image/upload/f_png/",
+        1,
+    )
+
+
 def parse_italy_club_logos(html):
     """Official 2026/27 Volleyball World team logos; no guessing asset URLs."""
     soup = BeautifulSoup(html, "html.parser")
@@ -205,6 +214,7 @@ def parse_italy_club_logos(html):
         found = re.fullmatch(r"Volleyball team (.+) logo", img["alt"])
         src = img["src"]
         if found and src.startswith("https://images.volleyballworld.com/"):
+            src = italy_crest_url(src)
             name = clean(found.group(1))
             if name in logos and logos[name] != src:
                 raise RuntimeError(f"Conflicting Italian badge for {name}")
@@ -234,7 +244,7 @@ def italy_feed(session, season, known_details=None, pause=0.25):
             for name, badge in ((old.get("home"), old.get("home_logo")),
                                 (old.get("away"), old.get("away_logo"))):
                 if name and badge:
-                    logos[name] = badge
+                    logos[name] = italy_crest_url(badge)
     for match in matches:
         match["team_logos"] = [logos.get(match["home"], ""), logos.get(match["away"], "")]
     # Read only completed score sheets lacking saved set points.

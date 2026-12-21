@@ -155,14 +155,15 @@ class DeepInternationalTests(unittest.TestCase):
             parse_italian_scorecard(html, (3, 0))
 
     def test_official_italian_badge_mapping(self):
-        page = '<img alt="Volleyball team Rana Verona logo" src="https://images.volleyballworld.com/image/logo_VER">'
+        page = '<img alt="Volleyball team Rana Verona logo" src="https://images.volleyballworld.com/image/upload/f_auto/t_clublogo/assets/club-logos/MITA2026/logo_VER">'
         page += ''.join(
             f'<img alt="Volleyball team Club {number} logo" src="https://images.volleyballworld.com/logo/{number}">'
             for number in range(11)
         )
         logos = parse_italy_club_logos(page)
         self.assertEqual(len(logos), 12)
-        self.assertTrue(logos["Rana Verona"].startswith("https://images.volleyballworld.com/"))
+        self.assertEqual(logos["Rana Verona"], "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER")
+        self.assertEqual(logos["Club 0"], "https://images.volleyballworld.com/logo/0")
 
     def test_japanese_standings_are_represented_in_roman_letters(self):
         rows = '<tr><th>順位</th></tr>'
