@@ -56,7 +56,7 @@ def dark_surface_variant(league, image):
     Only remove the white canvas on the two marks supplied on white.
     Adapt dark lettering to white where it would disappear on black.
     """
-    if league not in ("first", "second", "japan", "pomorska"):
+    if league not in ("men", "first", "second", "japan", "pomorska"):
         return image
     image = image.convert("RGBA")
     width, height = image.size
@@ -80,8 +80,12 @@ def dark_surface_variant(league, image):
             if league == "japan" and max(r, g, b) - min(r, g, b) < 30 and max(r, g, b) < 220:
                 # Official dark wordmark, adapted for a black surface.
                 r = g = b = 255
-            if league in ("first", "second") and x > width * .45 and b > r and b >= g:
-                # Navy league lettering only, not the coloured emblem.
+            if league in ("men", "first") and x > width * .45:
+                # The sponsor tile occupies the left 40%. The isolated
+                # LIGA / 1. LIGA artwork on the right is white, retaining
+                # the source alpha and exact letter shapes.
+                r = g = b = 255
+            elif league == "second" and x > width * .45 and b > r and b >= g:
                 r = g = b = 255
             pixels[x, y] = (r, g, b, a)
     bounds = image.getchannel("A").getbbox()
