@@ -16,5 +16,12 @@
     "file": "first-08caf251c3.png",
     "source": "https://www.pls.pl/dl/725599/267c9d/TAURON_1._LIGA_LOGO.zip",
     "archiveMember": "TAURON 1. LIGA LOGO/TAURON-1.-LIGA.png"
+  },
+  "second": {
+    "source": "https://assets.volleystation.com/website/branding/website/13/logo_horizontal.svg"
+  },
+  "pomorska": {
+    "source": "https://assets.volleystation.com/website/branding/website/216/logo_horizontal.png",
+    "role": "regional"
   }
 }

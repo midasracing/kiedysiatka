@@ -21,6 +21,8 @@ PACKS = {
     "first": "https://www.pls.pl/dl/725599/267c9d/TAURON_1._LIGA_LOGO.zip",
 }
 DIRECT = {
+    "second": "https://assets.volleystation.com/website/branding/website/13/logo_horizontal.svg",
+    "pomorska": "https://assets.volleystation.com/website/branding/website/216/logo_horizontal.png",
     "italy": "https://images.volleyballworld.com/image/upload/t_q_eco/v1726058387/assets/competition-logos/Super%20Lega/CREDEM-SUPERLEGA-logo-squared.png",
     "japan": "https://www.svleague.jp/ext/userfiles_2018/topics/news/2023-24/VLEAGUE%20REBORN/%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AD%E3%82%B4.png",
 }
@@ -68,7 +70,7 @@ def from_pack(league, url):
                 continue
             white = any(word in name for word in ("bial", "white", "negative", "negatyw", "dark background", "na ciem"))
             named = "tauron" in name and "liga" in name
-            score = (int(named), int(white), int(image.width > image.height * 1.4),
+            score = (int(named), int("black" not in name), int(white), int(image.width > image.height * 1.4),
                      int(suffix == ".svg"), int(suffix == ".png"), min(image.width, 1200))
             candidates.append((score, member.filename, image))
     if not candidates:
@@ -85,14 +87,14 @@ def main():
             if league in PACKS:
                 image, member = from_pack(league, url)
             else:
-                image, member = raster(download(url), ".png"), None
+                image, member = raster(download(url), ".svg" if url.endswith(".svg") else ".png"), None
             image.thumbnail((720, 400), Image.Resampling.LANCZOS)
             buf = io.BytesIO()
             image.save(buf, format="PNG", optimize=True)
             data = buf.getvalue()
             name = league + "-" + hashlib.sha256(data).hexdigest()[:10] + ".png"
             (OUT / name).write_bytes(data)
-            catalog[league] = {"file": name, "source": url, **({"archiveMember": member} if member else {})}
+            catalog[league] = {"file": name, "source": url, **({"archiveMember": member} if member else {}), **({"role": "regional"} if league == "pomorska" else {})}
             print(f"OK {league}: {name} {image.size} {len(data)} bytes", flush=True)
         except Exception as exc:
             print(f"WARNING {league}: {exc}", flush=True)

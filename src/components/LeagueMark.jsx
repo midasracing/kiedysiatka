@@ -7,7 +7,10 @@ export default memo(function LeagueMark({ league }) {
   const entry = marks[league.id];
   const src = entry?.file ? base + 'league-marks/' + entry.file : entry?.source;
   const [failed, setFailed] = useState(null);
-  return src && failed !== src
-    ? <img className="vh-league-mark" src={src} alt={league.short} decoding="async" onError={() => setFailed(src)} />
-    : <span className="vh-league-mark-name">{league.short}</span>;
+  if (!src || failed === src) return <span className="vh-league-mark-name">{league.short}</span>;
+  const regional = entry.role === 'regional';
+  return <span className={'vh-league-identity' + (regional ? ' is-regional' : '')} data-league-mark={league.id}>
+    <img className="vh-league-mark" src={src} alt={regional ? '' : league.short} decoding="async" onError={() => setFailed(src)} />
+    {regional && <span className="vh-league-mark-name">{league.short}</span>}
+  </span>;
 });

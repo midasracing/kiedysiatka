@@ -10,3 +10,32 @@
 }
 .im-league .vh-league-mark-name { min-width: 0; }
 .im-league .vh-count { flex: 0 0 auto; }
+
+.im-league .vh-league-identity {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 0 1 auto;
+  max-width: 85%;
+}
+.im-league .vh-league-identity .vh-league-mark { max-width: min(230px, 100%); }
+/* The official Polish league marks contain dark lettering. A light backing
+   retains the supplied brand colours and makes the full name legible. */
+.im-league [data-league-mark="men"] .vh-league-mark,
+.im-league [data-league-mark="first"] .vh-league-mark,
+.im-league [data-league-mark="second"] .vh-league-mark {
+  background: #fff;
+  padding: 3px 6px;
+  border-radius: 2px;
+}
+.im-league .vh-league-identity.is-regional .vh-league-mark {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  object-position: center;
+}
+.im-league .vh-league-identity.is-regional .vh-league-mark-name {
+  font-size: 19px;
+  line-height: 1.15;
+}
