@@ -1,4 +1,4 @@
-import { memo, useState } from 'react';
+import { useState } from 'react';
 import { ChevronLeft, ArrowUpRight } from 'lucide-react';
 import { feedDateKey, fromKey, isFinished, isLive } from '../data.js';
 import { broadcastLinks } from '../broadcasts.js';
@@ -7,47 +7,8 @@ import MatchStatus from '../components/MatchStatus.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
-// Shift the floor left by 1 unit per 4 units of depth, anchored at y = 90.
-const Court = memo(function Court() {
-  return <svg className="vh-court-drawing" viewBox="0 18 400 116" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="court-apron" x2="0" y2="1">
-        <stop stopColor="#28516b" />
-        <stop offset="1" stopColor="#102039" />
-      </linearGradient>
-      <linearGradient id="court-floor" x2="0" y2="1">
-        <stop stopColor="#187fa6" />
-        <stop offset="1" stopColor="#114777" />
-      </linearGradient>
-      <linearGradient id="court-front" x2="0" y2="1">
-        <stop stopColor="#25b6be" />
-        <stop offset="1" stopColor="#087e99" />
-      </linearGradient>
-    </defs>
-    <g transform="matrix(1 0 -.25 1 22.5 0)">
-      <rect x="18" y="126" width="364" height="4" fill="#091427" />
-      <rect data-court-apron="" x="18" y="58" width="364" height="68"
-        fill="url(#court-apron)" stroke="#6495b4" strokeWidth=".7" />
-      <g stroke="#e0faff" strokeWidth="1.25">
-        <rect data-court-line="boundary" fill="url(#court-floor)" x="32" y="62" width="336" height="56" />
-        <rect data-court-line="attack" fill="url(#court-front)" x="144" y="62" width="112" height="56" />
-        <line data-court-line="centre" x1="200" y1="62" x2="200" y2="118" />
-      </g>
-    </g>
-    <g data-court-net="" strokeLinecap="round">
-      <line x1="208" y1="58" x2="208" y2="27" stroke="#d8eff8" strokeWidth="2" />
-      <path d="M208 27L192 91V104L208 40Z" fill="#081826" fillOpacity=".75" stroke="#c7e4f1" strokeWidth=".7" />
-      <path d="M208 33.5L192 97.5M204 43V56M200 59V72M196 75V88" stroke="#dcecf4" strokeWidth=".65" />
-      <path d="M208 27L192 91" stroke="#fff" strokeWidth="1.8" />
-      <line x1="192" y1="122" x2="192" y2="91" stroke="#eefaff" strokeWidth="2.4" />
-    </g>
-    {[76, 324].map(x => <g key={x} transform={`translate(${x} 94)`}>
-      <path d="M0 -69V0" stroke="white" opacity=".8" fill="none" />
-      <ellipse rx="12" ry="5" fill="#041327" opacity=".35" />
-      <ellipse rx="7" ry="3" fill={x === 76 ? 'rgb(var(--match-home-rgb))' : 'rgb(var(--match-away-rgb))'} stroke="#fff" />
-    </g>)}
-  </svg>;
-});
+import Court from '../components/Court.jsx';
+
 function Team({ club }) {
   const { name, logo, fallback } = club;
   const [failed, setFailed] = useState(null);
