@@ -13,6 +13,8 @@ import useFeeds from './useFeeds.js';
 import { MotionEnabled } from './components/MatchMotion.jsx';
 import { ROUTES } from './navigation.js';
 import HomePage from './pages/HomePage.jsx';
+import MatchDetailPage from './pages/MatchDetailPage.jsx';
+import { matchIdentity, matchHash, matchKeyFromHash } from './matchRoute.js';
 import MatchesPage from './pages/MatchesPage.jsx';
 import CompetitionsPage from './pages/CompetitionsPage.jsx';
 import FavoritesPage from './pages/FavoritesPage.jsx';
@@ -28,6 +30,9 @@ const TabPanel = React.memo(function TabPanel({ id, active, children }) {
 function App() {
   const route = () => { const hash = window.location.hash.replace(/^#\/?/, ''); return ROUTES.includes(hash) ? hash : 'home'; };
   const [page, setPage] = useState(route);
+  const [matchKey, setMatchKey] = useState(() => matchKeyFromHash(window.location.hash));
+  const detailReturn = useRef(null);
+  const previousMatchKey = useRef(null);
   const [visitedPages, setVisitedPages] = useState(() => [page]);
   const [direction, setDirection] = useState('forward');
   const [reducedMotion, setReducedMotion] = useState(() =>
@@ -35,7 +40,7 @@ function App() {
   );
   const startupPage = useRef(page);
   const [startup, setStartup] = useState(() => {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true) return false;
+    if (matchKeyFromHash(window.location.hash) || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true) return false;
     try { return sessionStorage.getItem('vh-intro-seen') !== '1'; }
     catch { return true; }
   });
@@ -92,7 +97,7 @@ function App() {
   // only toggles visibility, including the first visit after the app settles.
   useEffect(() => {
     // Keep hidden calendar/team renders out of the intro's frame budget.
-    if (loading || startup) return undefined;
+    if (loading || startup || matchKey) return undefined;
     const next = ROUTES.find(id => !visitedPages.includes(id));
     if (!next) return undefined;
     const prepare = () => startTransition(() => {
@@ -104,15 +109,33 @@ function App() {
     }
     const task = window.setTimeout(prepare, 150);
     return () => window.clearTimeout(task);
-  }, [loading, startup, visitedPages]);
+  }, [loading, startup, visitedPages, matchKey]);
   const navigate = useCallback(id => {
     if (!ROUTES.includes(id)) return;
     if (currentPage.current === id) window.scrollTo({ top: 0, behavior: 'instant' });
     switchPage(id);
     if (window.location.hash !== '#' + id) window.history.pushState(null, '', '#' + id);
   }, [switchPage]);
+  const openMatch = useCallback(match => {
+    detailReturn.current = { scrollY: window.scrollY, trigger: document.activeElement };
+    const hash = matchHash(match);
+    window.history.pushState({ vhMatchDetail: true }, '', hash);
+    setMatchKey(matchIdentity(match));
+  }, []);
+  const closeMatch = useCallback(() => {
+    if (window.history.state?.vhMatchDetail) {
+      window.history.back();
+    } else {
+      window.history.replaceState(null, '', '#home');
+      setMatchKey(null);
+      switchPage('home');
+    }
+  }, [switchPage]);
   useEffect(() => {
-    const sync = () => switchPage(route());
+    const sync = () => {
+      setMatchKey(matchKeyFromHash(window.location.hash));
+      switchPage(route());
+    };
     window.addEventListener('hashchange', sync);
     window.addEventListener('popstate', sync);
     return () => {
@@ -124,6 +147,19 @@ function App() {
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [page]);
+  useLayoutEffect(() => {
+    const previous = previousMatchKey.current;
+    previousMatchKey.current = matchKey;
+    if (matchKey) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      document.querySelector('#match-content .vh-match-detail__back')?.focus({ preventScroll: true });
+    } else if (previous && page === 'home') {
+      const saved = detailReturn.current;
+      if (saved?.trigger?.isConnected) saved.trigger.focus({ preventScroll: true });
+      window.scrollTo({ top: saved?.scrollY || 0, behavior: 'instant' });
+    }
+  }, [matchKey, page]);
+  const detailMatch = useMemo(() => matchKey ? matches.find(match => matchIdentity(match) === matchKey) : null, [matches, matchKey]);
   useEffect(() => {
     const media = window.matchMedia?.('(prefers-reduced-motion: reduce)');
     if (!media) return undefined;
@@ -156,14 +192,16 @@ function App() {
     });
   }, []);
   function renderPage(id) {
-    if (id === 'home') return <HomePage todayKey={todayKey} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} />;
+    if (id === 'home') return <HomePage todayKey={todayKey} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} onOpenMatch={openMatch} />;
     if (id === 'matches') return <MatchesPage todayKey={todayKey} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} selectedDate={selectedDate} setSelectedDate={setSelectedDate} leagueFilter={leagueFilter} setLeagueFilter={setLeagueFilter} />;
     if (id === 'competitions') return <CompetitionsPage key={competitionEntry} todayKey={todayKey} active={page === 'competitions'} feeds={feeds} matches={matches} loading={loading} errors={errors} refresh={refresh} logos={logos} favorites={favorites} toggleFavorite={toggleFavorite} selectedLeague={selectedLeague} setSelectedLeague={setSelectedLeague} />;
     if (id === 'favorites') return <FavoritesPage teams={teams} logos={logos} favorites={favorites} toggleFavorite={toggleFavorite} onOpenLeague={openLeague} />;
     return null;
   }
   return <MotionEnabled.Provider value={!reducedMotion && !startup}><div className="vh-app" id="ios-matches" data-page={page}
+    data-match-detail={matchKey ? 'true' : undefined}
     data-competition-picker={page === 'competitions' && !selectedLeague ? 'true' : undefined}>
+    <div className="vh-tab-shell" hidden={!!matchKey} inert={!!matchKey}>
     {page !== 'competitions' && page !== 'favorites' && <div className="vh-floating-head" aria-label="Nagłówek Kiedy Siatka?">
       <BrandSignature />
       {page === 'home' && <h2 className="vh-home-heading">{matches.some(match => feedDateKey(match.date) === todayKey) ? 'Dzisiaj' : 'Najbliższe mecze'}</h2>}
@@ -173,8 +211,10 @@ function App() {
         {renderPage(id)}
       </TabPanel>)}
     </PageStage>
-    {startup && <StartupEntrance enabled={!reducedMotion && page === startupPage.current} onComplete={finishStartup} />}
-    {createPortal(<BottomNav active={page} onNavigate={navigate} />, document.body)}
+    </div>
+    {matchKey && <MatchDetailPage key={matchKey} match={detailMatch} logos={logos} todayKey={todayKey} loading={loading} onBack={closeMatch} />}
+    {startup && !matchKey && <StartupEntrance enabled={!reducedMotion && page === startupPage.current} onComplete={finishStartup} />}
+    {!matchKey && createPortal(<BottomNav active={page} onNavigate={navigate} />, document.body)}
   </div></MotionEnabled.Provider>;
 }
 

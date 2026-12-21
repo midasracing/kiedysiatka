@@ -1,0 +1,100 @@
+/* Home keeps its original cards and dock. Only the match destination owns
+   the larger court composition; hidden tabs remain mounted. */
+.vh-tab-shell[hidden] { display: none; }
+.vh-match.im-card.vh-match-openable { position: relative; }
+.vh-match-open {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  border-radius: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.vh-match-openable .vh-match-footer > :is(button,a) {
+  position: relative;
+  z-index: 2;
+}
+#ios-matches[data-match-detail="true"] { padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
+.vh-match-detail {
+  padding-top: calc(12px + env(safe-area-inset-top, 0px));
+  min-width: 0;
+  color: #f5f2ed;
+}
+.vh-match-detail__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #49151c;
+}
+.vh-match-detail__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 44px;
+  flex: 0 0 auto;
+  font-weight: 750;
+}
+.vh-match-detail__league { font-size: 13px; font-weight: 700; text-align: right; }
+.vh-match-detail__hero { padding: 22px 0 14px; }
+.vh-match-detail__meta {
+  display: flex; justify-content: space-between; gap: 8px;
+  font-size: 12px; font-weight: 700; color: #b8b5b5;
+}
+.vh-match-detail__live { color: #ff5964; text-transform: uppercase; }
+.vh-match-detail__kickoff {
+  margin: 20px 0 4px; font-size: clamp(44px, 13vw, 72px); text-align: center;
+  line-height: .96; letter-spacing: -.05em; font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.vh-match-detail__teams {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px; align-items: start; margin: 24px 0 0;
+}
+.vh-match-detail__team { display: grid; justify-items: center; gap: 9px; text-align: center; min-width: 0; }
+.vh-match-detail__team .vh-team-logo,
+.vh-match-detail__team .vh-team-logo .team-mark {
+  width: clamp(55px, 18vw, 90px); height: clamp(55px, 18vw, 90px);
+}
+.vh-match-detail__team strong {
+  font: 900 clamp(18px, 5.3vw, 30px)/1.04 Impact, 'Arial Narrow', 'Arial Black', sans-serif;
+  text-transform: uppercase; overflow-wrap: anywhere;
+}
+.vh-match-detail__court {
+  position: relative; aspect-ratio: 400/220; margin: 0 -7px;
+}
+.vh-court-drawing { display: block; width: 100%; height: 100%; }
+.vh-match-detail__floor-score {
+  position: absolute; inset: 0; pointer-events: none;
+  font: 900 clamp(44px, 13vw, 80px)/1 'KS Score', Impact, 'Arial Black', sans-serif;
+  font-variant-numeric: tabular-nums; color: #f5f2ed;
+}
+.vh-match-detail__floor-score > span {
+  position: absolute; top: 70%; transform: translate(-50%, -50%);
+}
+.vh-match-detail__score-home { left: 28%; }
+.vh-match-detail__score-away { left: 72%; }
+.vh-match-detail__points {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  margin: 5px 0 0; color: #c9c3be; font-size: 13px;
+}
+.vh-match-detail__points strong,
+.vh-match-detail__sets strong {
+  font: 900 24px/1 'KS Score', Impact, 'Arial Black', sans-serif;
+  color: #f5f2ed; font-variant-numeric: tabular-nums;
+}
+.vh-match-detail__section { border-top: 1px solid #49151c; padding: 20px 0; }
+.vh-match-detail__section h2 { font: 600 26px/1.1 var(--font-editorial); margin: 0 0 18px; }
+.vh-match-detail__sets { display: grid; grid-template-columns: repeat(auto-fit,minmax(55px,1fr)); gap: 10px; }
+.vh-match-detail__sets > div { display: grid; gap: 8px; text-align: center; }
+.vh-match-detail__sets span { font-size: 11px; color: #b8b5b5; font-weight: 700; }
+.vh-match-detail__sets strong { font-size: clamp(16px,5vw,25px); }
+.vh-match-detail__info { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 12px 18px; font-size: 14px; }
+.vh-match-detail__info dt { color: #b8b5b5; }
+.vh-match-detail__info dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.vh-match-detail__stream { display: flex; align-items: center; gap: 6px; color: #ff7878; font-weight: 700; padding-top: 10px; }
+.vh-match-detail__empty { padding: 30px 0; color: #b8b5b5; }

@@ -14,7 +14,7 @@ function Status({ match, todayKey }) {
   if (match.status === 'scheduled' && feedDateKey(match.date) < todayKey) return <span>Brak wyniku</span>;
   return <span>Zaplanowany</span>;
 }
-const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false }) {
+const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch }) {
   const [expanded, setExpanded] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
   const detailsId = useId();
@@ -28,7 +28,8 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   const streams = broadcastLinks(match);
   const hasInfo = Boolean(match.round != null || match.venue || channels.length || match.phase || match.match_number || match.term_number || match.source_url);
   const verifiedPlsUrl = /^(https:\/\/www\.tauron(?:1)?liga\.pl\/games\/action\/show\/id\/\d+\/)/.test(match.source_url || '') ? match.source_url : null;
-  return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '')}>
+  return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')}>
+    {onOpenMatch && <button className="vh-match-open" type="button" aria-label={'Otwórz mecz: ' + match.home + ' – ' + match.away} onClick={() => onOpenMatch(match)} />}
     <div className="im-meta"><span>{match.group ? match.group + ' · ' : ''}{match.leagueName || match.competition || 'Siatkówka'}</span><Status match={match} todayKey={todayKey} /></div>
     <div className={'im-body ' + (score ? 'has-score' : '')}>
       <div className="im-row">
@@ -48,7 +49,7 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
       <span><Clock3 size={14} /> {match.time || 'Godzina nieustalona'}</span>
       {streams.map(url => <a key={url} className="vh-details-button" href={url} target="_blank" rel="noopener noreferrer">{finished ? 'Nagranie' : 'Transmisja'} · YouTube<ArrowRight size={15} /></a>)}
       {scores.length > 0 && <button className="vh-details-button" onClick={() => setExpanded(current => !current)} type="button" aria-expanded={expanded} aria-controls={detailsId}>{expanded ? 'Ukryj sety' : 'Pokaż sety'}<ChevronRight size={15} className={expanded ? 'vh-rotate' : ''} /></button>}
-      {hasInfo && <button className="vh-details-button" onClick={() => setInfoOpen(value => !value)} type="button" aria-expanded={infoOpen} aria-controls={infoId}>{infoOpen ? 'Ukryj informacje' : 'Informacje o meczu'}<ChevronRight size={15} className={infoOpen ? 'vh-rotate' : ''} /></button>}
+      {onOpenMatch ? <button className="vh-details-button" onClick={() => onOpenMatch(match)} type="button">Informacje o meczu<ChevronRight size={15} /></button> : hasInfo && <button className="vh-details-button" onClick={() => setInfoOpen(value => !value)} type="button" aria-expanded={infoOpen} aria-controls={infoId}>{infoOpen ? 'Ukryj informacje' : 'Informacje o meczu'}<ChevronRight size={15} className={infoOpen ? 'vh-rotate' : ''} /></button>}
       {isLive(match) && match.current_points && <span>Aktualny set: <ScoreValue className="vh-live-points" value={String(match.current_points)} /></span>}
     </div>}
     {scores.length > 0 && <AnimatedSets scores={scores} expanded={expanded} detailsId={detailsId} />}
@@ -72,7 +73,7 @@ const formatMatchDate = value => {
   return parsed ? parsed.toLocaleDateString('pl-PL', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : value;
 };
 
-export function MatchGroups({ matches, logos, todayKey = dateKey(NOW()), emptyMessage, compact = false, showLeagueHeading = true, showDates = false }) {
+export function MatchGroups({ matches, logos, todayKey = dateKey(NOW()), emptyMessage, compact = false, showLeagueHeading = true, showDates = false, onOpenMatch }) {
   if (!matches.length) return <EmptyState title="Brak meczów" message={emptyMessage || 'Na razie nie ma spotkań spełniających te kryteria.'} />;
   const groups = LEAGUES.map(league => ({ league, matches: matches.filter(match => match.leagueId === league.id) })).filter(group => group.matches.length);
   return <div className="vh-match-groups">{groups.map(group => <section key={group.league.id}>
@@ -80,7 +81,7 @@ export function MatchGroups({ matches, logos, todayKey = dateKey(NOW()), emptyMe
     {group.matches.map((match, index) => <React.Fragment key={group.league.id + ':' + (match.id ?? [match.date, match.time || '', match.home, match.away].join('|'))}>
       {showDates && (index === 0 || match.date !== group.matches[index - 1].date) &&
         <h3 className="vh-match-date-heading" data-match-date={feedDateKey(match.date)}>{formatMatchDate(match.date)}</h3>}
-      <MatchCard todayKey={todayKey} match={match} logos={logos} compact={compact} />
+      <MatchCard todayKey={todayKey} match={match} logos={logos} compact={compact} onOpenMatch={onOpenMatch} />
     </React.Fragment>)}
   </section>)}</div>;
 }
