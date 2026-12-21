@@ -5,7 +5,8 @@
   },
   "japan": {
     "file": "japan-60f9b8486b.png",
-    "source": "https://www.svleague.jp/ext/userfiles_2018/topics/news/2023-24/VLEAGUE%20REBORN/%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AD%E3%82%B4.png"
+    "source": "https://www.svleague.jp/ext/userfiles_2018/topics/news/2023-24/VLEAGUE%20REBORN/%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AD%E3%82%B4.png",
+    "variant": "stacked"
   },
   "men": {
     "file": "men-211d3e9855.png",

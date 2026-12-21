@@ -32,3 +32,17 @@ test('SuperLega has a readable name alongside its official mark', () => {
   const code = readFileSync('src/components/LeagueMark.jsx', 'utf8');
   assert.match(code, /const showName = regional \|\| league\.id === 'italy'/);
 });
+
+test('Japan uses the verified local mark with a readable name when horizontal art is unavailable', () => {
+  const catalog = JSON.parse(readFileSync('src/leagueMarks.json', 'utf8'));
+  const code = readFileSync('src/components/LeagueMark.jsx', 'utf8');
+  assert.ok(catalog.japan.file);
+  if (catalog.japan.variant === 'stacked') {
+    const bytes = readFileSync('public/league-marks/' + catalog.japan.file);
+    assert.equal(bytes.readUInt32BE(16), 195);
+    assert.equal(bytes.readUInt32BE(20), 174);
+    assert.match(code, /vh-league-mark-symbol/);
+    assert.match(code, /entry.variant === 'stacked'/);
+  }
+  assert.match(code, /league.id === 'japan' && entry\?\.variant !== 'horizontal'/);
+});
