@@ -23,17 +23,12 @@ const Court = memo(function Court() {
         <stop stopColor="#25b6be" />
         <stop offset="1" stopColor="#087e99" />
       </linearGradient>
-      <linearGradient id="court-rim">
-        <stop stopColor="#386587" />
-        <stop offset=".5" stopColor="#92dbf1" />
-        <stop offset="1" stopColor="#386587" />
-      </linearGradient>
     </defs>
     <g transform="matrix(1 0 -.25 1 22.5 0)">
-      <rect x="19" y="62" width="364" height="68" rx="6" fill="#091427" />
-      <rect data-court-apron="" x="18" y="58" width="364" height="68" rx="6"
-        fill="url(#court-apron)" stroke="url(#court-rim)" strokeWidth=".7" />
-      <g stroke="#e0faff" strokeWidth="1.25" strokeLinejoin="round">
+      <rect x="18" y="126" width="364" height="4" fill="#091427" />
+      <rect data-court-apron="" x="18" y="58" width="364" height="68"
+        fill="url(#court-apron)" stroke="#6495b4" strokeWidth=".7" />
+      <g stroke="#e0faff" strokeWidth="1.25">
         <rect data-court-line="boundary" fill="url(#court-floor)" x="32" y="62" width="336" height="56" />
         <rect data-court-line="attack" fill="url(#court-front)" x="144" y="62" width="112" height="56" />
         <line data-court-line="centre" x1="200" y1="62" x2="200" y2="118" />

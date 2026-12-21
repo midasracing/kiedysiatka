@@ -21,8 +21,14 @@ test('home card opens a court page, supports back and a direct match URL', async
     const point = (node, x, y) => new DOMPoint(x, y).matrixTransform(node.getCTM());
     const slope = (a, b) => (b.x - a.x) / (b.y - a.y);
     const floor = [...svg.querySelectorAll('rect')].map(rect => {
-      const { x, y, height } = rect.getBBox();
-      return slope(point(rect, x, y), point(rect, x, y + height));
+      const { x, y, width, height } = rect.getBBox();
+      const top = [x, x + width].map(edge => point(rect, edge, y));
+      const bottom = [x, x + width].map(edge => point(rect, edge, y + height));
+      return {
+        straight: !rect.rx.baseVal.value && !rect.ry.baseVal.value,
+        top: top.map(p => p.x), bottom: bottom.map(p => p.x),
+        slopes: top.map((p, i) => slope(p, bottom[i]))
+      };
     });
     const centre = svg.querySelector('[data-court-line="centre"]');
     const start = node => point(node, node.x1.baseVal.value, node.y1.baseVal.value);
@@ -36,7 +42,13 @@ test('home card opens a court page, supports back and a direct match URL', async
   });
   expect(geometry.net).toBeLessThan(0);
   expect(geometry.floor).toHaveLength(4);
-  for (const angle of [...geometry.floor, geometry.centre, geometry.posts, geometry.alignment]) {
+  const [base, apron] = geometry.floor;
+  for (const side of [0, 1]) expect(base.top[side]).toBeCloseTo(apron.bottom[side], 4);
+  for (const layer of geometry.floor) {
+    expect(layer.straight).toBe(true);
+    for (const angle of layer.slopes) expect(angle).toBeCloseTo(geometry.net, 4);
+  }
+  for (const angle of [geometry.centre, geometry.posts, geometry.alignment]) {
     expect(angle).toBeCloseTo(geometry.net, 4);
   }
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
