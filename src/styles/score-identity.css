@@ -11,9 +11,8 @@
   unicode-range: U+0030-0039,U+003A,U+002D,U+2013-2014;
 }
 
-/* A static, single-colour print treatment. The SVG filter preserves alpha,
-   cuts dark details out of the white ink, and avoids a muddy grey plate.
-   Keep the CSS fallback for older engines that do not support URL filters. */
+/* White outline for detailed emblems; flat white for simple wordmarks.
+   Alpha preserves the transparent background. No grey tint or glow. */
 .vh-crest-ink-defs {
   position: absolute;
   width: 0;
@@ -22,16 +21,13 @@
   pointer-events: none;
 }
 .vh-team-logo > img {
-  filter: grayscale(1) contrast(1.25) brightness(1.55);
+  filter: grayscale(1) contrast(4);
 }
-.vh-team-logo[data-crest-tone="dark"] > img {
-  filter: grayscale(1) invert(1) contrast(1.25) brightness(1.35);
+@supports (filter: url("#ks-crest-outline")) {
+  .vh-team-logo > img { filter: url("#ks-crest-outline"); }
 }
-@supports (filter: url("#ks-crest-white")) {
-  .vh-team-logo > img { filter: url("#ks-crest-white"); }
-  .vh-team-logo[data-crest-tone="dark"] > img {
-    filter: url("#ks-crest-white-reversed");
-  }
+.vh-team-logo[data-crest-ink="solid"] > img {
+  filter: brightness(0) invert(1);
 }
 .vh-team-logo .team-mark { color: #fff; }
 
