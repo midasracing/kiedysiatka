@@ -38,7 +38,7 @@
 }
 
 /* SuperLega's official tall crest needs a readable name alongside it.
-   The Japanese official horizontal mark has a smaller native raster. */
+   The Japanese mark is a local vector adapted from the supplied artwork. */
 .im-league [data-league-mark="italy"] .vh-league-mark-name {
   font-size: 22px;
   line-height: 1.15;
@@ -46,32 +46,7 @@
 }
 .im-league [data-league-mark="japan"] .vh-league-mark {
   width: auto;
-  height: 34px;
-  max-width: 150px;
+  height: 40px;
+  max-width: 205px;
 }
 
-/* The verified stacked SV.LEAGUE asset has the official gold emblem in
-   its upper 102 of 174 pixels. Show that original emblem alongside the
-   readable league name; omit the small stacked sponsor lettering.
-   The viewport clips the existing PNG, without filters or resampling it
-   into a different artwork. */
-.im-league [data-league-mark="japan"] .vh-league-mark-symbol {
-  display: block;
-  width: 65px;
-  height: 34.67px;
-  flex: 0 0 65px;
-  overflow: hidden;
-}
-.im-league [data-league-mark="japan"] .vh-league-mark-symbol .vh-league-mark {
-  width: 65px;
-  height: auto;
-  max-width: none;
-  object-fit: contain;
-  object-position: top left;
-}
-.im-league [data-league-mark="japan"] .vh-league-mark-name {
-  font-size: 22px;
-  line-height: 1.15;
-  color: var(--ink);
-  white-space: nowrap;
-}

@@ -193,6 +193,9 @@ def main():
     catalog = json.loads(CATALOG.read_text())
     OUT.mkdir(parents=True, exist_ok=True)
     for league, url in {**PACKS, **DIRECT}.items():
+        if catalog.get(league, {}).get('localAsset'):
+            print(f'SKIP {league}: curated local artwork', flush=True)
+            continue
         try:
             if league in PACKS:
                 image, member = from_pack(league, url)
