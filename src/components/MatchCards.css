@@ -1,0 +1,134 @@
+/* Scoped to match-list cards only. Static translucent layers give a glass
+   appearance against the black app background, without per-card backdrop
+   blur, persistent compositor layers or animated filters on iOS. */
+.vh-match.im-card.vh-match-glass,
+.vh-match.im-card.vh-match-glass:hover {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.045), transparent 54%),
+    radial-gradient(ellipse at 0% 50%, rgba(var(--card-home-rgb), .23), transparent 57%),
+    radial-gradient(ellipse at 100% 50%, rgba(var(--card-away-rgb), .23), transparent 57%),
+    #171719;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 20px;
+  box-shadow: none;
+  padding: 11px 13px 10px;
+  margin-bottom: 8px;
+  contain-intrinsic-size: auto 146px;
+  transition: none;
+}
+.vh-match.im-card.vh-match-glass:active {
+  border-color: rgba(255,255,255,.22);
+}
+.vh-match.vh-match-glass .im-meta {
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #c6c6ca;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.vh-match.vh-match-glass .im-meta-label {
+  overflow-wrap: anywhere;
+}
+.vh-match.vh-match-glass .vh-match-status {
+  min-height: 20px;
+}
+.vh-match.vh-match-glass .vh-match-status__art {
+  width: clamp(80px, 26vw, 105px);
+  max-height: 21px;
+}
+.vh-match.vh-match-glass .vh-match-status[data-status="live"] .vh-match-status__art {
+  width: 75px;
+}
+.vh-match-glass__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(68px, auto) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+.vh-match-glass__team {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  align-self: stretch;
+  min-width: 0;
+  gap: 5px;
+}
+.vh-match.vh-match-glass .vh-match-glass__team .im-logo,
+.vh-match.vh-match-glass .vh-match-glass__team .im-logo .team-mark {
+  width: 43px;
+  height: 43px;
+  flex: none;
+}
+.vh-match.vh-match-glass .im-name {
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #eeeef0;
+  text-align: center;
+  overflow-wrap: anywhere;
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.vh-match.vh-match-glass .im-name.win { font-weight: 750; }
+.vh-match-glass__center {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-width: 0;
+  padding-bottom: 12px;
+}
+.vh-match.vh-match-glass .im-time {
+  position: static;
+  transform: none;
+  font-size: clamp(23px, 6.6vw, 32px);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  color: #fff;
+  white-space: nowrap;
+}
+.vh-match-glass__score {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.vh-match.vh-match-glass .im-pts {
+  min-width: 0;
+  text-align: center;
+  color: #fff;
+  font-size: clamp(29px, 8vw, 40px);
+  line-height: 1;
+}
+.vh-match.vh-match-glass .im-pts.lose { color: #c1c1c6; }
+.vh-match-glass__colon {
+  color: #ddd;
+  font-size: 22px;
+  font-weight: 650;
+}
+.vh-match.vh-match-glass .vh-match-footer {
+  color: #bfbfc4;
+  border-color: rgba(255,255,255,.10);
+  margin-top: 9px;
+  padding-top: 7px;
+  font-size: 11px;
+  gap: 6px 10px;
+}
+.vh-match.vh-match-glass .vh-details-button {
+  color: #efeff1;
+  font-size: 11px;
+}
+.vh-match.vh-match-glass .vh-sets > span {
+  background: rgba(255,255,255,.075);
+  color: #fff;
+}
+.vh-match.vh-match-glass .vh-sets small { color: #bfbfc4; }
+@media (max-width: 360px) {
+  .vh-match.im-card.vh-match-glass,
+  .vh-match.im-card.vh-match-glass:hover { padding-inline: 10px; }
+  .vh-match-glass__body { gap: 5px; }
+  .vh-match.vh-match-glass .im-name { font-size: 11px; }
+}

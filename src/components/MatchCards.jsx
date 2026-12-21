@@ -9,6 +9,8 @@ import TeamLogo from './TeamLogo.jsx';
 import LeagueMark from './LeagueMark.jsx';
 import MatchStatus from './MatchStatus.jsx';
 import { matchCardMeta } from '../matchCardMeta.js';
+import { matchCardColors } from '../matchCardColors.js';
+import './MatchCards.css';
 import { EmptyState } from './UiPrimitives.jsx';
 
 const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch, showLeagueName = true }) {
@@ -26,25 +28,28 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   const streams = broadcastLinks(match);
   const hasInfo = Boolean(match.round != null || match.venue || channels.length || match.phase || match.match_number || match.term_number || match.source_url);
   const verifiedPlsUrl = /^(https:\/\/www\.tauron(?:1)?liga\.pl\/games\/action\/show\/id\/\d+\/)/.test(match.source_url || '') ? match.source_url : null;
-  return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')}>
+  return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match vh-match-glass ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')} style={matchCardColors(match)}>
     {onOpenMatch && <button className="vh-match-open" type="button" aria-label={'Otwórz mecz: ' + match.home + ' – ' + match.away} onClick={() => onOpenMatch(match)} />}
     <div className="im-meta">
       {meta.length > 0 && <span className="im-meta-label">{meta.join(' · ')}</span>}
       <MatchStatus match={match} todayKey={todayKey} />
     </div>
-    <div className={'im-body ' + (score ? 'has-score' : '')}>
-      <div className="im-row">
+    <div className="vh-match-glass__body">
+      <div className="vh-match-glass__team">
         <TeamLogo name={match.home} logo={logos.get(normalizeName(match.home))} className="im-logo" />
         <span className={'im-name ' + (homeWins ? 'win' : '')}>{match.home}</span>
-        {score && <ScoreValue className={'im-pts ' + (awayWins ? 'lose' : '')} value={match.home_sets ?? '–'} />}
       </div>
-      <div className="im-sep" />
-      <div className="im-row">
+      <div className="vh-match-glass__center">
+        {score ? <div className="vh-match-glass__score" aria-label="Wynik w setach">
+          <ScoreValue className={'im-pts ' + (awayWins ? 'lose' : '')} value={match.home_sets ?? '–'} />
+          <span className="vh-match-glass__colon" aria-hidden="true">:</span>
+          <ScoreValue className={'im-pts ' + (homeWins ? 'lose' : '')} value={match.away_sets ?? '–'} />
+        </div> : <span className="im-time">{match.time || '–:–'}</span>}
+      </div>
+      <div className="vh-match-glass__team">
         <TeamLogo name={match.away} logo={logos.get(normalizeName(match.away))} className="im-logo" />
         <span className={'im-name ' + (awayWins ? 'win' : '')}>{match.away}</span>
-        {score && <ScoreValue className={'im-pts ' + (homeWins ? 'lose' : '')} value={match.away_sets ?? '–'} />}
       </div>
-      {!score && <span className="im-time">{match.time || '–:–'}</span>}
     </div>
     {(score || match.time || hasInfo) && <div className="vh-match-footer">
       <span><Clock3 size={14} /> {match.time || 'Godzina nieustalona'}</span>
