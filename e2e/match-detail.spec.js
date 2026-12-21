@@ -16,6 +16,23 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(detail.locator('[data-court-line="boundary"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
+  const geometry = await detail.locator('.vh-court-drawing').evaluate(svg => {
+    const axis = svg.viewBox.baseVal.width / 2;
+    const corners = role => Array.from(svg.querySelector(`[data-court-line="${role}"]`).points, p => p.x - axis);
+    const centre = svg.querySelector('[data-court-line="centre"]');
+    const net = svg.querySelector('[data-court-net]').getBBox();
+    return {
+      boundary: corners('boundary'), attack: corners('attack'),
+      centre: [centre.x1.baseVal.value - axis, centre.x2.baseVal.value - axis],
+      net: net.x + net.width / 2 - axis
+    };
+  });
+  const [farLeft, farRight, nearRight, nearLeft] = geometry.boundary;
+  expect(farLeft).toBe(-farRight);
+  expect(nearLeft).toBe(-nearRight);
+  expect(geometry.attack).toEqual(geometry.boundary.map(x => x / 3));
+  expect(geometry.centre).toEqual([0, 0]);
+  expect(geometry.net).toBe(0);
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
