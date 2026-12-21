@@ -9,6 +9,8 @@ import unicodedata
 import zipfile
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.parse import urljoin, urlsplit
+from html.parser import HTMLParser
 
 from PIL import Image
 import cairosvg
@@ -92,6 +94,71 @@ def dark_surface_variant(league, image):
     bounds = image.getchannel("A").getbbox()
     return image.crop(bounds) if bounds else image
 
+class HeaderLogos(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.candidates = []
+        self.header = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "header":
+            self.header += 1
+        if tag not in ("img", "source"):
+            return
+        src = attrs.get("src") or attrs.get("data-src") or attrs.get("srcset", "").split(" ")[0]
+        if not src or src.startswith("data:"):
+            return
+        hint = " ".join((src, attrs.get("alt", ""), attrs.get("class", ""))).lower()
+        if "logo" not in hint and "svリーグ" not in hint and "sv.league" not in hint:
+            return
+        if any(s in hint for s in ("partner", "sponsor", "club", "team", "jvl", "vleague_logo", "vleague-logo", "corporate")):
+            return
+        score = 4 * bool(self.header) + 3 * bool(re.search(r"sv[._-]?league|svl|svリーグ", hint)) + 2 * ("logo" in hint)
+        self.candidates.append((score, src))
+
+    def handle_endtag(self, tag):
+        if tag == "header":
+            self.header = max(0, self.header - 1)
+
+def japan_header_mark():
+    """Discover the official site artwork rather than guessing file paths."""
+    candidates = {}
+    for page in ("https://www.svleague.jp/en/", "https://www.svleague.jp/"):
+        try:
+            parser = HeaderLogos()
+            parser.feed(download(page).decode("utf-8", errors="replace"))
+            for score, src in parser.candidates:
+                url = urljoin(page, src)
+                if urlsplit(url).hostname != "www.svleague.jp" or urlsplit(url).scheme != "https":
+                    continue
+                candidates[url] = max(score, candidates.get(url, 0))
+        except Exception as exc:
+            print(f"Japan page: {exc}", flush=True)
+    valid = []
+    for url, score in sorted(candidates.items(), key=lambda item: -item[1])[:20]:
+        print(f"Japan candidate {score}: {url}", flush=True)
+        try:
+            payload = download(url)
+            svg = b"<svg" in payload[:2048]
+            im = raster(payload, ".svg" if svg else ".png")
+            if im.width < 2 * im.height or im.width < 120:
+                continue
+            # The league uses gold in the SV symbol. Reject unrelated marks.
+            thumb = im.copy()
+            thumb.thumbnail((150, 100))
+            gold = sum(1 for r,g,b,a in thumb.getdata() if a > 128 and r > 100 and r >= g >= b and r-b > 25 and g-b > 12)
+            if gold < 15:
+                continue
+            valid.append((score, svg, im.width, url, im))
+            print(f"Japan valid {im.size}: {url}", flush=True)
+        except Exception as exc:
+            print(f"Japan rejected: {exc}", flush=True)
+    if not valid:
+        raise ValueError("no verified horizontal gold SV.LEAGUE logo in official page")
+    _, _, _, url, im = max(valid, key=lambda x: x[:3])
+    return im, url
+
 def from_pack(league, url):
     candidates = []
     with zipfile.ZipFile(io.BytesIO(download(url))) as pack:
@@ -129,6 +196,9 @@ def main():
         try:
             if league in PACKS:
                 image, member = from_pack(league, url)
+            elif league == "japan":
+                image, url = japan_header_mark()
+                member = None
             else:
                 image, member = raster(download(url), ".svg" if url.endswith(".svg") else ".png"), None
             image = dark_surface_variant(league, image)
@@ -140,7 +210,7 @@ def main():
             data = buf.getvalue()
             name = league + "-" + hashlib.sha256(data).hexdigest()[:10] + ".png"
             (OUT / name).write_bytes(data)
-            catalog[league] = {"file": name, "source": url, **({"archiveMember": member} if member else {}), **({"role": "regional"} if league == "pomorska" else {})}
+            catalog[league] = {"file": name, "source": url, **({"archiveMember": member} if member else {}), **({"role": "regional"} if league == "pomorska" else {}), **({"variant": "horizontal"} if league == "japan" else {})}
             print(f"OK {league}: {name} {image.size} {len(data)} bytes", flush=True)
         except Exception as exc:
             print(f"WARNING {league}: {exc}", flush=True)
