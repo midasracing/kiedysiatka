@@ -8,6 +8,7 @@ import { ScoreValue } from './MatchMotion.jsx';
 import TeamLogo from './TeamLogo.jsx';
 import LeagueMark from './LeagueMark.jsx';
 import MatchStatus from './MatchStatus.jsx';
+import { matchCardMeta } from '../matchCardMeta.js';
 import { EmptyState } from './UiPrimitives.jsx';
 
 const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch, showLeagueName = true }) {
@@ -15,6 +16,7 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   const [infoOpen, setInfoOpen] = useState(false);
   const detailsId = useId();
   const infoId = useId();
+  const meta = matchCardMeta(match, showLeagueName);
   const finished = isFinished(match);
   const score = finished || isLive(match);
   const homeWins = score && Number(match.home_sets) > Number(match.away_sets);
@@ -27,7 +29,7 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')}>
     {onOpenMatch && <button className="vh-match-open" type="button" aria-label={'Otwórz mecz: ' + match.home + ' – ' + match.away} onClick={() => onOpenMatch(match)} />}
     <div className="im-meta">
-      {(showLeagueName || match.group) && <span className="im-meta-label">{showLeagueName ? (match.group ? match.group + ' · ' : '') + (match.leagueName || match.competition || 'Siatkówka') : match.group}</span>}
+      {meta.length > 0 && <span className="im-meta-label">{meta.join(' · ')}</span>}
       <MatchStatus match={match} todayKey={todayKey} />
     </div>
     <div className={'im-body ' + (score ? 'has-score' : '')}>

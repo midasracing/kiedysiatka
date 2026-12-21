@@ -55,7 +55,7 @@ body.ios-matches .app{max-width:560px;padding:0 16px 132px;--edge:max(16px,calc(
   color:#0b0c10;background:#fff;border:1px solid #dfe3ea;border-radius:26px;
   padding:14px 18px 16px;margin:0 0 14px;
 }
-.im-meta{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px;font-size:14px;font-weight:500;color:#566680}
+.im-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px;font-size:14px;font-weight:500;color:#566680}
 .im-meta>.im-meta-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .im-meta>.vh-match-status{flex:none;margin-inline-start:auto}
 .im-live{color:var(--red);font-weight:700;letter-spacing:.4px}
