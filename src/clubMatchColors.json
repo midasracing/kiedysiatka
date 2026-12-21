@@ -1,10 +1,599 @@
 {
   "men": {
-    "21": {
-      "color": "#245cae"
+    "2": {
+      "file": "2-2ab34781e6.png",
+      "source": "https://www.tauronliga.pl/dl/724980/inline/scalex=300/673932/aluron_cmc.png",
+      "color": "#26c762"
+    },
+    "3": {
+      "file": "3-e1e04dcaea.png",
+      "source": "https://www.tauronliga.pl/dl/724981/inline/scalex=300/710b9c/asseco_resovia.png",
+      "color": "#c7263a"
+    },
+    "45": {
+      "file": "45-588407a9d7.png",
+      "source": "https://www.tauronliga.pl/dl/724983/inline/scalex=300/f099df/bogdanka_luk.png",
+      "color": "#c7b326"
+    },
+    "24": {
+      "file": "24-8814d060b5.png",
+      "source": "https://www.tauronliga.pl/dl/724986/inline/scalex=300/a6567f/energa_indykpol_azsolsztyn.png",
+      "color": "#c72662"
+    },
+    "78": {
+      "file": "78-718488f6ff.png",
+      "source": "https://www.tauronliga.pl/dl/724987/inline/scalex=300/022b99/energa_trefl_gdansk.png",
+      "color": "#c78a26"
+    },
+    "18": {
+      "file": "18-edd20ce81d.png",
+      "source": "https://www.tauronliga.pl/dl/724988/inline/scalex=300/d12c66/gks_katowice.png",
+      "color": "#26c78a"
+    },
+    "8": {
+      "file": "8-78fdce2b04.png",
+      "source": "https://www.tauronliga.pl/dl/727772/inline/scalex=300/76ca50/jastrzebie_barkom.png",
+      "color": "#c76226"
+    },
+    "71": {
+      "file": "71-b95570797f.png",
+      "source": "https://www.tauronliga.pl/dl/724991/inline/scalex=300/249411/steam_hemarpol.png",
+      "color": "#2662c7"
     },
     "61": {
+      "file": "61-8e734092a0.png",
+      "source": "https://www.tauronliga.pl/dl/724989/inline/scalex=300/9e38f7/pge_giek_skra.png",
       "color": "#e5b900"
+    },
+    "62": {
+      "file": "62-b71d6fdc42.png",
+      "source": "https://www.tauronliga.pl/dl/728192/inline/scalex=300/645501/pge_projekt_warszawa-1.png",
+      "color": "#2662c7"
+    },
+    "93": {
+      "file": "93-0355b3ba3d.png",
+      "source": "https://www.tauronliga.pl/dl/724984/inline/scalex=300/d48f3f/chks_chelm.png",
+      "color": "#26c762"
+    },
+    "28": {
+      "file": "28-05bd0fda35.png",
+      "source": "https://www.tauronliga.pl/dl/728510/inline/scalex=300/524b99/stilon_gorzow.png",
+      "color": "#268ac7"
+    },
+    "21": {
+      "file": "21-850d473ab5.png",
+      "source": "https://www.tauronliga.pl/dl/724993/inline/scalex=300/a6eda7/zaksa.png",
+      "color": "#245cae"
+    },
+    "56": {
+      "file": "56-196562baf7.png",
+      "source": "https://www.tauronliga.pl/dl/724992/inline/scalex=300/3b67c9/slepsk_malow.png",
+      "color": "#2662c7"
+    }
+  },
+  "first": {
+    "95": {
+      "file": "95-aa178cb763.png",
+      "source": "https://www.tauron1liga.pl/dl/724994/inline/scalex=300/e6024d/avia_solar.png",
+      "color": "#263ac7"
+    },
+    "12": {
+      "file": "12-962d46b202.png",
+      "source": "https://www.tauron1liga.pl/dl/733108/inline/scalex=300/e99bc2/bbts_bielsko_biala-1.png",
+      "color": "#c76226"
+    },
+    "16": {
+      "file": "16-815e9c73df.png",
+      "source": "https://www.tauron1liga.pl/dl/724996/inline/scalex=300/dcc344/bks_bydgoszcz.png",
+      "color": "#c73a26"
+    },
+    "86": {
+      "file": "86-bedd56ade4.png",
+      "source": "https://www.tauron1liga.pl/dl/724997/inline/scalex=300/06fc43/cuk_anioly.png",
+      "color": "#268ac7"
+    },
+    "57": {
+      "file": "57-ba1738bf65.png",
+      "source": "https://www.tauron1liga.pl/dl/725744/inline/scalex=300/897f1c/logo_fort_poznan.png",
+      "color": "#2662c7"
+    },
+    "85": {
+      "file": "85-5d304b9c55.png",
+      "source": "https://www.tauron1liga.pl/dl/724998/inline/scalex=300/d412ba/ict_czarni_radom.png",
+      "color": "#268ac7"
+    },
+    "37": {
+      "file": "37-eb0710c2a1.png",
+      "source": "https://www.tauron1liga.pl/dl/724999/inline/scalex=300/18f54c/kks_mickiewicz.png",
+      "color": "#c73a26"
+    },
+    "94": {
+      "file": "94-79bca9dfed.png",
+      "source": "https://www.tauron1liga.pl/dl/725000/inline/scalex=300/d9f9c1/kps_plock.png",
+      "color": "#268ac7"
+    },
+    "39": {
+      "file": "39-616ba370a9.png",
+      "source": "https://www.tauron1liga.pl/dl/725001/inline/scalex=300/6d6273/kps_siedlce.png",
+      "color": "#c7263a"
+    },
+    "89": {
+      "file": "89-0715c7180f.png",
+      "source": "https://www.tauron1liga.pl/dl/725002/inline/scalex=300/ce8896/ks_sparta.png",
+      "color": "#45454b"
+    },
+    "41": {
+      "file": "41-120e0f82a2.png",
+      "source": "https://www.tauron1liga.pl/dl/725003/inline/scalex=300/db0806/lechia_tomaszow_mazowiecki.png",
+      "color": "#c7b326"
+    },
+    "51": {
+      "file": "51-6733ed70d8.png",
+      "source": "https://www.tauron1liga.pl/dl/725004/inline/scalex=300/dfb201/mckis_jaworzno.png",
+      "color": "#2662c7"
+    },
+    "53": {
+      "file": "53-dd756ce66e.png",
+      "source": "https://www.tauron1liga.pl/dl/725005/inline/scalex=300/4b226c/mks_bedzin.png",
+      "color": "#268ac7"
+    },
+    "5": {
+      "file": "5-fc055fa82c.png",
+      "source": "https://www.tauron1liga.pl/dl/725006/inline/scalex=300/c9b01f/pzl_avia_swidnik.png",
+      "color": "#c7b326"
+    },
+    "66": {
+      "file": "66-cb240a35ac.png",
+      "source": "https://www.tauron1liga.pl/dl/725007/inline/scalex=300/f14c12/sms_spala.png",
+      "color": "#c7263a"
+    },
+    "90": {
+      "file": "90-758bb3d537.png",
+      "source": "https://www.tauron1liga.pl/dl/725008/inline/scalex=300/719b59/stal_nysa.png",
+      "color": "#c7b326"
+    }
+  },
+  "second": {
+    "2310122": {
+      "file": "2310122-bd956001b3.png",
+      "source": "https://assets.volleystation.com/website/teams/2248442/badge.png",
+      "color": "#268ac7"
+    },
+    "2103920": {
+      "file": "2103920-211e3365d0.png",
+      "source": "https://assets.volleystation.com/website/teams/2248444/badge.png",
+      "color": "#2662c7"
+    },
+    "2103915": {
+      "file": "2103915-f74256d59b.png",
+      "source": "https://assets.volleystation.com/website/teams/2248450/badge.png",
+      "color": "#c78a26"
+    },
+    "2106699": {
+      "file": "2106699-8a2614adf3.png",
+      "source": "https://assets.volleystation.com/website/teams/2248448/badge.png",
+      "color": "#2662c7"
+    },
+    "2103916": {
+      "file": "2103916-e66ea12de0.png",
+      "source": "https://assets.volleystation.com/website/teams/2248443/badge.png",
+      "color": "#3a26c7"
+    },
+    "2103921": {
+      "file": "2103921-5572483fef.png",
+      "source": "https://assets.volleystation.com/website/teams/2248449/badge.png",
+      "color": "#c76226"
+    },
+    "2232036": {
+      "file": "2232036-490101ef9d.png",
+      "source": "https://assets.volleystation.com/website/teams/2248445/badge.png",
+      "color": "#268ac7"
+    },
+    "2103914": {
+      "file": "2103914-3112ed9f1e.png",
+      "source": "https://assets.volleystation.com/website/teams/2248446/badge.png",
+      "color": "#c7b326"
+    },
+    "2106698": {
+      "file": "2106698-5d493d7cb3.png",
+      "source": "https://assets.volleystation.com/website/teams/2248447/badge.jpg",
+      "color": "#263ac7"
+    },
+    "2103918": {
+      "file": "2103918-7f70a3d8ce.png",
+      "source": "https://assets.volleystation.com/website/teams/2248451/badge.jpeg",
+      "color": "#c7b326"
+    },
+    "2106711": {
+      "file": "2106711-c3557959af.png",
+      "source": "https://assets.volleystation.com/website/teams/2248457/badge.png",
+      "color": "#c72662"
+    },
+    "2232038": {
+      "file": "2232038-86a530bcbf.png",
+      "source": "https://assets.volleystation.com/website/teams/2248456/badge.png",
+      "color": "#45454b"
+    },
+    "2310124": {
+      "file": "2310124-ae73b9a478.png",
+      "source": "https://assets.volleystation.com/website/teams/2248462/badge.jpg",
+      "color": "#c73a26"
+    },
+    "2310123": {
+      "file": "2310123-9475691eae.png",
+      "source": "https://assets.volleystation.com/website/teams/2248459/badge.jpg",
+      "color": "#c7b326"
+    },
+    "2103926": {
+      "file": "2103926-5589fae281.png",
+      "source": "https://assets.volleystation.com/website/teams/2248453/badge.png",
+      "color": "#c7b326"
+    },
+    "2103928": {
+      "file": "2103928-9b1c30f574.png",
+      "source": "https://assets.volleystation.com/website/teams/2248458/badge.png",
+      "color": "#3a26c7"
+    },
+    "2103930": {
+      "file": "2103930-68a613dd1f.png",
+      "source": "https://assets.volleystation.com/website/teams/2248461/badge.png",
+      "color": "#2662c7"
+    },
+    "2103932": {
+      "file": "2103932-7c00d82e50.png",
+      "source": "https://assets.volleystation.com/website/teams/2248454/badge.png",
+      "color": "#268ac7"
+    },
+    "2103925": {
+      "file": "2103925-776044d51d.png",
+      "source": "https://assets.volleystation.com/website/teams/2248455/badge.png",
+      "color": "#c78a26"
+    },
+    "2232037": {
+      "file": "2232037-56530328e3.png",
+      "source": "https://assets.volleystation.com/website/teams/2248460/badge.png",
+      "color": "#c73a26"
+    },
+    "2103927": {
+      "file": "2103927-8e97f4335f.png",
+      "source": "https://assets.volleystation.com/website/teams/2248452/badge.png",
+      "color": "#62c726"
+    },
+    "2233718": {
+      "file": "2233718-b7b1f915f5.png",
+      "source": "https://assets.volleystation.com/website/teams/2248466/badge.png",
+      "color": "#263ac7"
+    },
+    "2103942": {
+      "file": "2103942-7e02227689.png",
+      "source": "https://assets.volleystation.com/website/teams/2248474/badge.png",
+      "color": "#c76226"
+    },
+    "2106727": {
+      "file": "2106727-068f86bdf6.png",
+      "source": "https://assets.volleystation.com/website/teams/2248468/badge.png",
+      "color": "#c76226"
+    },
+    "2110248": {
+      "file": "2110248-16a621c307.png",
+      "source": "https://assets.volleystation.com/website/teams/2248467/badge.jpg",
+      "color": "#263ac7"
+    },
+    "2103943": {
+      "file": "2103943-96b471be7e.png",
+      "source": "https://assets.volleystation.com/website/teams/2248470/badge.png",
+      "color": "#c7263a"
+    },
+    "2103945": {
+      "file": "2103945-e171cae0b4.png",
+      "source": "https://assets.volleystation.com/website/teams/2248463/badge.png",
+      "color": "#c7b326"
+    },
+    "2103940": {
+      "file": "2103940-8abe3b95f0.png",
+      "source": "https://assets.volleystation.com/website/teams/2248469/badge.png",
+      "color": "#c7263a"
+    },
+    "2310125": {
+      "file": "2310125-fdbc549dd1.png",
+      "source": "https://assets.volleystation.com/website/teams/2248464/badge.jpg",
+      "color": "#c7263a"
+    },
+    "2103938": {
+      "file": "2103938-cdffd0bcab.png",
+      "source": "https://assets.volleystation.com/website/teams/2248472/badge.png",
+      "color": "#268ac7"
+    },
+    "2103946": {
+      "file": "2103946-68e84288f2.png",
+      "source": "https://assets.volleystation.com/website/teams/2248473/badge.jpeg",
+      "color": "#268ac7"
+    },
+    "2103913": {
+      "file": "2103913-ed2641a57b.png",
+      "source": "https://assets.volleystation.com/website/teams/2248471/badge.png",
+      "color": "#268ac7"
+    },
+    "2110570": {
+      "file": "2110570-dc45aa8584.png",
+      "source": "https://assets.volleystation.com/website/teams/2248465/badge.png",
+      "color": "#c7b326"
+    },
+    "2310127": {
+      "file": "2310127-942ead93ef.png",
+      "source": "https://assets.volleystation.com/website/teams/2248891/badge.png",
+      "color": "#26c762"
+    },
+    "2103947": {
+      "file": "2103947-bff67107db.png",
+      "source": "https://assets.volleystation.com/website/teams/2248885/badge.png",
+      "color": "#3ac726"
+    },
+    "2106708": {
+      "file": "2106708-e8182b011d.png",
+      "source": "https://assets.volleystation.com/website/teams/2248889/badge.png",
+      "color": "#c73a26"
+    },
+    "2103937": {
+      "file": "2103937-19f5fc1544.png",
+      "source": "https://assets.volleystation.com/website/teams/2248884/badge.png",
+      "color": "#3a26c7"
+    },
+    "2106725": {
+      "file": "2106725-64e6e66875.png",
+      "source": "https://assets.volleystation.com/website/teams/2248890/badge.png",
+      "color": "#2662c7"
+    },
+    "2310126": {
+      "file": "2310126-056611cefa.png",
+      "source": "https://assets.volleystation.com/website/teams/2248888/badge.png",
+      "color": "#c7263a"
+    },
+    "2106707": {
+      "file": "2106707-4533eed9e6.png",
+      "source": "https://assets.volleystation.com/website/teams/2248883/badge.png",
+      "color": "#c76226"
+    },
+    "2103934": {
+      "file": "2103934-be4a7b5c12.png",
+      "source": "https://assets.volleystation.com/website/teams/2248886/badge.png",
+      "color": "#c7263a"
+    },
+    "2103917": {
+      "file": "2103917-b9477d94cf.png",
+      "source": "https://assets.volleystation.com/website/teams/2248882/badge.png",
+      "color": "#268ac7"
+    },
+    "2103936": {
+      "file": "2103936-3b7c360f12.png",
+      "source": "https://assets.volleystation.com/website/teams/2248887/badge.png",
+      "color": "#45454b"
+    },
+    "2111692": {
+      "file": "2111692-9419d77f4b.png",
+      "source": "https://assets.volleystation.com/website/teams/2248498/badge.png",
+      "color": "#c7263a"
+    },
+    "2179028": {
+      "file": "2179028-fc5bc8a23b.png",
+      "source": "https://assets.volleystation.com/website/teams/2248502/badge.png",
+      "color": "#c7263a"
+    },
+    "2310129": {
+      "file": "2310129-28408030b3.png",
+      "source": "https://assets.volleystation.com/website/teams/2248507/badge.jpg",
+      "color": "#c7b326"
+    },
+    "2103955": {
+      "file": "2103955-ba38fba58a.png",
+      "source": "https://assets.volleystation.com/website/teams/2248504/badge.png",
+      "color": "#c73a26"
+    },
+    "2103958": {
+      "file": "2103958-31d2f96a21.png",
+      "source": "https://assets.volleystation.com/website/teams/2248497/badge.png",
+      "color": "#268ac7"
+    },
+    "2310128": {
+      "file": "2310128-b4b3897db1.png",
+      "source": "https://assets.volleystation.com/website/teams/2248506/badge.webp",
+      "color": "#8ac726"
+    },
+    "2103948": {
+      "file": "2103948-3ed67d05f8.png",
+      "source": "https://assets.volleystation.com/website/teams/2248499/badge.png",
+      "color": "#268ac7"
+    },
+    "2103952": {
+      "file": "2103952-f9c68eaed7.png",
+      "source": "https://assets.volleystation.com/website/teams/2248503/badge.png",
+      "color": "#c7b326"
+    },
+    "2103957": {
+      "file": "2103957-977602739c.png",
+      "source": "https://assets.volleystation.com/website/teams/2248501/badge.png",
+      "color": "#c76226"
+    },
+    "2103950": {
+      "file": "2103950-8b451e41a5.png",
+      "source": "https://assets.volleystation.com/website/teams/2248500/badge.png",
+      "color": "#c73a26"
+    },
+    "2232039": {
+      "file": "2232039-d8c8efd5bb.png",
+      "source": "https://assets.volleystation.com/website/teams/2248505/badge.png",
+      "color": "#c7263a"
+    }
+  },
+  "pomorska": {
+    "2103915": {
+      "file": "2103915-f74256d59b.png",
+      "source": "https://assets.volleystation.com/website/teams/2150606/badge.png",
+      "color": "#c78a26"
+    },
+    "2103916": {
+      "file": "2103916-e66ea12de0.png",
+      "source": "https://assets.volleystation.com/website/teams/2122546/badge.png",
+      "color": "#3a26c7"
+    },
+    "2105655": {
+      "file": "2105655-e10d71651a.png",
+      "source": "https://assets.volleystation.com/website/teams/2111974/badge.jpeg",
+      "color": "#268ac7"
+    },
+    "2311550": {
+      "file": "2311550-4379e8a9f8.png",
+      "source": "https://assets.volleystation.com/website/teams/2251680/badge.png",
+      "color": "#263ac7"
+    },
+    "2106697": {
+      "file": "2106697-daff6531d9.png",
+      "source": "https://assets.volleystation.com/website/teams/2114859/badge.png",
+      "color": "#2662c7"
+    },
+    "2234405": {
+      "file": "2234405-97486491d5.png",
+      "source": "https://assets.volleystation.com/website/teams/2150603/badge.png",
+      "color": "#c7263a"
+    },
+    "2106703": {
+      "file": "2106703-68444ab987.png",
+      "source": "https://assets.volleystation.com/website/teams/2114865/badge.jpg",
+      "color": "#c76226"
+    },
+    "2106991": {
+      "file": "2106991-b4de5162b5.png",
+      "source": "https://assets.volleystation.com/website/teams/2116169/badge.jpg",
+      "color": "#c78a26"
+    },
+    "2311549": {
+      "file": "2311549-4777af7544.png",
+      "source": "https://assets.volleystation.com/website/teams/2251679/badge.png",
+      "color": "#c78a26"
+    }
+  },
+  "italy": {
+    "6863": {
+      "file": "6863-9e896efa1c.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
+      "color": "#c7263a"
+    },
+    "6858": {
+      "file": "6858-be0c7f3289.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
+      "color": "#268ac7"
+    },
+    "6859": {
+      "file": "6859-7754ecb888.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
+      "color": "#268ac7"
+    },
+    "6860": {
+      "file": "6860-2c56942765.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
+      "color": "#c7263a"
+    },
+    "6861": {
+      "file": "6861-3a9a1a90b1.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
+      "color": "#c7263a"
+    },
+    "6862": {
+      "file": "6862-2e546b0598.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
+      "color": "#c7b326"
+    },
+    "6866": {
+      "file": "6866-2d60c10f10.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
+      "color": "#c7263a"
+    },
+    "6864": {
+      "file": "6864-c6563ef475.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
+      "color": "#2662c7"
+    },
+    "6865": {
+      "file": "6865-2c95a52998.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
+      "color": "#c7263a"
+    },
+    "6897": {
+      "file": "6897-2d3260d3e7.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
+      "color": "#268ac7"
+    },
+    "6867": {
+      "file": "6867-240b6849d2.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
+      "color": "#268ac7"
+    },
+    "6868": {
+      "file": "6868-a504ef45b5.png",
+      "source": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
+      "color": "#2662c7"
+    }
+  },
+  "japan": {
+    "fkagoshima": {
+      "file": "fkagoshima-8a3c648a88.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/fkagoshima/emblem.png",
+      "color": "#263ac7"
+    },
+    "hiroshima": {
+      "file": "hiroshima-1986c481ae.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/hiroshima/emblem.png",
+      "color": "#c7263a"
+    },
+    "hokkaidoys": {
+      "file": "hokkaidoys-bb5eb499b0.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/hokkaidoys/emblem.png",
+      "color": "#2662c7"
+    },
+    "stingsaichi": {
+      "file": "stingsaichi-0dc50309fe.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/stingsaichi/emblem.png",
+      "color": "#c7263a"
+    },
+    "sakai": {
+      "file": "sakai-70d76a530d.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/sakai/emblem.png",
+      "color": "#c7b326"
+    },
+    "osakab": {
+      "file": "osakab-dd46677a2a.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/osakab/emblem.png",
+      "color": "#2662c7"
+    },
+    "matsumototd": {
+      "file": "matsumototd-233b984076.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/matsumototd/emblem.png",
+      "color": "#c72662"
+    },
+    "suntory": {
+      "file": "suntory-78f29b952d.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/suntory/emblem.png",
+      "color": "#c7263a"
+    },
+    "tokyogb": {
+      "file": "tokyogb-e597f2ff5c.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/tokyogb/emblem.png",
+      "color": "#c7268a"
+    },
+    "trshizuoka": {
+      "file": "trshizuoka-699a798ddc.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/trshizuoka/emblem.png",
+      "color": "#c76226"
+    },
+    "voreas": {
+      "file": "voreas-e343cfb802.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/voreas/emblem.png",
+      "color": "#45454b"
+    },
+    "wdnagoya": {
+      "file": "wdnagoya-ca4f0a68c4.png",
+      "source": "https://www.svleague.jp/files/2026-27/team/wdnagoya/emblem.png",
+      "color": "#c7263a"
     }
   }
 }
