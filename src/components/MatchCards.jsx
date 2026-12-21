@@ -10,7 +10,7 @@ import LeagueMark from './LeagueMark.jsx';
 import MatchStatus from './MatchStatus.jsx';
 import { EmptyState } from './UiPrimitives.jsx';
 
-const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch }) {
+const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compact = false, onOpenMatch, showLeagueName = true }) {
   const [expanded, setExpanded] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
   const detailsId = useId();
@@ -26,7 +26,10 @@ const MatchCard = React.memo(function MatchCard({ match, logos, todayKey, compac
   const verifiedPlsUrl = /^(https:\/\/www\.tauron(?:1)?liga\.pl\/games\/action\/show\/id\/\d+\/)/.test(match.source_url || '') ? match.source_url : null;
   return <article data-match-id={match.id || [match.leagueId, match.date, match.home, match.away].join(':')} className={'im-card vh-match ' + (compact ? 'vh-match-compact' : '') + (onOpenMatch ? ' vh-match-openable' : '')}>
     {onOpenMatch && <button className="vh-match-open" type="button" aria-label={'Otwórz mecz: ' + match.home + ' – ' + match.away} onClick={() => onOpenMatch(match)} />}
-    <div className="im-meta"><span>{match.group ? match.group + ' · ' : ''}{match.leagueName || match.competition || 'Siatkówka'}</span><MatchStatus match={match} todayKey={todayKey} /></div>
+    <div className="im-meta">
+      {(showLeagueName || match.group) && <span className="im-meta-label">{showLeagueName ? (match.group ? match.group + ' · ' : '') + (match.leagueName || match.competition || 'Siatkówka') : match.group}</span>}
+      <MatchStatus match={match} todayKey={todayKey} />
+    </div>
     <div className={'im-body ' + (score ? 'has-score' : '')}>
       <div className="im-row">
         <TeamLogo name={match.home} logo={logos.get(normalizeName(match.home))} className="im-logo" />
@@ -77,7 +80,7 @@ export function MatchGroups({ matches, logos, todayKey = dateKey(NOW()), emptyMe
     {group.matches.map((match, index) => <React.Fragment key={group.league.id + ':' + (match.id ?? [match.date, match.time || '', match.home, match.away].join('|'))}>
       {showDates && (index === 0 || match.date !== group.matches[index - 1].date) &&
         <h3 className="vh-match-date-heading" data-match-date={feedDateKey(match.date)}>{formatMatchDate(match.date)}</h3>}
-      <MatchCard todayKey={todayKey} match={match} logos={logos} compact={compact} onOpenMatch={onOpenMatch} />
+      <MatchCard todayKey={todayKey} match={match} logos={logos} compact={compact} onOpenMatch={onOpenMatch} showLeagueName={!showLeagueHeading} />
     </React.Fragment>)}
   </section>)}</div>;
 }

@@ -21,3 +21,14 @@ test('league marks do not have added background tiles', () => {
   const css = readFileSync('src/components/LeagueMark.css', 'utf8');
   assert.doesNotMatch(css, /background(?:-color)?\s*:\s*(?:#fff\b|#ffffff\b|white\b)/i);
 });
+
+test('grouped match cards do not repeat the league heading', () => {
+  const code = readFileSync('src/components/MatchCards.jsx', 'utf8');
+  assert.match(code, /showLeagueName=\{!showLeagueHeading\}/);
+  assert.match(code, /\(showLeagueName \|\| match\.group\)/);
+  assert.match(code, /showLeagueName = true/);
+});
+test('SuperLega has a readable name alongside its official mark', () => {
+  const code = readFileSync('src/components/LeagueMark.jsx', 'utf8');
+  assert.match(code, /const showName = regional \|\| league\.id === 'italy'/);
+});

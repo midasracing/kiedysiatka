@@ -36,3 +36,16 @@
   font-size: 19px;
   line-height: 1.15;
 }
+
+/* SuperLega's official tall crest needs a readable name alongside it.
+   The Japanese official horizontal mark has a smaller native raster. */
+.im-league [data-league-mark="italy"] .vh-league-mark-name {
+  font-size: 22px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.im-league [data-league-mark="japan"] .vh-league-mark {
+  width: auto;
+  height: 34px;
+  max-width: 150px;
+}

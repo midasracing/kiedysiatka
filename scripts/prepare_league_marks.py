@@ -24,7 +24,7 @@ DIRECT = {
     "second": "https://assets.volleystation.com/website/branding/website/13/logo_horizontal.svg",
     "pomorska": "https://assets.volleystation.com/website/branding/website/216/logo_horizontal.png",
     "italy": "https://images.volleyballworld.com/image/upload/t_q_eco/v1726058387/assets/competition-logos/Super%20Lega/CREDEM-SUPERLEGA-logo-squared.png",
-    "japan": "https://www.svleague.jp/ext/userfiles_2018/topics/news/2023-24/VLEAGUE%20REBORN/%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AD%E3%82%B4.png",
+    "japan": "https://www.svleague.jp/common/img/cmn/img_headLogo_svl.png",
 }
 
 def download(url):
@@ -60,13 +60,14 @@ def dark_surface_variant(league, image):
         return image
     image = image.convert("RGBA")
     width, height = image.size
+    has_transparency = image.getchannel("A").getextrema()[0] < 255
     pixels = image.load()
     for y in range(height):
         for x in range(width):
             r, g, b, a = pixels[x, y]
             if not a:
                 continue
-            if league in ("japan", "pomorska"):
+            if league in ("japan", "pomorska") and not has_transparency:
                 # The supplied backgrounds are neutral white. Keep coloured
                 # areas intact and preserve antialiasing at near-white edges.
                 delta = 255 - min(r, g, b)
@@ -77,7 +78,7 @@ def dark_surface_variant(league, image):
                     coverage = delta / 55
                     r, g, b = [max(0, min(255, round(255 - (255 - v) / coverage))) for v in (r, g, b)]
                     a = round(a * coverage)
-            if league == "japan" and max(r, g, b) - min(r, g, b) < 30 and max(r, g, b) < 220:
+            if league == "japan" and max(r, g, b) - min(r, g, b) < 30:
                 # Official dark wordmark, adapted for a black surface.
                 r = g = b = 255
             if league in ("men", "first") and x > width * .45:
@@ -131,6 +132,8 @@ def main():
             else:
                 image, member = raster(download(url), ".svg" if url.endswith(".svg") else ".png"), None
             image = dark_surface_variant(league, image)
+            if league == "japan" and image.width < image.height * 2:
+                raise ValueError("expected official horizontal SV.LEAGUE header mark")
             image.thumbnail((720, 400), Image.Resampling.LANCZOS)
             buf = io.BytesIO()
             image.save(buf, format="PNG", optimize=True)
