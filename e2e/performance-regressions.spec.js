@@ -70,7 +70,11 @@ test('a fast failing logo keeps its initials and a new logo can load after refre
   await expect(row.locator('img')).toHaveAttribute('src', logo);
   await expect.poll(() => row.locator('img').evaluate(image => image.naturalWidth)).toBe(40);
   await expect(row.locator('.team-mark')).toHaveCount(0);
-  await expect(row.locator('img')).toHaveCSS('filter', /grayscale\(1\)/);
+  await expect(row.locator('img')).toHaveCSS('filter', /ks-crest-white/);
+  await expect(page.locator('filter#ks-crest-white')).toHaveCount(1);
+  await expect(page.locator('filter#ks-crest-white-reversed')).toHaveCount(1);
+  await expect(page.locator('filter#ks-crest-white feComposite')).toHaveAttribute('in2', 'SourceAlpha');
+  await expect(page.getByRole('img', { name: 'Kiedy Siatka?' })).toHaveCount(0);
 });
 
 test('resizing the viewport preserves the selected league and its centered position', async ({ page }) => {

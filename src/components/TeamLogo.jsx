@@ -7,6 +7,6 @@ export default memo(function TeamLogo({ name, logo, className = '' }) {
   // Near-black source artwork needs reversed luminance to read on black.
   const darkCrest = /bogdanka/i.test(name || '');
   return <span className={'vh-team-logo ' + className} data-crest-tone={darkCrest ? 'dark' : undefined}>
-    {logo && failedSource !== source ? <img src={logo} alt="" loading="lazy" onError={() => setFailedSource(source)} /> : <span className="team-mark" aria-hidden="true">{initials || '?'}</span>}
+    {logo && failedSource !== source ? <img src={logo} alt="" loading="lazy" decoding="async" onError={() => setFailedSource(source)} /> : <span className="team-mark" aria-hidden="true">{initials || '?'}</span>}
   </span>;
 });

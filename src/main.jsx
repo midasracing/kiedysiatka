@@ -6,6 +6,7 @@ import { NOW } from './dateUtils.js';
 import useToday from './useToday.js';
 import { sameName } from './nameUtils.js';
 import BrandSignature from './components/BrandSignature.jsx';
+import CrestInk from './components/CrestInk.jsx';
 import StartupEntrance from './components/StartupEntrance.jsx';
 import BottomNav from './components/BottomNav.jsx';
 import PageStage from './components/PageStage.jsx';
@@ -164,6 +165,7 @@ function App() {
   }
   return <MotionEnabled.Provider value={!reducedMotion && !startup}><div className="vh-app" id="ios-matches" data-page={page}
     data-competition-picker={page === 'competitions' && !selectedLeague ? 'true' : undefined}>
+    <CrestInk />
     {page !== 'competitions' && page !== 'favorites' && <div className="vh-floating-head" aria-label="Nagłówek Kiedy Siatka?">
       <BrandSignature />
       {page === 'home' && <h2 className="vh-home-heading">{matches.some(match => feedDateKey(match.date) === todayKey) ? 'Dzisiaj' : 'Najbliższe mecze'}</h2>}
