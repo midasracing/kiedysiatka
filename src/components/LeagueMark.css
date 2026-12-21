@@ -1,0 +1,12 @@
+/* Official league identity replaces the heading's flag and text. */
+.im-league .vh-league-mark {
+  display: block;
+  width: auto;
+  height: 48px;
+  max-width: min(230px, 72%);
+  object-fit: contain;
+  object-position: left center;
+  flex: 0 1 auto;
+}
+.im-league .vh-league-mark-name { min-width: 0; }
+.im-league .vh-count { flex: 0 0 auto; }

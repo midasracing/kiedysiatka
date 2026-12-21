@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
+test('league heading contains no flag emoji and uses official identity', () => {
+  const code = readFileSync('src/components/MatchCards.jsx', 'utf8');
+  assert.match(code, /<LeagueMark league=\{group.league\}/);
+  assert.doesNotMatch(code, /im-flag|league\.flag|[\u{1F1E6}-\u{1F1FF}]/u);
+});
+test('local league marks have content-versioned filenames', () => {
+  const catalog = JSON.parse(readFileSync('src/leagueMarks.json'));
+  for (const [id, entry] of Object.entries(catalog)) {
+    if (!entry.file) continue;
+    const bytes = readFileSync('public/league-marks/' + entry.file);
+    assert.equal(entry.file, id + '-' + createHash('sha256').update(bytes).digest('hex').slice(0,10) + '.png');
+  }
+});

@@ -6,6 +6,7 @@ import { broadcastLinks } from '../broadcasts.js';
 import { AnimatedSets } from './ScheduleMotion.jsx';
 import { ScoreValue } from './MatchMotion.jsx';
 import TeamLogo from './TeamLogo.jsx';
+import LeagueMark from './LeagueMark.jsx';
 import MatchStatus from './MatchStatus.jsx';
 import { EmptyState } from './UiPrimitives.jsx';
 
@@ -72,7 +73,7 @@ export function MatchGroups({ matches, logos, todayKey = dateKey(NOW()), emptyMe
   if (!matches.length) return <EmptyState title="Brak meczów" message={emptyMessage || 'Na razie nie ma spotkań spełniających te kryteria.'} />;
   const groups = LEAGUES.map(league => ({ league, matches: matches.filter(match => match.leagueId === league.id) })).filter(group => group.matches.length);
   return <div className="vh-match-groups">{groups.map(group => <section key={group.league.id}>
-    {showLeagueHeading && <h3 className="im-league"><span className="im-flag">{group.league.flag || '🇵🇱'}</span>{group.league.short}<span className="vh-count">{group.matches.length}</span></h3>}
+    {showLeagueHeading && <h3 className="im-league"><LeagueMark league={group.league} /><span className="vh-count">{group.matches.length}</span></h3>}
     {group.matches.map((match, index) => <React.Fragment key={group.league.id + ':' + (match.id ?? [match.date, match.time || '', match.home, match.away].join('|'))}>
       {showDates && (index === 0 || match.date !== group.matches[index - 1].date) &&
         <h3 className="vh-match-date-heading" data-match-date={feedDateKey(match.date)}>{formatMatchDate(match.date)}</h3>}
