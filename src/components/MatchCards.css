@@ -34,13 +34,6 @@
 .vh-match.vh-match-glass .vh-match-status {
   min-height: 20px;
 }
-.vh-match.vh-match-glass .vh-match-status__art {
-  width: clamp(80px, 26vw, 105px);
-  max-height: 21px;
-}
-.vh-match.vh-match-glass .vh-match-status[data-status="live"] .vh-match-status__art {
-  width: 75px;
-}
 .vh-match-glass__body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(68px, auto) minmax(0, 1fr);
