@@ -17,22 +17,26 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
   await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
   const geometry = await detail.locator('.vh-court-drawing').evaluate(svg => {
-    const axis = svg.viewBox.baseVal.width / 2;
-    const corners = role => Array.from(svg.querySelector(`[data-court-line="${role}"]`).points, p => p.x - axis);
-    const centre = svg.querySelector('[data-court-line="centre"]');
-    const net = svg.querySelector('[data-court-net]').getBBox();
+    const line = node => [node.x1.baseVal.value, node.y1.baseVal.value, node.x2.baseVal.value, node.y2.baseVal.value];
+    const corners = role => Array.from(svg.querySelector(`[data-court-line="${role}"]`).points, p => p.x);
     return {
       boundary: corners('boundary'), attack: corners('attack'),
-      centre: [centre.x1.baseVal.value - axis, centre.x2.baseVal.value - axis],
-      net: net.x + net.width / 2 - axis
+      centre: line(svg.querySelector('[data-court-line="centre"]')),
+      posts: Array.from(svg.querySelectorAll('[data-court-net] line'), line)
     };
   });
-  const [farLeft, farRight, nearRight, nearLeft] = geometry.boundary;
-  expect(farLeft).toBe(-farRight);
-  expect(nearLeft).toBe(-nearRight);
-  expect(geometry.attack).toEqual(geometry.boundary.map(x => x / 3));
-  expect(geometry.centre).toEqual([0, 0]);
-  expect(geometry.net).toBe(0);
+  const [far, back, near, front] = geometry.centre;
+  expect(far).toBeGreaterThan(near);
+  const midpoints = [far, far, near, near];
+  const offsets = geometry.boundary.map((x, i) => x - midpoints[i]);
+  expect(offsets[0]).toBe(-offsets[1]);
+  expect(offsets[2]).toBe(-offsets[3]);
+  expect(geometry.attack).toEqual(offsets.map((dx, i) => midpoints[i] + dx / 3));
+  expect(geometry.posts).toHaveLength(2);
+  for (const [x, y, topX] of geometry.posts) {
+    expect(topX).toBe(x);
+    expect(x).toBeCloseTo(far + (near - far) * (y - back) / (front - back));
+  }
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);

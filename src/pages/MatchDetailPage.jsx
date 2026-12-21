@@ -6,9 +6,9 @@ import TeamLogo from '../components/TeamLogo.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
-// Court, net and rally share a single sightline at x = 200.
+// Every depth line uses the same projection. Centre x = 200 - (y - 90) / 4.
 const Court = memo(function Court() {
-  return <svg className="vh-court-drawing" viewBox="0 0 400 134" aria-hidden="true" focusable="false">
+  return <svg className="vh-court-drawing" viewBox="0 18 400 116" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="court-apron" x2="0" y2="1">
         <stop stopColor="#28516b" />
@@ -27,38 +27,27 @@ const Court = memo(function Court() {
         <stop offset=".5" stopColor="#92dbf1" />
         <stop offset="1" stopColor="#386587" />
       </linearGradient>
-      <pattern id="court-mesh" width="3" height="4" patternUnits="userSpaceOnUse" x="198.5">
-        <path d="M0 0H3V4" fill="none" stroke="#fff" strokeWidth=".8" />
-      </pattern>
     </defs>
-    <path fill="#091427" d="M5 122H395V125Q395 130 389 130H11Q5 130 5 125Z" />
-    <path fill="url(#court-apron)" stroke="url(#court-rim)" strokeWidth=".7"
-      d="M36 61H364Q369 61 371 66L394 119Q397 126 389 126H11Q3 126 6 119L29 66Q31 61 36 61Z" />
-    {/* Each attack line is one third of the way from the centre to the end line. */}
-    <g stroke="#e0faff" strokeWidth="1.25" strokeLinejoin="round">
-      <polygon data-court-line="boundary" fill="url(#court-floor)" points="50,66 350,66 374,118 26,118" />
-      <polygon data-court-line="attack" fill="url(#court-front)" points="150,66 250,66 258,118 142,118" />
-      <line data-court-line="centre" x1="200" y1="66" x2="200" y2="118" />
-    </g>
-    {/* Viewed end-on, the net widens equally on both sides towards the near post. */}
-    <g data-court-net="" fill="#11253c" strokeLinecap="round">
-      <path d="M200 62V34M200 88V122" stroke="#eefaff" strokeWidth="2.4" />
-      <path id="court-net" d="M198.5 34H201.5L204 88H196Z" />
-      <use href="#court-net" fill="url(#court-mesh)" stroke="#eafaff" strokeWidth="1" />
-      <path d="M196 88H204M198 34H202" stroke="#fff" strokeWidth="2" />
-      <path d="M200 101V121" stroke="#11253c" strokeWidth="4" />
-    </g>
-    {/* Decorative rally motif, independent of possession and match data. */}
-    <path d="M96 94Q200 -70 304 94" fill="none" stroke="#ffd183" strokeWidth="3"
-      strokeDasharray=".5 6" strokeLinecap="round" />
-    <g transform="translate(200 12) rotate(-22)">
-      <circle r="9" fill="#ffcf48" stroke="#fff" strokeWidth="1.2" />
-      <path id="ball-panel" d="M0 0Q-3 -4 0 -8.7Q3 -8 5 -7Q1 -6 0 0" fill="#173970" />
-      <use href="#ball-panel" transform="rotate(120)" />
-      <use href="#ball-panel" transform="rotate(240)" />
+    <g transform="translate(9 0)">
+      <path fill="#091427" d="M5 122H377V125Q377 130 371 130H11Q5 130 5 125Z" />
+      <path fill="url(#court-apron)" stroke="url(#court-rim)" strokeWidth=".7"
+        d="M48 58H368Q373 58 374 63L376 119Q378 126 371 126H11Q3 126 6 119L41 63Q44 58 48 58Z" />
+      {/* Each attack line is one third of the way from the centre to the end line. */}
+      <g stroke="#e0faff" strokeWidth="1.25" strokeLinejoin="round">
+        <polygon data-court-line="boundary" fill="url(#court-floor)" points="54,62 360,62 367,118 19,118" />
+        <polygon data-court-line="attack" fill="url(#court-front)" points="156,62 258,62 251,118 135,118" />
+        <line data-court-line="centre" x1="207" y1="62" x2="193" y2="118" />
+      </g>
+      <g data-court-net="" strokeLinecap="round">
+        <line x1="208" y1="58" x2="208" y2="27" stroke="#d8eff8" strokeWidth="2" />
+        <path d="M208 27L192 86V101L208 40Z" fill="#081826" fillOpacity=".75" stroke="#c7e4f1" strokeWidth=".7" />
+        <path d="M208 33.5L192 93.5M204 42V55M200 57V70M196 72V86" stroke="#dcecf4" strokeWidth=".65" />
+        <path d="M208 27L192 86" stroke="#fff" strokeWidth="1.8" />
+        <line x1="192" y1="122" x2="192" y2="86" stroke="#eefaff" strokeWidth="2.4" />
+      </g>
     </g>
     {[76, 324].map(x => <g key={x} transform={`translate(${x} 94)`}>
-      <path d={x === 76 ? "M0 -88V0H20" : "M0 -88V0H-20"} stroke="white" opacity=".8" fill="none" />
+      <path d="M0 -69V0" stroke="white" opacity=".8" fill="none" />
       <ellipse rx="12" ry="5" fill="#041327" opacity=".35" />
       <ellipse rx="7" ry="3" fill={x === 76 ? 'rgb(var(--match-home-rgb))' : 'rgb(var(--match-away-rgb))'} stroke="#fff" />
     </g>)}
