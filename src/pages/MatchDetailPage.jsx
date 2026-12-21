@@ -5,35 +5,43 @@ import { broadcastLinks } from '../broadcasts.js';
 import TeamLogo from '../components/TeamLogo.jsx';
 import './MatchDetailPage.css';
 
-// Static vector court. The long axis runs left–right, with a shallow
-// perspective and a slightly oblique net so both halves remain visible.
-// No WebGL, canvas, animation loop, or simulated player positions.
+// Low-angle broadcast court: one consistent projected plane, with an
+// 18 x 9 playing rectangle, 3 m attack lines and a net anchored to its
+// centre line. Static SVG artwork, independent of the score and entrance.
 const Court = memo(function Court() {
-  const mesh = Array.from({ length: 10 }, (_, i) => {
-    const t = (i + 1) / 11;
-    const x = 218 - 20 * t;
-    const y = 31 + 96 * t;
-    return <path key={i} d={`M${x} ${y}v36`} />;
+  // Both edges of the net are projected between the same two posts.
+  const mesh = Array.from({ length: 11 }, (_, i) => {
+    const t = (i + 1) / 12;
+    const x = 218 - 28 * t;
+    const y = 39 + 76 * t;
+    return <path key={i} d={`M${x} ${y}v${17 + 5 * t}`} />;
   });
-  return <svg className="vh-court-drawing" viewBox="0 0 400 220" aria-hidden="true" focusable="false">
-    <path d="M66 103 368 103 394 207 5 207Z" fill="#42100e" />
-    <path d="M74 107 363 107 383 196 17 196Z" fill="#962e26" />
-    <path d="M74 107 218.5 107 200 196 17 196Z" fill="#a53429" />
-    <path d="M5 207 394 207 394 213 5 213Z" fill="#2b0a09" />
-    <g fill="none" stroke="#f6eee5" strokeWidth="1.6" strokeLinejoin="round">
-      <path d="M74 107 363 107 383 196 17 196Z"/>
-      <path d="M170.3 107 139 196M266.7 107 261 196M218.5 107 200 196"/>
+  return <svg className="vh-court-drawing" viewBox="0 16 400 174" aria-hidden="true" focusable="false">
+    {/* A shallow, rounded platform with a visible front and side edge. */}
+    <path d="M58 78H374Q379 78 381 84L393 173Q395 183 385 185H15Q5 185 5 176L52 85Q54 78 58 78Z" fill="#432322" />
+    <path d="M58 75H374Q378 75 380 81L391 169Q393 176 384 177H15Q5 177 9 169L52 82Q54 75 58 75Z" fill="#75514a" />
+    <path d="M60 79H373L386 170H14Z" fill="#68423c" />
+    {/* Muted sports-floor colour; the perimeter remains a separate free zone. */}
+    <path d="M72 88H360L363 166H21Z" fill="#ae5741" />
+    <path d="M72 88H216L192 166H21Z" fill="#b76049" />
+    <g fill="none" stroke="#f8eee0" strokeWidth="1.45" strokeLinejoin="round">
+      <path data-court-line="boundary" d="M72 88H360L363 166H21Z" />
+      <path data-court-line="attack" d="M168 88L135 166M264 88L249 166" />
+      <path data-court-line="centre" d="M216 88L192 166" />
     </g>
-    <path d="M218 31 198 127 198 163 218 67Z" fill="#170c0c" fillOpacity=".42" />
-    <g fill="none" stroke="#f6eee5" strokeWidth=".55" opacity=".55">
+    {/* Rear and front posts extend beyond the sidelines, never float above them. */}
+    <path d="M218 83V37" stroke="#d4cbc0" strokeWidth="2.8" strokeLinecap="round" />
+    <path d="M218 39L190 115L190 137L218 56Z" fill="#211614" fillOpacity=".42" />
+    <g fill="none" stroke="#f3e8d9" strokeWidth=".6" opacity=".67">
       {mesh}
-      <path d="M218 40 198 136M218 49 198 145M218 58 198 154"/>
+      <path d="M218 44.7L190 122.3M218 50.3L190 129.7" />
     </g>
-    <g stroke="#f6eee5" fill="none" strokeLinecap="round">
-      <path d="M218 107V28M198 196V124" strokeWidth="2.4"/>
-      <path d="M218 31 198 127" strokeWidth="2.6"/>
-      <path d="M218 67 198 163" strokeWidth=".8"/>
+    <g fill="none" strokeLinecap="round">
+      <path d="M218 39L190 115" stroke="#fff5e7" strokeWidth="2.7" />
+      <path d="M218 56L190 137" stroke="#e1d5c6" strokeWidth="1" />
+      <path d="M190 172V112" stroke="#e9dfd4" strokeWidth="3.1" />
     </g>
+    <path d="M190 172L198 172" stroke="#412522" strokeWidth="1.2" strokeLinecap="round" />
   </svg>;
 });
 function Team({ name, logo }) {

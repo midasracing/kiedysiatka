@@ -13,6 +13,9 @@ test('home card opens a court page, supports back and a direct match URL', async
   const detail = page.getByRole('main', { name: 'Strona meczu' });
   await expect(detail).toBeVisible();
   await expect(detail.locator('.vh-court-drawing')).toBeVisible();
+  await expect(detail.locator('.vh-court-drawing')).toHaveAttribute('viewBox', '0 16 400 174');
+  await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
+  await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   await expect(detail.locator('.vh-match-detail__floor-score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
