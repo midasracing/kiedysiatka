@@ -9,6 +9,8 @@ export function localizeLogos(feed, leagueId) {
   const base = (import.meta.env?.BASE_URL ?? './') + 'logos/' + leagueId + '/';
   for (const roster of leagueId === 'second' ? feed.groups : [feed]) {
     for (const team of roster.teams) {
+      // Keep the official colour source separate from the curated white mark.
+      if (typeof team.logo === 'string' && /^https:\/\/(?:www\.tauron(?:1)?liga\.pl|assets\.volleystation\.com|images\.volleyballworld\.com|www\.svleague\.jp)\//.test(team.logo)) team.originalLogo = team.logo;
       const version = catalog && Object.hasOwn(catalog, team.id) && catalog[team.id];
       team.logo = version ? base + team.id + '-' + version + '.png' : '';
     }

@@ -1,8 +1,9 @@
-import { memo } from 'react';
+import { memo, useState } from 'react';
 import { ChevronLeft, ArrowUpRight } from 'lucide-react';
-import { feedDateKey, fromKey, isFinished, isLive, normalizeName } from '../data.js';
+import { feedDateKey, fromKey, isFinished, isLive } from '../data.js';
 import { broadcastLinks } from '../broadcasts.js';
 import TeamLogo from '../components/TeamLogo.jsx';
+import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
 // Low-angle broadcast court: one consistent projected plane, with an
@@ -44,9 +45,13 @@ const Court = memo(function Court() {
     <path d="M190 172L198 172" stroke="#412522" strokeWidth="1.2" strokeLinecap="round" />
   </svg>;
 });
-function Team({ name, logo }) {
+function Team({ club }) {
+  const { name, logo, fallback } = club;
+  const [failed, setFailed] = useState(null);
   return <div className="vh-match-detail__team">
-    <TeamLogo name={name} logo={logo} />
+    {logo && failed !== logo
+      ? <span className="vh-team-logo"><img key={logo} src={logo} alt="" decoding="async" onError={() => setFailed(logo)} /></span>
+      : <TeamLogo name={name} logo={fallback} />}
     <strong>{name}</strong>
   </div>;
 }
@@ -57,7 +62,7 @@ function statusLabel(match, todayKey) {
   return 'Zaplanowany';
 }
 const displayScore = value => value == null || value === '' ? '–' : String(value);
-export default function MatchDetailPage({ match, logos, todayKey, loading, onBack }) {
+export default function MatchDetailPage({ match, roster = [], logos, todayKey, loading, onBack }) {
   const date = match && fromKey(feedDateKey(match.date));
   const live = match && isLive(match);
   const finished = match && isFinished(match);
@@ -67,7 +72,11 @@ export default function MatchDetailPage({ match, logos, todayKey, loading, onBac
   const channels = Array.isArray(match?.broadcast) ? match.broadcast : match?.broadcast ? [match.broadcast] : [];
   const venue = [match?.venue?.name, match?.venue?.city].filter(Boolean).join(' · ');
   const info = Boolean(venue || channels.length || match?.round != null || match?.phase || streams.length);
-  return <main id="match-content" className="vh-match-detail" aria-label="Strona meczu">
+  const home = matchClub(match, roster, 'home', logos);
+  const away = matchClub(match, roster, 'away', logos);
+  return <main id="match-content" className="vh-match-detail" aria-label="Strona meczu"
+    style={match ? { '--match-home-rgb': home.rgb, '--match-away-rgb': away.rgb } : undefined}
+    data-club-colors={match ? 'true' : undefined}>
     <header className="vh-match-detail__header">
       <button type="button" className="vh-match-detail__back" onClick={onBack} aria-label="Wróć do meczów"><ChevronLeft size={24} aria-hidden="true"/> Mecze</button>
       {match && <span className="vh-match-detail__league">{match.leagueName || match.competition}</span>}
@@ -80,8 +89,8 @@ export default function MatchDetailPage({ match, logos, todayKey, loading, onBac
         </div>
         {!scored && <h1 className="vh-match-detail__kickoff">{match.time || '–:–'}</h1>}
         <div className="vh-match-detail__teams">
-          <Team name={match.home} logo={logos.get(normalizeName(match.home))}/>
-          <Team name={match.away} logo={logos.get(normalizeName(match.away))}/>
+          <Team club={home}/>
+          <Team club={away}/>
         </div>
         <div className="vh-match-detail__court">
           <Court />

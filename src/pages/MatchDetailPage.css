@@ -144,3 +144,27 @@
   from { transform: translateY(6px); opacity: 0; }
   to { transform: none; opacity: 1; }
 }
+
+/* Only the match destination has club colour. The background is one static
+   paint, fading to black before the information section. No logo filters,
+   animation of gradients, backdrop blur or canvas readback. */
+.vh-match-detail[data-club-colors="true"] { position: relative; isolation: isolate; }
+.vh-match-detail[data-club-colors="true"]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 0;
+  left: -20px;
+  right: -20px;
+  height: clamp(330px, 105vw, 560px);
+  background:
+    linear-gradient(180deg, transparent 10%, rgba(0,0,0,.2) 47%, #000 100%),
+    radial-gradient(ellipse at 0% 12%, rgba(var(--match-home-rgb), .68) 0%, rgba(var(--match-home-rgb), .36) 30%, transparent 65%),
+    radial-gradient(ellipse at 100% 12%, rgba(var(--match-away-rgb), .68) 0%, rgba(var(--match-away-rgb), .36) 30%, transparent 65%);
+}
+.vh-match-detail[data-club-colors="true"] .vh-match-detail__header { border-color: rgba(255,255,255,.16); }
+.vh-match-detail[data-club-colors="true"] .vh-match-detail__meta { color: #e0dcd7; }
+@media (max-width: 390px) {
+  .vh-match-detail[data-club-colors="true"]::before { left: -14px; right: -14px; }
+}

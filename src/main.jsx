@@ -212,7 +212,7 @@ function App() {
       </TabPanel>)}
     </PageStage>
     </div>
-    {matchKey && <MatchDetailPage key={matchKey} match={detailMatch} logos={logos} todayKey={todayKey} loading={loading} onBack={closeMatch} />}
+    {matchKey && <MatchDetailPage key={matchKey} match={detailMatch} roster={feeds[detailMatch?.leagueId]?.teams || []} logos={logos} todayKey={todayKey} loading={loading} onBack={closeMatch} />}
     {startup && !matchKey && <StartupEntrance enabled={!reducedMotion && page === startupPage.current} onComplete={finishStartup} />}
     {!matchKey && createPortal(<BottomNav active={page} onNavigate={navigate} />, document.body)}
   </div></MotionEnabled.Provider>;

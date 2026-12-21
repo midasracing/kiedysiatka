@@ -6,6 +6,7 @@ on:
     workflows:
       - "Refresh TAURON data"
       - "Update Italian and Japanese volleyball"
+      - "Prepare match club colours"
     types: [completed]
   workflow_dispatch:
 permissions:
