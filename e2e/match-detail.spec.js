@@ -12,28 +12,11 @@ test('home card opens a court page, supports back and a direct match URL', async
   await page.getByRole('button', { name: 'Otwórz mecz: ZAKSA – Skra' }).click();
   const detail = page.getByRole('main', { name: 'Strona meczu' });
   await expect(detail).toBeVisible();
-  await expect(detail.locator('.vh-court-drawing')).toBeVisible();
-  await expect(detail.locator('[data-court-line="boundary"]')).toHaveCount(1);
-  await expect(detail.locator('[data-court-line="attack"]')).toHaveCount(1);
-  await expect(detail.locator('[data-court-line="centre"]')).toHaveCount(1);
-  const geometry = await detail.locator('.vh-court-drawing').evaluate(svg => {
-    const slope = (a, b) => (b.x - a.x) / (b.y - a.y);
-    const edges = [...svg.querySelectorAll('polygon')].flatMap(shape => {
-      const [a, b, c, d] = Array.from(shape.points);
-      return shape.closest('[data-court-net]')
-        ? [slope(a, b), slope(d, c)] : [slope(a, d), slope(b, c)];
-    });
-    const lines = [...svg.querySelectorAll('line')].map(line =>
-      slope(line.getPointAtLength(0), line.getPointAtLength(line.getTotalLength())));
-    const posts = [...svg.querySelectorAll('[data-post]')].map(post => post.points[0]);
-    const centre = svg.querySelector('[data-court-line="centre"]');
-    return { edges, lines, alignment: slope(posts[0], centre.getPointAtLength(centre.getTotalLength())) };
-  });
-  expect(geometry.edges).toHaveLength(10);
-  expect(geometry.lines).toHaveLength(3);
-  for (const slope of [...geometry.edges, ...geometry.lines, geometry.alignment]) {
-    expect(slope).toBeCloseTo(-1 / 3, 4);
-  }
+  const arena = detail.locator('img.vh-match-detail__court');
+  await expect(arena).toBeVisible();
+  await expect(arena).toHaveAttribute('alt', '');
+  await arena.evaluate(img => img.decode());
+  expect(await arena.evaluate(img => img.naturalWidth / img.naturalHeight)).toBeCloseTo(3);
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
@@ -92,12 +75,13 @@ test('portrait scoreboard and clubs stay aligned over a full-width court', async
   for (const width of [320, 375, 390, 393, 430]) {
     await page.setViewportSize({ width, height: 844 });
     const [home, score, away, court] = await hero.evaluate(section =>
-      [...section.querySelectorAll('.vh-team-logo, h1, .vh-court-drawing')].map(node => {
+      [...section.querySelectorAll('.vh-team-logo, h1, .vh-match-detail__court')].map(node => {
         const { left, right, top, bottom, width, height } = node.getBoundingClientRect();
         return { left, right, top, bottom, width, height, center: (left + right) / 2 };
       }));
     expect(court.width).toBeGreaterThanOrEqual(width * .96);
-    expect(court.height).toBeLessThan(court.width * .35);
+    expect(court.height).toBeCloseTo(court.width / 3, 0);
+    expect(Math.abs(court.center - width / 2)).toBeLessThan(2);
     expect(Math.abs(score.center - width / 2)).toBeLessThan(2);
     expect(home.right).toBeLessThan(score.left);
     expect(away.left).toBeGreaterThan(score.right);

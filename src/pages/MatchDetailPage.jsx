@@ -7,8 +7,6 @@ import MatchStatus from '../components/MatchStatus.jsx';
 import { matchClub } from '../matchBranding.js';
 import './MatchDetailPage.css';
 
-import Court from '../components/Court.jsx';
-
 function Team({ club }) {
   const { name, logo, fallback } = club;
   const [failed, setFailed] = useState(null);
@@ -64,7 +62,8 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
           </div>
           <Team club={away} />
         </div>
-        <div className="vh-match-detail__court"><Court /></div>
+        <img className="vh-match-detail__court" src={`${import.meta.env.BASE_URL}arena.webp`}
+          width="2172" height="724" alt="" decoding="async" />
       </section>
       {sets.length > 0 && <section className="vh-match-detail__section" aria-label="Wyniki setów">
         <h2>Sety</h2>

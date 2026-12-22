@@ -128,8 +128,14 @@
   background: #ffffff47;
 }
 .vh-match-detail__ticks i[data-won="true"] { background: white; }
-.vh-match-detail__court { margin-top: 8px; }
-.vh-court-drawing { display: block; width: 100%; height: auto; }
+.vh-match-detail__court {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 4px;
+  -webkit-mask-image: linear-gradient(transparent, #000 36%);
+  mask-image: linear-gradient(transparent, #000 36%);
+}
 .vh-match-detail__sets strong {
   font: 900 24px/1 'KS Score', Impact, 'Arial Black', sans-serif;
   color: #f5f2ed; font-variant-numeric: tabular-nums;
@@ -203,9 +209,9 @@
   top: 0;
   left: -20px;
   right: -20px;
-  height: clamp(330px, 105vw, 560px);
+  height: calc(clamp(300px, 85vw, 525px) + env(safe-area-inset-top, 0px));
   background:
-    linear-gradient(180deg, #0005, transparent 26%, transparent 64%, #000 98%),
+    linear-gradient(180deg, #0005, transparent 26%, transparent 46%, #000 88%),
     radial-gradient(circle, #00000018 .7px, transparent .9px) 0 0 / 4px 4px,
     radial-gradient(ellipse 52% 85% at -6% 40%, rgba(var(--match-home-rgb), .94), rgba(var(--match-home-rgb), .42) 48%, transparent),
     radial-gradient(ellipse 52% 85% at 106% 40%, rgba(var(--match-away-rgb), .94), rgba(var(--match-away-rgb), .42) 48%, transparent);
