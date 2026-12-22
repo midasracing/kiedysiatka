@@ -62,7 +62,7 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
           </div>
           <Team club={away} />
         </div>
-        <img className="vh-match-detail__court" src={`${import.meta.env.BASE_URL}arena-red.webp`}
+        <img className="vh-match-detail__court" src={`${import.meta.env.BASE_URL}arena-minimal.webp`}
           width="2172" height="724" alt="" decoding="async" />
       </section>
       {sets.length > 0 && <section className="vh-match-detail__section" aria-label="Wyniki setów">
