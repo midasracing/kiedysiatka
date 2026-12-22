@@ -70,7 +70,7 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
         <div className="vh-match-detail__sets">{sets.map((set, i) => <div key={i}><span>SET {i + 1}</span><strong>{set}</strong></div>)}</div>
       </section>}
       {info && <section className="vh-match-detail__section">
-        <h2>Informacje o meczu</h2>
+        <h2 className="vh-match-detail__info-title"><span>Informacje</span>{' '}<span>o meczu</span></h2>
         <dl className="vh-match-detail__info">
           {venue && <><dt>Hala</dt><dd>{venue}</dd></>}
           {match.round != null && <><dt>Kolejka</dt><dd>{match.round}</dd></>}
