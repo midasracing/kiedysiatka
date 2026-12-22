@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-22T02:35:45.782954+00:00"
     }
   ],
-  "updated_at": "2026-12-22T18:56:57.504755+00:00",
+  "updated_at": "2026-12-22T23:45:40.504085+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8757,16 +8757,17 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "PGE GiEK SKRA Bełchatów",
-      "home_sets": 2,
+      "home_sets": 3,
       "away_sets": 2,
       "set_scores": [
         "25:12",
         "23:25",
         "25:15",
-        "20:25"
+        "20:25",
+        "15:13"
       ],
       "set_points": [
         {
@@ -8784,10 +8785,14 @@
         {
           "home": 20,
           "away": 25
+        },
+        {
+          "home": 15,
+          "away": 13
         }
       ],
-      "home_points": 93,
-      "away_points": 77,
+      "home_points": 108,
+      "away_points": 90,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104897/nocookies/1.html",
       "home_team_id": "21",
@@ -8816,15 +8821,42 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "Ślepsk Malow Suwałki",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 2,
+      "away_sets": 3,
+      "set_scores": [
+        "26:24",
+        "24:26",
+        "19:25",
+        "25:14",
+        "12:15"
+      ],
+      "set_points": [
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 24,
+          "away": 26
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 14
+        },
+        {
+          "home": 12,
+          "away": 15
+        }
+      ],
+      "home_points": 106,
+      "away_points": 104,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104893/nocookies/1.html",
       "home_team_id": "93",
@@ -12174,6 +12206,18 @@
     },
     {
       "rank": 3,
+      "team": "ZAKSA Kędzierzyn-Koźle",
+      "points": 25,
+      "played": 13,
+      "wins": 9,
+      "losses": 4,
+      "sets_for": 31,
+      "sets_against": 21,
+      "points_for": 1199,
+      "points_against": 1131
+    },
+    {
+      "rank": 4,
       "team": "PGE Projekt Warszawa",
       "points": 24,
       "played": 12,
@@ -12183,18 +12227,6 @@
       "sets_against": 19,
       "points_for": 1086,
       "points_against": 1027
-    },
-    {
-      "rank": 4,
-      "team": "ZAKSA Kędzierzyn-Koźle",
-      "points": 23,
-      "played": 12,
-      "wins": 8,
-      "losses": 4,
-      "sets_for": 28,
-      "sets_against": 19,
-      "points_for": 1091,
-      "points_against": 1041
     },
     {
       "rank": 5,
@@ -12210,6 +12242,18 @@
     },
     {
       "rank": 6,
+      "team": "PGE GiEK SKRA Bełchatów",
+      "points": 21,
+      "played": 13,
+      "wins": 7,
+      "losses": 6,
+      "sets_for": 29,
+      "sets_against": 27,
+      "points_for": 1219,
+      "points_against": 1245
+    },
+    {
+      "rank": 7,
       "team": "GKS Katowice",
       "points": 20,
       "played": 12,
@@ -12221,28 +12265,16 @@
       "points_against": 1098
     },
     {
-      "rank": 7,
-      "team": "PGE GiEK SKRA Bełchatów",
-      "points": 20,
-      "played": 12,
-      "wins": 7,
-      "losses": 5,
-      "sets_for": 27,
-      "sets_against": 24,
-      "points_for": 1129,
-      "points_against": 1137
-    },
-    {
       "rank": 8,
       "team": "Ślepsk Malow Suwałki",
-      "points": 15,
-      "played": 12,
-      "wins": 4,
+      "points": 17,
+      "played": 13,
+      "wins": 5,
       "losses": 8,
-      "sets_for": 21,
-      "sets_against": 28,
-      "points_for": 1066,
-      "points_against": 1083
+      "sets_for": 24,
+      "sets_against": 30,
+      "points_for": 1170,
+      "points_against": 1189
     },
     {
       "rank": 9,
@@ -12271,14 +12303,14 @@
     {
       "rank": 11,
       "team": "Podziemia Kredowe ChKS Chełm",
-      "points": 9,
-      "played": 12,
+      "points": 10,
+      "played": 13,
       "wins": 4,
-      "losses": 8,
-      "sets_for": 17,
-      "sets_against": 32,
-      "points_for": 1017,
-      "points_against": 1104
+      "losses": 9,
+      "sets_for": 19,
+      "sets_against": 35,
+      "points_for": 1123,
+      "points_against": 1208
     },
     {
       "rank": 12,

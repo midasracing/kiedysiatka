@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-22T02:36:09.273323+00:00"
     }
   ],
-  "updated_at": "2026-12-22T18:57:07.502308+00:00",
+  "updated_at": "2026-12-22T23:45:45.699532+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11302,14 +11302,16 @@
       "round": 16,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "MCKiS Jaworzno",
       "away": "CUK Anioły Toruń",
-      "home_sets": 0,
-      "away_sets": 2,
+      "home_sets": 1,
+      "away_sets": 3,
       "set_scores": [
         "20:25",
-        "17:25"
+        "17:25",
+        "25:20",
+        "18:25"
       ],
       "set_points": [
         {
@@ -11319,11 +11321,19 @@
         {
           "home": 17,
           "away": 25
+        },
+        {
+          "home": 25,
+          "away": 20
+        },
+        {
+          "home": 18,
+          "away": 25
         }
       ],
-      "home_points": 37,
-      "away_points": 50,
-      "current_points": "14:12",
+      "home_points": 80,
+      "away_points": 95,
+      "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105242/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "86",
@@ -15308,14 +15318,14 @@
     {
       "rank": 2,
       "team": "CUK Anioły Toruń",
-      "points": 33,
-      "played": 14,
-      "wins": 11,
+      "points": 36,
+      "played": 15,
+      "wins": 12,
       "losses": 3,
-      "sets_for": 39,
-      "sets_against": 18,
-      "points_for": 1286,
-      "points_against": 1183
+      "sets_for": 42,
+      "sets_against": 19,
+      "points_for": 1381,
+      "points_against": 1263
     },
     {
       "rank": 3,
@@ -15405,13 +15415,13 @@
       "rank": 10,
       "team": "MCKiS Jaworzno",
       "points": 19,
-      "played": 15,
+      "played": 16,
       "wins": 7,
-      "losses": 8,
-      "sets_for": 26,
-      "sets_against": 33,
-      "points_for": 1292,
-      "points_against": 1326
+      "losses": 9,
+      "sets_for": 27,
+      "sets_against": 36,
+      "points_for": 1372,
+      "points_against": 1421
     },
     {
       "rank": 11,
