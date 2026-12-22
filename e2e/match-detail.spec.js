@@ -16,7 +16,7 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(arena).toBeVisible();
   await expect(arena).toHaveAttribute('alt', '');
   await arena.evaluate(img => img.decode());
-  expect(await arena.evaluate(img => img.naturalWidth / img.naturalHeight)).toBeCloseTo(3);
+  expect(await arena.evaluate(img => img.naturalWidth / img.naturalHeight)).toBeCloseTo(2172 / 580);
   await expect(detail.getByRole('heading', { name: '17:30' })).toBeVisible();
   const information = detail.getByRole('heading', { name: 'Informacje o meczu', exact: true });
   await expect(information).toBeVisible();
@@ -102,7 +102,7 @@ test('portrait scoreboard and clubs stay aligned over a full-width court', async
         return { left, right, top, bottom, width, height, center: (left + right) / 2 };
       }));
     expect(court.width).toBeGreaterThanOrEqual(width * .96);
-    expect(court.height).toBeCloseTo(court.width / 3, 0);
+    expect(court.height).toBeCloseTo(court.width * 580 / 2172, 0);
     expect(Math.abs(court.center - width / 2)).toBeLessThan(2);
     expect(Math.abs(score.center - width / 2)).toBeLessThan(2);
     expect(home.right).toBeLessThan(score.left);
