@@ -23,6 +23,18 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(information.locator('span').first()).toHaveCSS('font-style', 'italic');
   await expect(information.locator('span').last()).toHaveCSS('color', 'rgb(252, 0, 1)');
   await expect(information.locator('span').last()).toHaveCSS('font-weight', '800');
+  for (const width of [320, 375, 390, 430]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.evaluate(() => document.fonts.ready);
+    const [heading, first, last] = await information.evaluate(node =>
+      [node, ...node.querySelectorAll('span')].map(element => {
+        const { left, right, top, bottom } = element.getBoundingClientRect();
+        return { left, right, top, bottom };
+      }));
+    expect(last.left).toBeGreaterThanOrEqual(first.right);
+    expect(last.top).toBeLessThan(first.bottom);
+    expect(last.right).toBeLessThanOrEqual(heading.right + 1);
+  }
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
   await detail.getByRole('button', { name: 'Wróć do meczów' }).click();

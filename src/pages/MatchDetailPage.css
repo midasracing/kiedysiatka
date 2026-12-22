@@ -142,18 +142,23 @@
 }
 .vh-match-detail__section { border-top: 1px solid #49151c; padding: 20px 0; }
 .vh-match-detail__section h2 { font: 600 26px/1.1 var(--font-editorial); margin: 0 0 18px; }
-/* Brand-inspired editorial lockup. Only the match information heading,
+/* Single-line brand-inspired editorial lockup. Only the match information heading,
    using live text and the existing brand palette and font families. */
 .vh-match-detail__section h2.vh-match-detail__info-title {
-  display: block;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  gap: .22em;
   margin: 0 0 24px;
   padding: .04em 0 .08em;
-  font-size: clamp(36px, 11vw, 58px);
+  font-size: clamp(27px, 8.5vw, 46px);
   line-height: 1;
   letter-spacing: -.055em;
+  white-space: nowrap;
 }
 .vh-match-detail__info-title > span {
-  display: block;
+  display: inline-block;
+  flex: 0 0 auto;
 }
 .vh-match-detail__info-title > span:first-child {
   font-family: var(--font-editorial);
