@@ -142,38 +142,42 @@
 }
 .vh-match-detail__section { border-top: 1px solid #49151c; padding: 20px 0; }
 .vh-match-detail__section h2 { font: 600 26px/1.1 var(--font-editorial); margin: 0 0 18px; }
-/* Single-line brand-inspired editorial lockup. Only the match information heading,
-   using live text and the existing brand palette and font families. */
+/* The approved wordmark is outlined artwork, not a font. Recreate its
+   contrast with a high-contrast Didone italic and heavy grotesk lettering.
+   The complete lockup shares one baseline and is centred as a single unit. */
 .vh-match-detail__section h2.vh-match-detail__info-title {
   display: flex;
+  justify-content: center;
   align-items: baseline;
   flex-wrap: nowrap;
   gap: .22em;
+  width: 100%;
   margin: 0 0 24px;
-  padding: .04em 0 .08em;
-  font-size: clamp(27px, 8.5vw, 46px);
+  padding: .08em 0 .12em;
+  font-size: clamp(24px, 7.5vw, 43px);
   line-height: 1;
-  letter-spacing: -.055em;
   white-space: nowrap;
+  text-align: center;
 }
 .vh-match-detail__info-title > span {
   display: inline-block;
   flex: 0 0 auto;
 }
 .vh-match-detail__info-title > span:first-child {
-  font-family: var(--font-editorial);
+  font-family: 'Bodoni Moda', Didot, 'Bodoni 72', var(--font-editorial);
   font-weight: 600;
   font-style: italic;
   color: #f5f2ed;
-  line-height: 1.06;
+  letter-spacing: -.055em;
+  line-height: 1;
 }
 .vh-match-detail__info-title > span:last-child {
-  font-family: var(--font-ui);
+  font-family: 'Helvetica Neue', Arial, var(--font-ui);
   font-style: normal;
-  font-weight: 800;
-  font-size: 1.06em;
-  letter-spacing: -.065em;
-  line-height: .96;
+  font-weight: 700;
+  font-size: 1.04em;
+  letter-spacing: -.055em;
+  line-height: 1;
   color: #fc0001;
 }
 .vh-match-detail__sets { display: grid; grid-template-columns: repeat(auto-fit,minmax(55px,1fr)); gap: 10px; }

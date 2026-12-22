@@ -22,7 +22,9 @@ test('home card opens a court page, supports back and a direct match URL', async
   await expect(information).toBeVisible();
   await expect(information.locator('span').first()).toHaveCSS('font-style', 'italic');
   await expect(information.locator('span').last()).toHaveCSS('color', 'rgb(252, 0, 1)');
-  await expect(information.locator('span').last()).toHaveCSS('font-weight', '800');
+  await expect(information.locator('span').first()).toHaveCSS('font-family', /Bodoni Moda/);
+  await expect(information.locator('span').last()).toHaveCSS('font-family', /Helvetica Neue/);
+  await expect(information.locator('span').last()).toHaveCSS('font-weight', '700');
   for (const width of [320, 375, 390, 430]) {
     await page.setViewportSize({ width, height: 844 });
     await page.evaluate(() => document.fonts.ready);
@@ -34,6 +36,9 @@ test('home card opens a court page, supports back and a direct match URL', async
     expect(last.left).toBeGreaterThanOrEqual(first.right);
     expect(last.top).toBeLessThan(first.bottom);
     expect(last.right).toBeLessThanOrEqual(heading.right + 1);
+    expect(first.left).toBeGreaterThanOrEqual(heading.left - 1);
+    expect(Math.abs((first.left + last.right) / 2 - (heading.left + heading.right) / 2)).toBeLessThan(1.5);
+    expect(Math.abs((first.left + last.right) / 2 - width / 2)).toBeLessThan(2);
   }
   await expect(detail.locator('.vh-match-detail__score')).toHaveCount(0);
   await expect(page.getByRole('navigation', { name: 'Główna nawigacja' })).toHaveCount(0);
