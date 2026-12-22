@@ -4,19 +4,11 @@
 .vh-match.im-card.vh-match-glass,
 .vh-match.im-card.vh-match-glass:hover {
   background:
-    linear-gradient(180deg, rgba(255,255,255,.035), transparent 100%),
-    radial-gradient(ellipse var(--card-wave-width) 116% at var(--card-home-wave-x) var(--card-home-wave-y),
+    linear-gradient(180deg, transparent 56%, rgba(8, 8, 8, .80) 78%),
+    linear-gradient(90deg,
       rgb(var(--card-home-tint)) 0%,
-      rgba(var(--card-home-tint), .78) 28%,
-      rgba(var(--card-home-tint), 0) 100%),
-    radial-gradient(ellipse var(--card-wave-width) 116% at var(--card-away-wave-x) var(--card-away-wave-y),
-      rgb(var(--card-away-tint)) 0%,
-      rgba(var(--card-away-tint), .78) 28%,
-      rgba(var(--card-away-tint), 0) 100%),
-    linear-gradient(var(--card-gradient-angle),
-      rgb(var(--card-home-tint)) var(--card-blend-start),
-      rgb(var(--card-away-tint)) var(--card-blend-end)),
-    #171719;
+      rgb(var(--card-away-tint)) 100%),
+    #080808;
   color: #fff;
   border: 1px solid rgba(255,255,255,.10);
   border-radius: 20px;
@@ -122,6 +114,9 @@
 .vh-match.vh-match-glass .vh-details-button {
   color: #efeff1;
   font-size: 11px;
+}
+.vh-match.vh-match-glass .vh-match-info-button {
+  color: #ff2525;
 }
 .vh-match.vh-match-glass .vh-sets > span {
   background: rgba(255,255,255,.075);
