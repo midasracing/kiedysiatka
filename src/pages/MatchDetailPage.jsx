@@ -5,6 +5,7 @@ import { broadcastLinks } from '../broadcasts.js';
 import TeamLogo from '../components/TeamLogo.jsx';
 import MatchStatus from '../components/MatchStatus.jsx';
 import { matchClub } from '../matchBranding.js';
+import informationMark from '../assets/match-information.svg';
 import './MatchDetailPage.css';
 
 function Team({ club }) {
@@ -70,7 +71,7 @@ export default function MatchDetailPage({ match, roster = [], logos, todayKey, l
         <div className="vh-match-detail__sets">{sets.map((set, i) => <div key={i}><span>SET {i + 1}</span><strong>{set}</strong></div>)}</div>
       </section>}
       {info && <section className="vh-match-detail__section">
-        <h2 className="vh-match-detail__info-title"><span>Informacje</span>{' '}<span>o meczu</span></h2>
+        <h2 className="vh-match-detail__info-title"><img src={informationMark} alt="Informacje o meczu" width="1930" height="258" decoding="async" /></h2>
         <dl className="vh-match-detail__info">
           {venue && <><dt>Hala</dt><dd>{venue}</dd></>}
           {match.round != null && <><dt>Kolejka</dt><dd>{match.round}</dd></>}

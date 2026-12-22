@@ -147,43 +147,18 @@
 }
 .vh-match-detail__section { border-top: 1px solid #49151c; padding: 20px 0; }
 .vh-match-detail__section h2 { font: 600 26px/1.1 var(--font-editorial); margin: 0 0 18px; }
-/* The approved wordmark is outlined artwork, not a font. Recreate its
-   contrast with a high-contrast Didone italic and heavy grotesk lettering.
-   The complete lockup shares one baseline and is centred as a single unit. */
+/* Approved brand-style lettering, tightly cropped and centred as one mark. */
 .vh-match-detail__section h2.vh-match-detail__info-title {
   display: flex;
   justify-content: center;
-  align-items: baseline;
-  flex-wrap: nowrap;
-  gap: .22em;
-  width: 100%;
   margin: 0 0 24px;
-  padding: .08em 0 .12em;
-  font-size: clamp(24px, 7.5vw, 43px);
-  line-height: 1;
-  white-space: nowrap;
-  text-align: center;
+  padding: 0;
 }
-.vh-match-detail__info-title > span {
-  display: inline-block;
-  flex: 0 0 auto;
-}
-.vh-match-detail__info-title > span:first-child {
-  font-family: 'Bodoni Moda', Didot, 'Bodoni 72', var(--font-editorial);
-  font-weight: 600;
-  font-style: italic;
-  color: #f5f2ed;
-  letter-spacing: -.055em;
-  line-height: 1;
-}
-.vh-match-detail__info-title > span:last-child {
-  font-family: 'Helvetica Neue', Arial, var(--font-ui);
-  font-style: normal;
-  font-weight: 700;
-  font-size: 1.04em;
-  letter-spacing: -.055em;
-  line-height: 1;
-  color: #fc0001;
+.vh-match-detail__info-title > img {
+  display: block;
+  width: min(100%, 390px);
+  height: auto;
+  flex: 0 1 auto;
 }
 .vh-match-detail__sets { display: grid; grid-template-columns: repeat(auto-fit,minmax(55px,1fr)); gap: 10px; }
 .vh-match-detail__sets > div { display: grid; gap: 8px; text-align: center; }
