@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-22T02:36:09.273323+00:00"
     }
   ],
-  "updated_at": "2026-12-22T14:23:30.021583+00:00",
+  "updated_at": "2026-12-22T18:57:07.502308+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -11149,15 +11149,32 @@
       "round": 16,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "SMS PZPS Spała",
       "away": "KKS MICKIEWICZ Kluczbork",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "away_sets": 3,
+      "set_scores": [
+        "27:29",
+        "28:30",
+        "17:25"
+      ],
+      "set_points": [
+        {
+          "home": 27,
+          "away": 29
+        },
+        {
+          "home": 28,
+          "away": 30
+        },
+        {
+          "home": 17,
+          "away": 25
+        }
+      ],
+      "home_points": 72,
+      "away_points": 84,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105244/nocookies/1.html",
       "home_team_id": "66",
@@ -11183,15 +11200,32 @@
       "round": 16,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "FORT Poznań",
       "away": "PZL LEONARDO Avia Świdnik",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "away_sets": 3,
+      "set_scores": [
+        "22:25",
+        "15:25",
+        "26:28"
+      ],
+      "set_points": [
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 15,
+          "away": 25
+        },
+        {
+          "home": 26,
+          "away": 28
+        }
+      ],
+      "home_points": 63,
+      "away_points": 78,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105247/nocookies/1.html",
       "home_team_id": "57",
@@ -11217,15 +11251,32 @@
       "round": 16,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "ICT PIERROT Czarni Radom",
       "away": "AVIA Sędziszów Małopolski",
-      "home_sets": 0,
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_scores": [
+        "25:19",
+        "26:24",
+        "25:19"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 25,
+          "away": 19
+        }
+      ],
+      "home_points": 76,
+      "away_points": 62,
       "current_points": null,
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105249/nocookies/1.html",
       "home_team_id": "85",
@@ -11251,16 +11302,28 @@
       "round": 16,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "MCKiS Jaworzno",
       "away": "CUK Anioły Toruń",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "away_sets": 2,
+      "set_scores": [
+        "20:25",
+        "17:25"
+      ],
+      "set_points": [
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 17,
+          "away": 25
+        }
+      ],
+      "home_points": 37,
+      "away_points": 50,
+      "current_points": "14:12",
       "source_url": "https://www.tauron1liga.pl/games/action/show/id/1105242/nocookies/1.html",
       "home_team_id": "51",
       "away_team_id": "86",
@@ -15233,14 +15296,14 @@
     {
       "rank": 1,
       "team": "PZL LEONARDO Avia Świdnik",
-      "points": 35,
-      "played": 15,
-      "wins": 13,
+      "points": 38,
+      "played": 16,
+      "wins": 14,
       "losses": 2,
-      "sets_for": 42,
+      "sets_for": 45,
       "sets_against": 20,
-      "points_for": 1419,
-      "points_against": 1313
+      "points_for": 1497,
+      "points_against": 1376
     },
     {
       "rank": 2,
@@ -15268,18 +15331,30 @@
     },
     {
       "rank": 4,
-      "team": "FORT Poznań",
-      "points": 27,
-      "played": 15,
-      "wins": 9,
+      "team": "KKS MICKIEWICZ Kluczbork",
+      "points": 29,
+      "played": 16,
+      "wins": 10,
       "losses": 6,
       "sets_for": 36,
-      "sets_against": 28,
-      "points_for": 1422,
-      "points_against": 1387
+      "sets_against": 27,
+      "points_for": 1437,
+      "points_against": 1363
     },
     {
       "rank": 5,
+      "team": "ICT PIERROT Czarni Radom",
+      "points": 28,
+      "played": 16,
+      "wins": 8,
+      "losses": 8,
+      "sets_for": 35,
+      "sets_against": 28,
+      "points_for": 1400,
+      "points_against": 1333
+    },
+    {
+      "rank": 6,
       "team": "Nowak-Mosty MKS Będzin",
       "points": 27,
       "played": 15,
@@ -15291,28 +15366,16 @@
       "points_against": 1214
     },
     {
-      "rank": 6,
-      "team": "KKS MICKIEWICZ Kluczbork",
-      "points": 26,
-      "played": 15,
-      "wins": 9,
-      "losses": 6,
-      "sets_for": 33,
-      "sets_against": 27,
-      "points_for": 1353,
-      "points_against": 1291
-    },
-    {
       "rank": 7,
-      "team": "ICT PIERROT Czarni Radom",
-      "points": 25,
-      "played": 15,
-      "wins": 7,
-      "losses": 8,
-      "sets_for": 32,
-      "sets_against": 28,
-      "points_for": 1324,
-      "points_against": 1271
+      "team": "FORT Poznań",
+      "points": 27,
+      "played": 16,
+      "wins": 9,
+      "losses": 7,
+      "sets_for": 36,
+      "sets_against": 31,
+      "points_for": 1485,
+      "points_against": 1465
     },
     {
       "rank": 8,
@@ -15354,13 +15417,13 @@
       "rank": 11,
       "team": "AVIA Sędziszów Małopolski",
       "points": 18,
-      "played": 15,
+      "played": 16,
       "wins": 6,
-      "losses": 9,
+      "losses": 10,
       "sets_for": 25,
-      "sets_against": 32,
-      "points_for": 1236,
-      "points_against": 1331
+      "sets_against": 35,
+      "points_for": 1298,
+      "points_against": 1407
     },
     {
       "rank": 12,
@@ -15414,13 +15477,13 @@
       "rank": 16,
       "team": "SMS PZPS Spała",
       "points": 7,
-      "played": 15,
+      "played": 16,
       "wins": 2,
-      "losses": 13,
+      "losses": 14,
       "sets_for": 13,
-      "sets_against": 40,
-      "points_for": 1090,
-      "points_against": 1272
+      "sets_against": 43,
+      "points_for": 1162,
+      "points_against": 1356
     }
   ],
   "source": "https://www.tauron1liga.pl",

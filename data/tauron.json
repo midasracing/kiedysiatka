@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-22T02:35:45.782954+00:00"
     }
   ],
-  "updated_at": "2026-12-22T14:23:24.274452+00:00",
+  "updated_at": "2026-12-22T18:56:57.504755+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8757,15 +8757,37 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "PGE GiEK SKRA Bełchatów",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 2,
+      "away_sets": 2,
+      "set_scores": [
+        "25:12",
+        "23:25",
+        "25:15",
+        "20:25"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 12
+        },
+        {
+          "home": 23,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 15
+        },
+        {
+          "home": 20,
+          "away": 25
+        }
+      ],
+      "home_points": 93,
+      "away_points": 77,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104897/nocookies/1.html",
       "home_team_id": "21",
