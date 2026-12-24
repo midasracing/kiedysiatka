@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-24T14:07:12.912101+00:00"
     }
   ],
-  "updated_at": "2026-12-24T18:28:40.563399+00:00",
+  "updated_at": "2026-12-24T23:12:24.722099+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9637,7 +9637,7 @@
       "date_iso": "2027-01-15",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Aluron CMC Warta Zawiercie",
       "away": "PGE GiEK SKRA Bełchatów",
@@ -9671,7 +9671,7 @@
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Energa Trefl Gdańsk",
       "away": "Asseco Resovia Rzeszów",
@@ -9705,7 +9705,7 @@
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "NEONET Norwid Częstochowa",
       "away": "Ślepsk Malow Suwałki",
@@ -9739,7 +9739,7 @@
       "date_iso": "2027-01-17",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "ZAKSA Kędzierzyn-Koźle",
       "away": "Energa Indykpol AZS Olsztyn",
@@ -9773,7 +9773,7 @@
       "date_iso": "2027-01-17",
       "round": 16,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "PGE Projekt Warszawa",
       "away": "Stilon Gorzów",
