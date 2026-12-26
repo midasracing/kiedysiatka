@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-26T10:56:28.179296+00:00",
+  "updated_at": "2026-12-26T20:06:48.355347+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -68,26 +68,26 @@
   "table": [
     {
       "team": "Sir Susa Scai Perugia",
-      "played": 11,
-      "wins": 11,
+      "played": 12,
+      "wins": 12,
       "losses": 0,
-      "points": 30,
-      "sets_for": 33,
+      "points": 33,
+      "sets_for": 36,
       "sets_against": 8,
-      "points_for": 976,
-      "points_against": 809,
+      "points_for": 1051,
+      "points_against": 864,
       "rank": 1
     },
     {
       "team": "Cucine Lube Civitanova",
-      "played": 11,
-      "wins": 10,
+      "played": 12,
+      "wins": 11,
       "losses": 1,
-      "points": 28,
-      "sets_for": 30,
-      "sets_against": 9,
-      "points_for": 955,
-      "points_against": 815,
+      "points": 31,
+      "sets_for": 33,
+      "sets_against": 10,
+      "points_for": 1055,
+      "points_against": 913,
       "rank": 2
     },
     {
@@ -116,38 +116,38 @@
     },
     {
       "team": "Valsa Group Modena",
-      "played": 11,
-      "wins": 7,
+      "played": 12,
+      "wins": 8,
       "losses": 4,
-      "points": 21,
-      "sets_for": 24,
-      "sets_against": 16,
-      "points_for": 940,
-      "points_against": 887,
+      "points": 24,
+      "sets_for": 27,
+      "sets_against": 17,
+      "points_for": 1040,
+      "points_against": 978,
       "rank": 5
     },
     {
       "team": "Rana Verona",
-      "played": 11,
+      "played": 12,
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "points": 14,
-      "sets_for": 18,
-      "sets_against": 23,
-      "points_for": 913,
-      "points_against": 939,
+      "sets_for": 19,
+      "sets_against": 26,
+      "points_for": 1011,
+      "points_against": 1039,
       "rank": 6
     },
     {
       "team": "Cisterna Volley",
-      "played": 11,
+      "played": 12,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "points": 12,
       "sets_for": 14,
-      "sets_against": 23,
-      "points_for": 811,
-      "points_against": 874,
+      "sets_against": 26,
+      "points_for": 866,
+      "points_against": 949,
       "rank": 7
     },
     {
@@ -164,14 +164,14 @@
     },
     {
       "team": "Acqua Sant'Anna Cuneo",
-      "played": 11,
+      "played": 12,
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "points": 10,
-      "sets_for": 15,
-      "sets_against": 29,
-      "points_for": 967,
-      "points_against": 1033,
+      "sets_for": 16,
+      "sets_against": 32,
+      "points_for": 1058,
+      "points_against": 1133,
       "rank": 9
     },
     {
@@ -188,26 +188,26 @@
     },
     {
       "team": "Tinet Prata di Pordenone",
-      "played": 11,
-      "wins": 2,
+      "played": 12,
+      "wins": 3,
       "losses": 9,
-      "points": 6,
-      "sets_for": 9,
+      "points": 9,
+      "sets_for": 12,
       "sets_against": 28,
-      "points_for": 798,
-      "points_against": 898,
+      "points_for": 873,
+      "points_against": 964,
       "rank": 11
     },
     {
       "team": "Pallavolo Padova",
-      "played": 11,
+      "played": 12,
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "points": 6,
       "sets_for": 8,
-      "sets_against": 28,
-      "points_for": 768,
-      "points_against": 890,
+      "sets_against": 31,
+      "points_for": 834,
+      "points_against": 965,
       "rank": 12
     }
   ],
@@ -3846,7 +3846,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-72",
+      "id": "it-40356",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "26.12.2026",
@@ -3855,33 +3855,50 @@
       "away": "Pallavolo Padova",
       "home_team_id": "6897",
       "away_team_id": "6866",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40356",
       "venue": {
         "name": "Palasport \"Crisafulli\"",
-        "city": "Pordenone (PN)"
+        "city": "Pordenone"
       },
       "match_number": "72",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "25:23",
+        "25:23",
+        "25:20"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-26T20:06:48.101884+00:00",
       "league": "italy",
       "date_iso": "2026-12-26",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 20
+        }
+      ],
+      "home_points": 75,
+      "away_points": 66,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PDP",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PAD",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-70",
+      "id": "it-40354",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "26.12.2026",
@@ -3890,33 +3907,50 @@
       "away": "Sir Susa Scai Perugia",
       "home_team_id": "6859",
       "away_team_id": "6865",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40354",
       "venue": {
         "name": "Palasport di Cisterna di Latina",
-        "city": "Cisterna di Latina (LT)"
+        "city": "Cisterna di Latina"
       },
       "match_number": "70",
-      "status": "scheduled",
+      "status": "finished",
       "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "away_sets": 3,
+      "set_scores": [
+        "13:25",
+        "19:25",
+        "23:25"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-26T20:06:46.406907+00:00",
       "league": "italy",
       "date_iso": "2026-12-26",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 13,
+          "away": 25
+        },
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 23,
+          "away": 25
+        }
+      ],
+      "home_points": 55,
+      "away_points": 75,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CIS",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PGA",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-71",
+      "id": "it-40355",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "26.12.2026",
@@ -3925,33 +3959,55 @@
       "away": "Valsa Group Modena",
       "home_team_id": "6863",
       "away_team_id": "6867",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40355",
       "venue": {
         "name": "Palasport di Cuneo",
-        "city": "Cuneo (CN)"
+        "city": "Cuneo"
       },
       "match_number": "71",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 1,
+      "away_sets": 3,
+      "set_scores": [
+        "19:25",
+        "25:22",
+        "26:28",
+        "21:25"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-26T20:06:47.397098+00:00",
       "league": "italy",
       "date_iso": "2026-12-26",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 19,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 22
+        },
+        {
+          "home": 26,
+          "away": 28
+        },
+        {
+          "home": 21,
+          "away": 25
+        }
+      ],
+      "home_points": 91,
+      "away_points": 100,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CUN",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MOD",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-68",
+      "id": "it-40352",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "26.12.2026",
@@ -3960,30 +4016,52 @@
       "away": "Rana Verona",
       "home_team_id": "6860",
       "away_team_id": "6864",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40352",
       "venue": {
         "name": "Eurosuole Forum",
-        "city": "Civitanova Marche (MC)"
+        "city": "Civitanova Marche"
       },
       "match_number": "68",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "26:24",
+        "26:24",
+        "21:25",
+        "27:25"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-26T20:06:45.549175+00:00",
       "league": "italy",
       "date_iso": "2026-12-26",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 26,
+          "away": 24
+        },
+        {
+          "home": 21,
+          "away": 25
+        },
+        {
+          "home": 27,
+          "away": 25
+        }
+      ],
+      "home_points": 100,
+      "away_points": 98,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_CVA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_VER",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-ritorno-67",
