@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
     }
   ],
-  "updated_at": "2026-12-26T13:28:20.728985+00:00",
+  "updated_at": "2026-12-26T17:29:47.040621+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8885,15 +8885,37 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "Energa Trefl Gdańsk",
       "away": "Energa Indykpol AZS Olsztyn",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 3,
+      "away_sets": 1,
+      "set_scores": [
+        "22:25",
+        "25:17",
+        "25:23",
+        "25:21"
+      ],
+      "set_points": [
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 21
+        }
+      ],
+      "home_points": 97,
+      "away_points": 86,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104896/nocookies/1.html",
       "home_team_id": "78",
@@ -12278,27 +12300,27 @@
     },
     {
       "rank": 9,
-      "team": "Energa Indykpol AZS Olsztyn",
-      "points": 14,
-      "played": 12,
-      "wins": 4,
+      "team": "Energa Trefl Gdańsk",
+      "points": 15,
+      "played": 13,
+      "wins": 5,
       "losses": 8,
-      "sets_for": 21,
-      "sets_against": 25,
-      "points_for": 1000,
-      "points_against": 1070
+      "sets_for": 20,
+      "sets_against": 28,
+      "points_for": 1060,
+      "points_against": 1102
     },
     {
       "rank": 10,
-      "team": "Energa Trefl Gdańsk",
-      "points": 12,
-      "played": 12,
+      "team": "Energa Indykpol AZS Olsztyn",
+      "points": 14,
+      "played": 13,
       "wins": 4,
-      "losses": 8,
-      "sets_for": 17,
-      "sets_against": 27,
-      "points_for": 963,
-      "points_against": 1016
+      "losses": 9,
+      "sets_for": 22,
+      "sets_against": 28,
+      "points_for": 1086,
+      "points_against": 1167
     },
     {
       "rank": 11,
