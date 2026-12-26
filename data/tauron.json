@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1115,7 +1115,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/24.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Energa Trefl Gdańsk",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2231,7 +2231,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2492,7 +2492,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2789,7 +2789,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3050,7 +3050,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3311,7 +3311,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3590,7 +3590,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3851,10 +3851,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-12-25T18:30:16.317550+00:00"
+      "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     }
   ],
-  "updated_at": "2026-12-26T17:29:47.040621+00:00",
+  "updated_at": "2026-12-26T21:03:30.035866+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -8944,15 +8944,42 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "finished",
       "home": "BOGDANKA LUK Lublin",
       "away": "Aluron CMC Warta Zawiercie",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "home_sets": 2,
+      "away_sets": 3,
+      "set_scores": [
+        "25:15",
+        "31:33",
+        "22:25",
+        "33:31",
+        "13:15"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 15
+        },
+        {
+          "home": 31,
+          "away": 33
+        },
+        {
+          "home": 22,
+          "away": 25
+        },
+        {
+          "home": 33,
+          "away": 31
+        },
+        {
+          "home": 13,
+          "away": 15
+        }
+      ],
+      "home_points": 124,
+      "away_points": 119,
       "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104898/nocookies/1.html",
       "home_team_id": "45",
@@ -8981,16 +9008,28 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "scheduled",
+      "status": "live",
       "home": "PGE Projekt Warszawa",
       "away": "Asseco Resovia Rzeszów",
-      "home_sets": 0,
+      "home_sets": 2,
       "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
+      "set_scores": [
+        "25:17",
+        "25:21"
+      ],
+      "set_points": [
+        {
+          "home": 25,
+          "away": 17
+        },
+        {
+          "home": 25,
+          "away": 21
+        }
+      ],
+      "home_points": 50,
+      "away_points": 38,
+      "current_points": "20:22",
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104895/nocookies/1.html",
       "home_team_id": "62",
       "away_team_id": "3",
@@ -12205,26 +12244,26 @@
     {
       "rank": 1,
       "team": "BOGDANKA LUK Lublin",
-      "points": 36,
-      "played": 12,
+      "points": 37,
+      "played": 13,
       "wins": 12,
-      "losses": 0,
-      "sets_for": 36,
-      "sets_against": 2,
-      "points_for": 952,
-      "points_against": 775
+      "losses": 1,
+      "sets_for": 38,
+      "sets_against": 5,
+      "points_for": 1076,
+      "points_against": 894
     },
     {
       "rank": 2,
       "team": "Aluron CMC Warta Zawiercie",
-      "points": 33,
-      "played": 12,
-      "wins": 11,
+      "points": 35,
+      "played": 13,
+      "wins": 12,
       "losses": 1,
-      "sets_for": 33,
-      "sets_against": 6,
-      "points_for": 972,
-      "points_against": 812
+      "sets_for": 36,
+      "sets_against": 8,
+      "points_for": 1091,
+      "points_against": 936
     },
     {
       "rank": 3,
