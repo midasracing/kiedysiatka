@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-26T20:06:48.355347+00:00",
+  "updated_at": "2026-12-27T11:07:20.929266+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -91,27 +91,27 @@
       "rank": 2
     },
     {
-      "team": "Itas Trentino",
-      "played": 11,
+      "team": "Gas Sales Bluenergy Piacenza",
+      "played": 12,
       "wins": 9,
-      "losses": 2,
-      "points": 26,
-      "sets_for": 29,
-      "sets_against": 10,
-      "points_for": 889,
-      "points_against": 802,
+      "losses": 3,
+      "points": 28,
+      "sets_for": 31,
+      "sets_against": 12,
+      "points_for": 985,
+      "points_against": 924,
       "rank": 3
     },
     {
-      "team": "Gas Sales Bluenergy Piacenza",
-      "played": 11,
-      "wins": 8,
+      "team": "Itas Trentino",
+      "played": 12,
+      "wins": 9,
       "losses": 3,
-      "points": 26,
-      "sets_for": 28,
-      "sets_against": 10,
-      "points_for": 885,
-      "points_against": 820,
+      "points": 27,
+      "sets_for": 31,
+      "sets_against": 13,
+      "points_for": 993,
+      "points_against": 902,
       "rank": 4
     },
     {
@@ -4064,7 +4064,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-67",
+      "id": "it-40351",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "26.12.2026",
@@ -4073,30 +4073,57 @@
       "away": "Itas Trentino",
       "home_team_id": "6861",
       "away_team_id": "6862",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40351",
       "venue": {
         "name": "PalabancaSport",
-        "city": "Piacenza (PC)"
+        "city": "Piacenza"
       },
       "match_number": "67",
-      "status": "scheduled",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
+      "status": "finished",
+      "home_sets": 3,
+      "away_sets": 2,
+      "set_scores": [
+        "25:19",
+        "20:25",
+        "14:25",
+        "25:21",
+        "16:14"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-27T11:07:20.673874+00:00",
       "league": "italy",
       "date_iso": "2026-12-26",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 19
+        },
+        {
+          "home": 20,
+          "away": 25
+        },
+        {
+          "home": 14,
+          "away": 25
+        },
+        {
+          "home": 25,
+          "away": 21
+        },
+        {
+          "home": 16,
+          "away": 14
+        }
+      ],
+      "home_points": 100,
+      "away_points": 104,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_PIA",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_TRE",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2026-ritorno-69",
