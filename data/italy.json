@@ -2,7 +2,7 @@
   "league": "italy",
   "competition": "SuperLega Credem Banca",
   "source": "https://ww2.legavolley.it/Calendario.asp",
-  "updated_at": "2026-12-27T11:07:20.929266+00:00",
+  "updated_at": "2026-12-27T20:38:30.579287+00:00",
   "teams": [
     {
       "name": "Acqua Sant'Anna Cuneo",
@@ -139,6 +139,18 @@
       "rank": 6
     },
     {
+      "team": "Allianz Milano",
+      "played": 12,
+      "wins": 4,
+      "losses": 8,
+      "points": 12,
+      "sets_for": 17,
+      "sets_against": 27,
+      "points_for": 974,
+      "points_against": 1013,
+      "rank": 7
+    },
+    {
       "team": "Cisterna Volley",
       "played": 12,
       "wins": 4,
@@ -148,19 +160,19 @@
       "sets_against": 26,
       "points_for": 866,
       "points_against": 949,
-      "rank": 7
+      "rank": 8
     },
     {
       "team": "Vero Volley Monza",
-      "played": 11,
+      "played": 12,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "points": 10,
       "sets_for": 16,
-      "sets_against": 27,
-      "points_for": 930,
-      "points_against": 1008,
-      "rank": 8
+      "sets_against": 30,
+      "points_for": 987,
+      "points_against": 1083,
+      "rank": 9
     },
     {
       "team": "Acqua Sant'Anna Cuneo",
@@ -172,18 +184,6 @@
       "sets_against": 32,
       "points_for": 1058,
       "points_against": 1133,
-      "rank": 9
-    },
-    {
-      "team": "Allianz Milano",
-      "played": 11,
-      "wins": 3,
-      "losses": 8,
-      "points": 9,
-      "sets_for": 14,
-      "sets_against": 27,
-      "points_for": 899,
-      "points_against": 956,
       "rank": 10
     },
     {
@@ -4126,7 +4126,7 @@
       "broadcast": []
     },
     {
-      "id": "it-2026-ritorno-69",
+      "id": "it-40353",
       "competition": "SuperLega Credem Banca",
       "group": "Kolejka 1 · rewanże",
       "date": "27.12.2026",
@@ -4135,30 +4135,47 @@
       "away": "Vero Volley Monza",
       "home_team_id": "6858",
       "away_team_id": "6868",
-      "source_url": "https://ww2.legavolley.it/Calendario.asp",
+      "source_url": "https://ww2.legavolley.it/TabellinoGara.asp?IdGara=40353",
       "venue": {
         "name": "Allianz Cloud (Palalido)",
-        "city": "Milano (MI)"
+        "city": "Milano"
       },
       "match_number": "69",
-      "status": "scheduled",
-      "home_sets": 0,
+      "status": "finished",
+      "home_sets": 3,
       "away_sets": 0,
-      "set_scores": [],
+      "set_scores": [
+        "25:23",
+        "25:18",
+        "25:16"
+      ],
       "current_points": null,
+      "details_checked_at": "2026-12-27T20:38:30.323807+00:00",
       "league": "italy",
       "date_iso": "2026-12-27",
       "phase": "Zasadnicza",
       "round": 1,
       "term_number": 1,
       "round_source_label": "Kolejka",
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
+      "set_points": [
+        {
+          "home": 25,
+          "away": 23
+        },
+        {
+          "home": 25,
+          "away": 18
+        },
+        {
+          "home": 25,
+          "away": 16
+        }
+      ],
+      "home_points": 75,
+      "away_points": 57,
       "home_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MIL",
       "away_logo": "https://images.volleyballworld.com/image/upload/f_png/assets/club-logos/MITA2026/logo_MZA",
-      "broadcast": [],
-      "details_checked_at": null
+      "broadcast": []
     },
     {
       "id": "it-2027-ritorno-73",
