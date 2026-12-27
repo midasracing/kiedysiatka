@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     }
   ],
-  "updated_at": "2026-12-26T21:03:30.035866+00:00",
+  "updated_at": "2026-12-27T00:38:48.922109+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9008,14 +9008,16 @@
       "round": 13,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
-      "status": "live",
+      "status": "finished",
       "home": "PGE Projekt Warszawa",
       "away": "Asseco Resovia Rzeszów",
-      "home_sets": 2,
-      "away_sets": 0,
+      "home_sets": 3,
+      "away_sets": 1,
       "set_scores": [
         "25:17",
-        "25:21"
+        "25:21",
+        "24:26",
+        "25:20"
       ],
       "set_points": [
         {
@@ -9025,11 +9027,19 @@
         {
           "home": 25,
           "away": 21
+        },
+        {
+          "home": 24,
+          "away": 26
+        },
+        {
+          "home": 25,
+          "away": 20
         }
       ],
-      "home_points": 50,
-      "away_points": 38,
-      "current_points": "20:22",
+      "home_points": 99,
+      "away_points": 84,
+      "current_points": null,
       "source_url": "https://www.tauronliga.pl/games/action/show/id/1104895/nocookies/1.html",
       "home_team_id": "62",
       "away_team_id": "3",
@@ -9902,7 +9912,7 @@
       "date_iso": "2027-01-26",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Energa Trefl Gdańsk",
@@ -9925,7 +9935,7 @@
       },
       "match_number": "116",
       "term_number": 17,
-      "details_checked_at": "2026-12-21T07:44:59.521115+00:00"
+      "details_checked_at": "2026-12-27T00:38:46.990821+00:00"
     },
     {
       "id": "1104921",
@@ -12267,6 +12277,18 @@
     },
     {
       "rank": 3,
+      "team": "PGE Projekt Warszawa",
+      "points": 27,
+      "played": 13,
+      "wins": 9,
+      "losses": 4,
+      "sets_for": 31,
+      "sets_against": 20,
+      "points_for": 1185,
+      "points_against": 1111
+    },
+    {
+      "rank": 4,
       "team": "ZAKSA Kędzierzyn-Koźle",
       "points": 25,
       "played": 13,
@@ -12278,28 +12300,16 @@
       "points_against": 1131
     },
     {
-      "rank": 4,
-      "team": "PGE Projekt Warszawa",
-      "points": 24,
-      "played": 12,
-      "wins": 8,
-      "losses": 4,
-      "sets_for": 28,
-      "sets_against": 19,
-      "points_for": 1086,
-      "points_against": 1027
-    },
-    {
       "rank": 5,
       "team": "Asseco Resovia Rzeszów",
       "points": 23,
-      "played": 12,
+      "played": 13,
       "wins": 7,
-      "losses": 5,
-      "sets_for": 27,
-      "sets_against": 21,
-      "points_for": 1101,
-      "points_against": 998
+      "losses": 6,
+      "sets_for": 28,
+      "sets_against": 24,
+      "points_for": 1185,
+      "points_against": 1097
     },
     {
       "rank": 6,
