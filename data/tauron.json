@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-26T21:03:11.626943+00:00"
     }
   ],
-  "updated_at": "2026-12-27T00:38:48.922109+00:00",
+  "updated_at": "2026-12-27T13:40:11.503752+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9912,7 +9912,7 @@
       "date_iso": "2027-01-26",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Energa Trefl Gdańsk",
