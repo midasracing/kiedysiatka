@@ -260,7 +260,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/2.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Asseco Resovia Rzeszów",
@@ -539,7 +539,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/3.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "BOGDANKA LUK Lublin",
@@ -800,7 +800,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/45.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Energa Indykpol AZS Olsztyn",
@@ -1115,7 +1115,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/24.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Energa Trefl Gdańsk",
@@ -1412,7 +1412,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/78.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "GKS Katowice",
@@ -1673,7 +1673,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/18.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Jastrzębie Barkom",
@@ -1934,7 +1934,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/8.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "NEONET Norwid Częstochowa",
@@ -2231,7 +2231,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/71.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "PGE GiEK SKRA Bełchatów",
@@ -2492,7 +2492,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/61.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "PGE Projekt Warszawa",
@@ -2789,7 +2789,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/62.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Podziemia Kredowe ChKS Chełm",
@@ -3050,7 +3050,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/93.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Stilon Gorzów",
@@ -3311,7 +3311,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/28.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "ZAKSA Kędzierzyn-Koźle",
@@ -3590,7 +3590,7 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/21.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     },
     {
       "name": "Ślepsk Malow Suwałki",
@@ -3851,10 +3851,10 @@
         }
       ],
       "roster_source_url": "https://www.tauronliga.pl/teams/id/56.html",
-      "roster_checked_at": "2026-12-27T21:53:41.380964+00:00"
+      "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     }
   ],
-  "updated_at": "2026-12-28T16:58:46.148933+00:00",
+  "updated_at": "2026-12-28T22:09:31.142636+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9477,45 +9477,11 @@
       "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
     },
     {
-      "id": "1104907",
-      "league": "men",
-      "competition": "TAURON Liga",
-      "date": "09.01.2027",
-      "time": null,
-      "date_iso": "2027-01-09",
-      "round": 15,
-      "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
-      "status": "scheduled",
-      "home": "Jastrzębie Barkom",
-      "away": "Stilon Gorzów",
-      "home_sets": 0,
-      "away_sets": 0,
-      "set_scores": [],
-      "set_points": [],
-      "home_points": 0,
-      "away_points": 0,
-      "current_points": null,
-      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104907/nocookies/1.html",
-      "home_team_id": "8",
-      "away_team_id": "28",
-      "home_logo": "https://www.tauronliga.pl/dl/727772/inline/scalex=300/76ca50/jastrzebie_barkom.png",
-      "away_logo": "https://www.tauronliga.pl/dl/728510/inline/scalex=300/524b99/stilon_gorzow.png",
-      "venue": {
-        "name": "HWS w Jastrzębiu-Zdroju",
-        "address": "Aleja Jana Pawła II 6",
-        "city": "Jastrzębie Zdrój"
-      },
-      "match_number": "100",
-      "term_number": 15,
-      "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
-    },
-    {
       "id": "1104908",
       "league": "men",
       "competition": "TAURON Liga",
       "date": "09.01.2027",
-      "time": null,
+      "time": "15:00",
       "date_iso": "2027-01-09",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -9535,6 +9501,9 @@
       "away_team_id": "93",
       "home_logo": "https://www.tauronliga.pl/dl/724981/inline/scalex=300/710b9c/asseco_resovia.png",
       "away_logo": "https://www.tauronliga.pl/dl/724984/inline/scalex=300/d48f3f/chks_chelm.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Hala Podpromie",
         "address": "ul. Podpromie 10",
@@ -9545,18 +9514,18 @@
       "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
     },
     {
-      "id": "1104906",
+      "id": "1104907",
       "league": "men",
       "competition": "TAURON Liga",
-      "date": "10.01.2027",
-      "time": null,
-      "date_iso": "2027-01-10",
+      "date": "09.01.2027",
+      "time": "20:30",
+      "date_iso": "2027-01-09",
       "round": 15,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
       "status": "scheduled",
-      "home": "GKS Katowice",
-      "away": "Ślepsk Malow Suwałki",
+      "home": "Jastrzębie Barkom",
+      "away": "Stilon Gorzów",
       "home_sets": 0,
       "away_sets": 0,
       "set_scores": [],
@@ -9564,17 +9533,20 @@
       "home_points": 0,
       "away_points": 0,
       "current_points": null,
-      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104906/nocookies/1.html",
-      "home_team_id": "18",
-      "away_team_id": "56",
-      "home_logo": "https://www.tauronliga.pl/dl/724988/inline/scalex=300/d12c66/gks_katowice.png",
-      "away_logo": "https://www.tauronliga.pl/dl/724992/inline/scalex=300/3b67c9/slepsk_malow.png",
+      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104907/nocookies/1.html",
+      "home_team_id": "8",
+      "away_team_id": "28",
+      "home_logo": "https://www.tauronliga.pl/dl/727772/inline/scalex=300/76ca50/jastrzebie_barkom.png",
+      "away_logo": "https://www.tauronliga.pl/dl/728510/inline/scalex=300/524b99/stilon_gorzow.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
-        "name": "Arena Katowice",
-        "address": "ul. Nowa Bukowa 1",
-        "city": "Katowice"
+        "name": "HWS w Jastrzębiu-Zdroju",
+        "address": "Aleja Jana Pawła II 6",
+        "city": "Jastrzębie Zdrój"
       },
-      "match_number": "099",
+      "match_number": "100",
       "term_number": 15,
       "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
     },
@@ -9583,7 +9555,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "10.01.2027",
-      "time": null,
+      "time": "15:00",
       "date_iso": "2027-01-10",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -9603,6 +9575,9 @@
       "away_team_id": "61",
       "home_logo": "https://www.tauronliga.pl/dl/728192/inline/scalex=300/645501/pge_projekt_warszawa-1.png",
       "away_logo": "https://www.tauronliga.pl/dl/724989/inline/scalex=300/9e38f7/pge_giek_skra.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "COS Torwar",
         "address": "ul. Łazienkowska 6a",
@@ -9617,7 +9592,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "10.01.2027",
-      "time": null,
+      "time": "18:00",
       "date_iso": "2027-01-10",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -9637,6 +9612,9 @@
       "away_team_id": "45",
       "home_logo": "https://www.tauronliga.pl/dl/724987/inline/scalex=300/022b99/energa_trefl_gdansk.png",
       "away_logo": "https://www.tauronliga.pl/dl/724983/inline/scalex=300/f099df/bogdanka_luk.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Ergo Arena",
         "address": "Plac Dwóch Miast 1",
@@ -9647,11 +9625,48 @@
       "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
     },
     {
+      "id": "1104906",
+      "league": "men",
+      "competition": "TAURON Liga",
+      "date": "10.01.2027",
+      "time": "20:30",
+      "date_iso": "2027-01-10",
+      "round": 15,
+      "round_source_label": "Kolejka",
+      "phase": "Faza Zasadnicza",
+      "status": "scheduled",
+      "home": "GKS Katowice",
+      "away": "Ślepsk Malow Suwałki",
+      "home_sets": 0,
+      "away_sets": 0,
+      "set_scores": [],
+      "set_points": [],
+      "home_points": 0,
+      "away_points": 0,
+      "current_points": null,
+      "source_url": "https://www.tauronliga.pl/games/action/show/id/1104906/nocookies/1.html",
+      "home_team_id": "18",
+      "away_team_id": "56",
+      "home_logo": "https://www.tauronliga.pl/dl/724988/inline/scalex=300/d12c66/gks_katowice.png",
+      "away_logo": "https://www.tauronliga.pl/dl/724992/inline/scalex=300/3b67c9/slepsk_malow.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
+      "venue": {
+        "name": "Arena Katowice",
+        "address": "ul. Nowa Bukowa 1",
+        "city": "Katowice"
+      },
+      "match_number": "099",
+      "term_number": 15,
+      "details_checked_at": "2026-12-27T17:53:35.598663+00:00"
+    },
+    {
       "id": "1104912",
       "league": "men",
       "competition": "TAURON Liga",
       "date": "11.01.2027",
-      "time": null,
+      "time": "17:30",
       "date_iso": "2027-01-11",
       "round": 15,
       "round_source_label": "Kolejka",
@@ -9671,6 +9686,9 @@
       "away_team_id": "2",
       "home_logo": "https://www.tauronliga.pl/dl/724993/inline/scalex=300/a6eda7/zaksa.png",
       "away_logo": "https://www.tauronliga.pl/dl/724980/inline/scalex=300/673932/aluron_cmc.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HWS Azoty im. K. Pietrzyka",
         "address": "ul Mostowa 1a",
@@ -9685,7 +9703,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "14.01.2027",
-      "time": null,
+      "time": "17:30",
       "date_iso": "2027-01-14",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9705,6 +9723,9 @@
       "away_team_id": "8",
       "home_logo": "https://www.tauronliga.pl/dl/724984/inline/scalex=300/d48f3f/chks_chelm.png",
       "away_logo": "https://www.tauronliga.pl/dl/727772/inline/scalex=300/76ca50/jastrzebie_barkom.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HS MOSiR Chełm",
         "address": "Graniczna 2A",
@@ -9719,7 +9740,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "15.01.2027",
-      "time": null,
+      "time": "17:30",
       "date_iso": "2027-01-15",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9739,6 +9760,9 @@
       "away_team_id": "45",
       "home_logo": "https://www.tauronliga.pl/dl/724988/inline/scalex=300/d12c66/gks_katowice.png",
       "away_logo": "https://www.tauronliga.pl/dl/724983/inline/scalex=300/f099df/bogdanka_luk.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Arena Katowice",
         "address": "ul. Nowa Bukowa 1",
@@ -9753,7 +9777,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "15.01.2027",
-      "time": null,
+      "time": "20:30",
       "date_iso": "2027-01-15",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9773,6 +9797,9 @@
       "away_team_id": "61",
       "home_logo": "https://www.tauronliga.pl/dl/724980/inline/scalex=300/673932/aluron_cmc.png",
       "away_logo": "https://www.tauronliga.pl/dl/724989/inline/scalex=300/9e38f7/pge_giek_skra.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HWS w Zawierciu",
         "address": "ul. Blanowska 40",
@@ -9787,7 +9814,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "16.01.2027",
-      "time": null,
+      "time": "15:00",
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9807,6 +9834,9 @@
       "away_team_id": "3",
       "home_logo": "https://www.tauronliga.pl/dl/724987/inline/scalex=300/022b99/energa_trefl_gdansk.png",
       "away_logo": "https://www.tauronliga.pl/dl/724981/inline/scalex=300/710b9c/asseco_resovia.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Ergo Arena",
         "address": "Plac Dwóch Miast 1",
@@ -9821,7 +9851,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "16.01.2027",
-      "time": null,
+      "time": "18:00",
       "date_iso": "2027-01-16",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9841,6 +9871,9 @@
       "away_team_id": "56",
       "home_logo": "https://www.tauronliga.pl/dl/724991/inline/scalex=300/249411/steam_hemarpol.png",
       "away_logo": "https://www.tauronliga.pl/dl/724992/inline/scalex=300/3b67c9/slepsk_malow.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Hala Częstochowa",
         "address": "ul. Żużlowa 4",
@@ -9855,7 +9888,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "17.01.2027",
-      "time": null,
+      "time": "15:00",
       "date_iso": "2027-01-17",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9875,6 +9908,9 @@
       "away_team_id": "24",
       "home_logo": "https://www.tauronliga.pl/dl/724993/inline/scalex=300/a6eda7/zaksa.png",
       "away_logo": "https://www.tauronliga.pl/dl/724986/inline/scalex=300/a6567f/energa_indykpol_azsolsztyn.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "HWS Azoty im. K. Pietrzyka",
         "address": "ul Mostowa 1a",
@@ -9889,7 +9925,7 @@
       "league": "men",
       "competition": "TAURON Liga",
       "date": "17.01.2027",
-      "time": null,
+      "time": "18:00",
       "date_iso": "2027-01-17",
       "round": 16,
       "round_source_label": "Kolejka",
@@ -9909,6 +9945,9 @@
       "away_team_id": "28",
       "home_logo": "https://www.tauronliga.pl/dl/728192/inline/scalex=300/645501/pge_projekt_warszawa-1.png",
       "away_logo": "https://www.tauronliga.pl/dl/728510/inline/scalex=300/524b99/stilon_gorzow.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "COS Torwar",
         "address": "ul. Łazienkowska 6a",
@@ -9922,9 +9961,9 @@
       "id": "1104922",
       "league": "men",
       "competition": "TAURON Liga",
-      "date": "13.01.2027",
-      "time": null,
-      "date_iso": "2027-01-13",
+      "date": "14.01.2027",
+      "time": "17:30",
+      "date_iso": "2027-01-14",
       "round": 17,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
@@ -9943,6 +9982,9 @@
       "away_team_id": "62",
       "home_logo": "https://www.tauronliga.pl/dl/724992/inline/scalex=300/3b67c9/slepsk_malow.png",
       "away_logo": "https://www.tauronliga.pl/dl/728192/inline/scalex=300/645501/pge_projekt_warszawa-1.png",
+      "broadcast": [
+        "TV Polsat Sport 1"
+      ],
       "venue": {
         "name": "Suwałki Arena",
         "address": "ul. Zarzecze 26",
