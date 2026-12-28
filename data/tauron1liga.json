@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-27T21:54:08.231762+00:00"
     }
   ],
-  "updated_at": "2026-12-28T01:57:12.169249+00:00",
+  "updated_at": "2026-12-28T16:58:53.303533+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -12513,7 +12513,7 @@
       "date_iso": "2027-01-24",
       "round": 20,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "CUK Anioły Toruń",
       "away": "Nowak-Mosty MKS Będzin",
@@ -12547,7 +12547,7 @@
       "date_iso": "2027-01-24",
       "round": 20,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "BBTS Bielsko-Biała",
       "away": "PZL LEONARDO Avia Świdnik",
@@ -12581,7 +12581,7 @@
       "date_iso": "2027-01-24",
       "round": 20,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "ICT PIERROT Czarni Radom",
       "away": "BKS Bydgoszcz",
@@ -12615,7 +12615,7 @@
       "date_iso": "2027-01-24",
       "round": 20,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "FORT Poznań",
       "away": "Lechia Tomaszów Mazowiecki",
