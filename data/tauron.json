@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-28T22:09:13.340637+00:00"
     }
   ],
-  "updated_at": "2026-12-29T15:14:30.673930+00:00",
+  "updated_at": "2026-12-29T19:44:55.270742+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -9961,9 +9961,9 @@
       "id": "1104922",
       "league": "men",
       "competition": "TAURON Liga",
-      "date": "14.01.2027",
+      "date": "13.01.2027",
       "time": "17:30",
-      "date_iso": "2027-01-14",
+      "date_iso": "2027-01-13",
       "round": 17,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
