@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-30T00:58:40.312888+00:00"
     }
   ],
-  "updated_at": "2026-12-30T00:58:59.042010+00:00",
+  "updated_at": "2026-12-30T14:33:03.436298+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -12344,9 +12344,9 @@
       "id": "1105267",
       "league": "first",
       "competition": "TAURON 1. Liga",
-      "date": "19.01.2027",
+      "date": "17.01.2027",
       "time": null,
-      "date_iso": "2027-01-19",
+      "date_iso": "2027-01-17",
       "round": 19,
       "round_source_label": "Kolejka",
       "phase": "Faza Zasadnicza",
@@ -12689,7 +12689,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "SMS PZPS Spała",
@@ -12723,7 +12723,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "KPS Płock",
@@ -12757,7 +12757,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "KKS MICKIEWICZ Kluczbork",

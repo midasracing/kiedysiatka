@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2026-12-30T00:58:13.450652+00:00"
     }
   ],
-  "updated_at": "2026-12-30T00:58:32.977139+00:00",
+  "updated_at": "2026-12-30T14:32:58.274055+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -10003,7 +10003,7 @@
       "date_iso": "2027-01-26",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Energa Trefl Gdańsk",
@@ -10105,7 +10105,7 @@
       "date_iso": "2027-01-29",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "GKS Katowice",
