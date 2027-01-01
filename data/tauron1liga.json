@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2026-12-31T14:47:35.732723+00:00"
     }
   ],
-  "updated_at": "2026-12-31T19:39:42.316585+00:00",
+  "updated_at": "2027-01-01T00:57:10.300215+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -12927,7 +12927,7 @@
       "date_iso": "2027-01-31",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "BBTS Bielsko-Biała",
       "away": "KPS Siedlce",
@@ -12950,7 +12950,7 @@
       },
       "match_number": "165",
       "term_number": 21,
-      "details_checked_at": "2026-12-21T07:46:21.034528+00:00"
+      "details_checked_at": "2027-01-01T00:57:08.795383+00:00"
     },
     {
       "id": "1105290",
