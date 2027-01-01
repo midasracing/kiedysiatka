@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2027-01-01T15:10:43.231985+00:00"
     }
   ],
-  "updated_at": "2027-01-01T15:11:01.348960+00:00",
+  "updated_at": "2027-01-01T19:36:26.190599+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -10037,7 +10037,7 @@
       "date_iso": "2027-01-28",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Jastrzębie Barkom",
       "away": "NEONET Norwid Częstochowa",
@@ -10071,7 +10071,7 @@
       "date_iso": "2027-01-28",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Asseco Resovia Rzeszów",
       "away": "ZAKSA Kędzierzyn-Koźle",
