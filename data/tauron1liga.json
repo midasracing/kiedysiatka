@@ -4502,7 +4502,7 @@
       "roster_checked_at": "2027-01-01T15:11:06.059198+00:00"
     }
   ],
-  "updated_at": "2027-01-02T00:56:04.774763+00:00",
+  "updated_at": "2027-01-02T13:55:15.508268+00:00",
   "matches": [
     {
       "id": "1105124",
@@ -12689,7 +12689,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "AVIA Sędziszów Małopolski",
       "away": "SMS PZPS Spała",
@@ -12712,7 +12712,7 @@
       },
       "match_number": "164",
       "term_number": 21,
-      "details_checked_at": "2026-12-30T00:58:38.512157+00:00"
+      "details_checked_at": "2027-01-02T13:55:13.586397+00:00"
     },
     {
       "id": "1105288",
@@ -12723,7 +12723,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Nowak-Mosty MKS Będzin",
       "away": "KPS Płock",
@@ -12746,7 +12746,7 @@
       },
       "match_number": "167",
       "term_number": 21,
-      "details_checked_at": "2026-12-30T00:58:38.512157+00:00"
+      "details_checked_at": "2027-01-02T13:55:13.586397+00:00"
     },
     {
       "id": "1105289",
@@ -12757,7 +12757,7 @@
       "date_iso": "2027-01-29",
       "round": 21,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stal Nysa",
       "away": "KKS MICKIEWICZ Kluczbork",
@@ -12780,7 +12780,7 @@
       },
       "match_number": "168",
       "term_number": 21,
-      "details_checked_at": "2026-12-30T00:58:38.512157+00:00"
+      "details_checked_at": "2027-01-02T13:55:13.586397+00:00"
     },
     {
       "id": "1105282",

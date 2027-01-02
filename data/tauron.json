@@ -3854,7 +3854,7 @@
       "roster_checked_at": "2027-01-01T15:10:43.231985+00:00"
     }
   ],
-  "updated_at": "2027-01-02T00:55:58.906793+00:00",
+  "updated_at": "2027-01-02T13:55:08.508687+00:00",
   "matches": [
     {
       "id": "1104808",
@@ -10003,7 +10003,7 @@
       "date_iso": "2027-01-26",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Stilon Gorzów",
       "away": "Energa Trefl Gdańsk",
@@ -10026,7 +10026,7 @@
       },
       "match_number": "116",
       "term_number": 17,
-      "details_checked_at": "2026-12-30T00:58:11.610810+00:00"
+      "details_checked_at": "2027-01-02T13:55:06.121636+00:00"
     },
     {
       "id": "1104921",
@@ -10105,7 +10105,7 @@
       "date_iso": "2027-01-29",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Faza Zasadnicza",
+      "phase": "Zasadnicza",
       "status": "scheduled",
       "home": "Podziemia Kredowe ChKS Chełm",
       "away": "GKS Katowice",
@@ -10128,7 +10128,7 @@
       },
       "match_number": "113",
       "term_number": 17,
-      "details_checked_at": "2026-12-30T00:58:11.610810+00:00"
+      "details_checked_at": "2027-01-02T13:55:06.121636+00:00"
     },
     {
       "id": "1104926",
@@ -10173,7 +10173,7 @@
       "date_iso": "2027-02-01",
       "round": 17,
       "round_source_label": "Kolejka",
-      "phase": "Zasadnicza",
+      "phase": "Faza Zasadnicza",
       "status": "scheduled",
       "home": "Energa Indykpol AZS Olsztyn",
       "away": "Aluron CMC Warta Zawiercie",
